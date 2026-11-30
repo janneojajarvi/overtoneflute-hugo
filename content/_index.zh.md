@@ -2,9 +2,9 @@
 title: "柳笛"
 description: "欢迎来到 overtoneflute.fi！这里提供关于北欧泛音笛（柳笛 / Pitkähuilu）的演奏教程、乐谱、音频及自学资料，带你探索天然倍音的音乐世界。"
 images:
-  - "/images/huiluukko.jpg"
+- "/images/huiluukko.jpg"
 aliases:
-  - /chin/
+- /chin/
 ---
  
 <div class="tc pv2" style="margin-bottom: 2rem;">
@@ -48,4 +48,5 @@ aliases:
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
   <img src="/images/erilaisia-pitkahuiluja.jpg" alt="" style="max-width: 100%; height: auto; border-radius: 2px;">
-  <p style="font-size: 0.
+  <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">不同类型的柳笛</p>
+</div>
