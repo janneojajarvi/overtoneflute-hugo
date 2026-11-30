@@ -2,14 +2,14 @@
 title: "Home"
 description: "Your Online Resource for Overtone Flutes. Learn to play the overtone flute (willow flute) with our free tutorials, sheet music, and guides. Explore the ancient Scandinavian sound and harmonic music today."
 images:
-  - "/images/huiluukko.jpg"
+- "/images/huiluukko.jpg"
 draft: false
 aliases:
-  - /home/
-  - /2026/07/01/video-of-the-month-07-2026/
-  - /blog/
-  - "/tag/%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D1%84%D0%BB%D0%B5%D0%B9%D1%82%D0%B0/"
-  - "/tag/overtoneflute/"
+- /home/
+- /2026/07/01/video-of-the-month-07-2026/
+- /blog/
+- "/tag/%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D1%84%D0%BB%D0%B5%D0%B9%D1%82%D0%B0/"
+- "/tag/overtoneflute/"
 ---
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
@@ -104,8 +104,6 @@ Check out our [free fingering charts for willow flute](soitto-opas/sormitusmerki
 </script>
 
 Most of the exercises and tunes on this site are written for a flute tuned in D, but you can anyway play them with a flute of any key, though most of the audio samples are played with a D-flute. Congratulations to you that you have reached to this page and are perhaps willing to learn to play this ancient instrument. You are warmly welcome!
-
-If you'd like to support the maintenance of this page, you can purchase a PDF sheet music book 'Traditional Folk Tunes for Willow Flute' [here](https://payhip.com/b/n04oe).
 
 <figure class="wp-block-image size-large" style="text-align: center; margin: 30px 0;">
   <img src="/images/soittoasento.jpg" alt="D-tuned overtone flute handmade by instrument builder Ying Ming Zhang. Musician in the photo: Janne Ojajärvi." style="max-width: 100%; height: auto; border-radius: 8px;" />
