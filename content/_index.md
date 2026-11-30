@@ -100,9 +100,7 @@ Tämä sivusto pyrkii tarjoamaan tietoa, oppimateriaalia, ohjelmistoa (nuotteine
 Sivuston materiaaleja voi hyödyntää eri sävellajeihin rakennetuilla huiluilla, vaikkakin suurin osa sivuston ääninäytteistä on soitettu D-vireisellä pitkähuilulla. Vaikka kappaleet ja harjoitukset ovatkin sivustolla nuotteina, ei niiden soittoon tarvitse kuitenkaan välttämättä nuotinlukutaitoa. Riittää kun soitat ääninäytteiden mukana ja katsot nuottilapuista sormitukset (auki/kiinni). Onnittelut sinulle joka olet löytänyt tämän marginaalisen ja ensi kuulemalta mahdollisesti oudon kuuloisen soittimen pariin! Pitkähuiluissa piilee potentiaalia, josta suurinta osaa ei ole vielä hyödynnetty. Tervetuloa oppimaan pitkähuilun soittoa!
 </p>
 
-<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
-Jos haluat tukea tämän sivun ylläpitoa, voit ostaa pdf-muotoisen nuottikirjan "Traditional Folk Tunes for Willow Flute" <a href="https://payhip.com/b/n04oe">täältä.</a>
-</p>
+
 
 <div style="display: flex; flex-direction: column; gap: 2rem; margin-top: 2rem; margin-bottom: 2rem;">
   <div>
