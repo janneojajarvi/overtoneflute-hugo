@@ -6,6 +6,8 @@ description: "A short tutorial video demonstrating how to build a willow flute u
 tags: ["Willow Flute", "Pitkähuilu", "Building", "Tutorial", "PVC", "pikkvile", "sälgflöjt", "seljefløyte", "obertonflöte", "overtone flute", "ojajärvi", "tilinca", "telenka", "kalyuka"]
 categories: ["Building"]
 draft: false
+aliases:
+  - “/2025/03/03/building-a-willow-flute-from-pvc-pipe-and-a-piece-of-willow/“
 ---
 
 <div style="margin: 20px 0;">
