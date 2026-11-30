@@ -6,7 +6,7 @@ images:
 draft: false
 aliases:
   - "/mika-on-pitkahuilu/pitkahuilun-hankinta/"
-  - "/mika-on-pitkaehuilu/pitkahuilun-hankinta/"
+  - "/mika-on-pitkahuilu/pitkaehuilun-hankinta/"
   - "/pitkahuilun-hankinta/"
   - "/pitkaehuilun-hankinta/"
 ---
