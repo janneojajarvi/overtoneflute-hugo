@@ -2,9 +2,9 @@
 title: "Obertonflöte"
 description: "Entdecken Sie die finnische Obertonflöte und Weidenflöte (pitkähuilu). Erfahren Sie mehr über Naturtöne, Spieltechniken, Übungen und Noten für dieses traditionelle nordische Instrument."
 images:
-  - "/images/huiluukko.jpg"
+- "/images/huiluukko.jpg"
 aliases:
-  - /deutsch/
+- /deutsch/
 ---
 
 
@@ -58,10 +58,6 @@ Das Spielen der Obertonflöte ist eine intuitive Erfahrung. Da man sich nicht au
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Die meisten Übungen und Melodien auf dieser Website sind für Flöten in D geschrieben, aber Sie können sie trotzdem mit einer Flöte in jeder Tonart spielen, auch wenn die meisten Audiobeispiele mit einer D-Flöte gespielt werden. Herzlichen Glückwunsch, dass Sie diese Seite gefunden haben und vielleicht bereit sind, dieses alte Instrument zu lernen. Sie sind herzlich willkommen!
-</p>
-
-<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
-Wenn Sie die Pflege dieser Seite unterstützen möchten, können Sie hier das PDF-Notenheft „Traditional Folk Tunes for Willow Flute“ (Traditionelle Volksweisen für Weidenflöte) <a href="https://payhip.com/b/n04oe" target="_blank" style="color: #ed8936; text-decoration: underline;">erwerben</a>.
 </p>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
