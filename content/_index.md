@@ -5,14 +5,13 @@ images:
   - "/images/huiluukko.jpg"
 draft: false
 aliases:
-  - "/*/"
-  - “/2026/08/10/video-of-the-week-2-8-2026/“
-  - “/2026/04/01/video-of-the-month-04-2026/“
-  - “/2026/03/01/video-of-the-month-03-2026/“
-  - “/2026/09/14/video-of-the-week-3-9-2026/“
-  - “/2026/10/01/video-of-the-month-10-2026/?share=twitter&nb=1”
-  - “/2026/08/17/video-of-the-week-3-8-2026/?share=twitter”
-  - “/2026/09/01/video-of-the-month-09-2026/?share=twitter&nb=1”
+  - "/2026/08/10/video-of-the-week-2-8-2026/"
+  - "/2026/04/01/video-of-the-month-04-2026/"
+  - "/2026/03/01/video-of-the-month-03-2026/"
+  - "/2026/09/14/video-of-the-week-3-9-2026/"
+  - "/2026/10/01/video-of-the-month-10-2026/"
+  - "/2026/08/17/video-of-the-week-3-8-2026/"
+  - "/2026/09/01/video-of-the-month-09-2026/"
 ---
 
 <div class="tc pv2">
