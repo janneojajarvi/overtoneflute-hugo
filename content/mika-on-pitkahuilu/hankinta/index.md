@@ -6,6 +6,7 @@ images:
 draft: false
 aliases:
   - "/mika-on-pitkahuilu/pitkahuilun-hankinta/"
+  - "/pitkahuilun-hankinta/"
 ---
 
 Koska sekä soitin että soittaja ovat yksilöitä, pitkähuilua hankkiessa on suositeltavaa kokeilla soitinta ennen ostopäätöksen tekemistä. Osa soittimista soi paremmin matalalta, osa korkealta, ja sopivan soittimen valintaan vaikuttavat soitettava ohjelmisto sekä omat soittotekniikat. Ensimmäisen huilun hankkiminen on usein kokeilua ja hakemista, ja valintaa helpottaa huomattavasti, jos rakentaja tarjoaa ääninäytteitä soittimistaan.
