@@ -7,6 +7,7 @@ categories: ["Blogi"]
 draft: false
 aliases:
   - /2026/03/17/virtual-d-overtone-flute-a-tool-for-composition-and-practice/
+  - “/2026/03/17/virtual-d-overtone-flute-a-tool-for-composition-and-practice/?share=twitter&nb=1”
 ---
 
 ### **Exploring the D Overtone Flute Scale**
