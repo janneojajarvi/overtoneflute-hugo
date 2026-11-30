@@ -4,6 +4,8 @@ description: "Tietoa, oppimateriaalia, nuotteja ja ääninäytteitä pitkähuilu
 images:
   - "/images/huiluukko.jpg"
 draft: false
+aliases:
+  - "/*/"
 ---
 
 <div class="tc pv2">
