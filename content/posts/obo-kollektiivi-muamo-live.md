@@ -5,6 +5,8 @@ description: "Live performance of 'Muamo' by OBO kollektiivi recorded at Musiikk
 tags: ["OBO kollektiivi", "Live", "Pitkähuilu", "Willow Flute", "Musiikkitalo"]
 categories: ["Live"]
 draft: false
+aliases:
+  - “/2025/06/02/obo-kollektiivi-muamo-live/?share=twitter&nb=1”
 ---
 
 <div style="margin: 20px 0;">
