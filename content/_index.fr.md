@@ -2,9 +2,9 @@
 title: "Flûte Harmonique – Flûtes artisanales de Finlande"
 description: "Découvrez la flûte harmonique scandinave et la flûte en saule (pitkähuilu). Apprenez les techniques de jeu, explorez les harmoniques, les exercices et les partitions pour ce magnifique instrument traditionnel."
 images:
-  - "/images/huiluukko.jpg"
+- "/images/huiluukko.jpg"
 aliases:
-  - "/francais/"
+- "/francais/"
 ---
 
 
@@ -35,10 +35,6 @@ Ce site se concentre particulièrement sur les flûtes à harmoniques à souffla
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 La plupart des exercices et des morceaux proposés sur site sont écrits pour des flûtes accordées en ré, mais vous pouvez les jouer avec une flûte de n'importe quelle tonalité, même si la plupart des extraits audio sont joués avec une flûte en ré. Félicitations, vous êtes arrivé sur cette page et vous souhaitez peut-être apprendre à jouer de cet instrument ancien. Soyez le bienvenu !
-</p>
-
-<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
-Si vous souhaitez soutenir la maintenance de cette page, vous pouvez acheter ici un livre de partitions au format PDF intitulé <a href="https://payhip.com/b/n04oe" target="_blank" style="color: #ed8936; text-decoration: underline;">« Traditional Folk Tunes for Willow Flute »</a> (Mélodies folkloriques traditionnelles pour flûte en saule).
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
