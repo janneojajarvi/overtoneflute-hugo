@@ -10,9 +10,9 @@ aliases:
 * Mägi, Cätlin. 2011. Eesti parmupill / Estonian Jew’s harp.
 * Joutsenlahti, Riitta-Liisa. 2000. Sormireiätön pilli – Kokemuksia ja näkemyksiä pitkähuilusta.
 * Laaksonen, Jukka. 2006. Äänityön kivijalka.
+* Ledang, O. K. (2022). A bark-flute world: On the Norwegian seljefløyte (Skrifter 3/2022). Det Kongelige Norske Videnskabers Selskab.
 * Leisiö, Timo. 1983. Suomen ja Karjalan vanhankantaiset torvi- ja pillisoittimet. Kansanmusiikki-instituutti.
 * Kamukanta.fi
-* Ledang, O. K. (2022). A bark-flute world: On the Norwegian seljefløyte (Skrifter 3/2022). Det Kongelige Norske Videnskabers Selskab.
 * Notes from Rauno Nieminen's overtone flute building workshop. 2016.
 * Lund, Cajsa S. 2003. Den gröna musiken. s. 5-6.
 * Nieminen, Rauno. 2000. Styrbjörn Bergelt – pitkähuilun taitaja, Friiti 3/2000, 10–11.
