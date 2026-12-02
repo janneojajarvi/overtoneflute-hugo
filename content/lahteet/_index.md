@@ -15,6 +15,7 @@ type: "page"
 * Laaksonen, Jukka. 2006. Äänityön kivijalka.
 * Leisiö, Timo. 1983. Suomen ja Karjalan vanhankantaiset torvi- ja pillisoittimet. Kansanmusiikki-instituutti.
 * Kamukanta.fi
+* Ledang, O. K. (2022). A bark-flute world: On the Norwegian seljefløyte (Skrifter 3/2022). Det Kongelige Norske Videnskabers Selskab.
 * Luentomuistiinpanot Rauno Niemisen pitkähuilunrakennuskurssilta. 2016.
 * Lund, Cajsa S. 2003. Den gröna musiken. s. 5-6.
 * Nieminen, Rauno. 2000. Styrbjörn Bergelt – pitkähuilun taitaja, Friiti 3/2000, 10–11.
