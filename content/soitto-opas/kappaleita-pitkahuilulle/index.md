@@ -15,6 +15,12 @@ aliases:
   - "/wp-content/uploads/2023/09/polonessa-spoof-no-2-pitkis.pdf"
   - "/wp-content/uploads/2022/01/veitsen-teracc88llacc88.pdf"
   - "/wp-content/uploads/2022/01/waltz-one.pdf"
+  - "/wp-content/uploads/2023/09/peli-jussin-syomamarssi-pitkis.pdf"
+  - "/wp-content/uploads/2023/09/kaarlo-salmisen-valssi-pitkis.pdf"
+  - "/wp-content/uploads/2023/09/vanha-sottiisi-kaustiselta-pitkis.pdf"
+  - "/wp-content/uploads/2023/09/polonessa-spoof-no-2-pitkis.pdf"
+  - "/wp-content/uploads/2022/01/veitsen-teracc88llacc88.pdf"
+  - "/wp-content/uploads/2022/01/waltz-one.pdf"
 ---
 
 Seuraavista kappaleista osa on perinteisiä kansansävelmiä, osa perinteisistä sävelmistä pitkähuilulle sovitettuja versioita ja osa sävellettyjä kappaleita pitkähuilun soittajilta, jotka ovat antaneet luvan kappaleidensa käyttöön tällä oppimateriaalisivustolla. Kaikki ääninäytteet on soittanut ja äänittänyt tämän sivun [tekijä](/tekijasta/).
