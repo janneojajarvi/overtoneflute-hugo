@@ -4,6 +4,8 @@ description: "Pitkähuilun rakenne, osat ja materiaalit."
 images:
   - "/images/huiluukko.jpg"
 draft: false
+aliases:
+  - /mika-on-pitkahuilu/pitkahuilu-rakenne/
 ---
 
 Pitkähuilut voidaan jakaa äänenmuodostukseltaan kahteen eri tyyppiin: tulppakanavahuilut ja reunahuilut. Näissä kahdessa erona on se, miten ilma kulkeutuu puhallettaessa äänisärmään. Puhallusreiän sijainnin mukaan huilut voidaan taas jakaa pää- ja sivupuhalteisiin huiluihin.
