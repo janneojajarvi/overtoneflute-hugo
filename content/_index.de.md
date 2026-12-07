@@ -5,6 +5,7 @@ images:
 - "/images/huiluukko.jpg"
 aliases:
 - /deutsch/
+- /tag/weidenflote/
 ---
 
 
