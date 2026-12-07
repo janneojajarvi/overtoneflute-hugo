@@ -11,6 +11,8 @@ aliases:
 - "/tag/%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D1%84%D0%BB%D0%B5%D0%B9%D1%82%D0%B0/"
 - "/tag/overtoneflute/"
 - /tag/pajupill/
+- /tag/umtshingo/
+- /tag/cattle-herding-music/
 ---
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
