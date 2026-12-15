@@ -31,6 +31,7 @@ Ojajärvi, Janne: <a href="https://kansanmusiikkiliitto.fi/tuote/ojajarvi-janne-
   <li>Joutsenlahti, Riitta-Liisa. 2000. <em>Sormireiätön pilli – Kokemuksia ja näkemyksiä pitkähuilusta</em>.</li>
   <li>Joutsenlahti, Riitta-Liisa. 1996. <em>Pedipaketti: Pitkähuilu - soitto-opas</em>.</li>
   <li>Leisiö, Timo. 1983. <em>Suomen ja Karjalan vanhankantaiset torvi- ja pillisoittimet</em>.</li>
+<li>Ledang, O. K. (2022). A bark-flute world: On the Norwegian seljefløyte (Skrifter 3/2022). Det Kongelige Norske Videnskabers Selskab.</i>
   <li>Lund, Cajsa S. 2003. <em>Den gröna musiken</em>. s. 5-6.</li>
   <li>Nieminen, Rauno. 2000. Styrbjörn Bergelt – pitkähuilun taitaja, <em>Friiti</em> 3/2000, 10–11.</li>
   <li>Nieminen, Rauno. 2000. Soittimia Rakentamaan, Pitkähuilu, <em>Friiti</em> 3/2000, 8–10.</li>
