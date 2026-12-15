@@ -11,6 +11,7 @@ type: "page"
 * Erkeus, A., Gustafsson, R., Kåll, M., Näslund, Å. & Oijens, K. 1979. Instrument att bygga och spela på – Ljudlekslänken, s. 22.
 * folkwiki.se
 * Mägi, Cätlin. 2011. Eesti parmupill / Estonian Jew’s harp.
+* Ilmonen, Kristiina. 2014. Musiikkia vanhoilta ja uusilta laitumilta. Sibelius-Akatemia.
 * Joutsenlahti, Riitta-Liisa. 2000. Sormireiätön pilli – Kokemuksia ja näkemyksiä pitkähuilusta.
 * Laaksonen, Jukka. 2006. Äänityön kivijalka.
 * Ledang, O. K. (2022). A bark-flute world: On the Norwegian seljefløyte (Skrifter 3/2022). Det Kongelige Norske Videnskabers Selskab.
