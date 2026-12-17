@@ -38,7 +38,7 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 **Viro:** Hann-Liis Lao, Sandra Vabarna, Cätling Mägi, Merike Paberits, Säde Tatar, Juhan Suits.  
 **Ukraina:** Vitalii Duzhyk.  
 **Romania:** Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian  
-**Ranska:** Max Brumberg.  
+**Ranska:** Max Brumberg,Nicolas Bras.  
 **Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin.  
 **Tšekki:** Marian Friedl.
 **Etelä-Afrikka:** Pedro Espi-Sanchis.  
