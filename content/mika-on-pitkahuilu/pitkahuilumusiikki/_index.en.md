@@ -68,7 +68,7 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>France:</strong> Max Brumberg.
+<strong>France:</strong> Max Brumberg, Nicolas Bras.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
