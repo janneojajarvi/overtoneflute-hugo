@@ -6,6 +6,8 @@ images:
 draft: false
 ---
 
+*Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
+
 * [http://overtone-flute.com/](http://overtone-flute.com/)
 * [http://www.ofsdal.no/fl%C3%B8yter.php](http://www.ofsdal.no/fl%C3%B8yter.php)
 * [https://uulu.fi/101/pitkahuilu](https://uulu.fi/101/pitkahuilu)
