@@ -36,13 +36,16 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 **Norja:** Steinar Ofsdal, Styrbjörn Bergelt, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg.  
 **Tanska:** Mads Kjøller-Henningsen.  
 **Viro:** Hann-Liis Lao, Sandra Vabarna, Cätling Mägi, Merike Paberits, Säde Tatar, Juhan Suits.  
-**Ukraina:** Vitalii Duzhyk.  
+**Slovakia:** Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný.
+**Ukraina:** Vitalii Duzhyk,Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop. 
 **Romania:** Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian  
 **Ranska:** Max Brumberg,Nicolas Bras.  
-**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin.  
+**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov.  
 **Tšekki:** Marian Friedl.
 **Etelä-Afrikka:** Pedro Espi-Sanchis.  
 **Chile:** Nano Stern.
+**Skotlanti:** Paul Towndrow.
+**USA:** Bob Rychlik.
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="/images/extrahole.jpg" alt="Lisäsormiaukollinen pitkähuilun soitto-ote" style="max-width: 100%; height: auto;" />
