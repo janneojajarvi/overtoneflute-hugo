@@ -59,8 +59,13 @@ It is possible to play any tone between the closed and open note with same kind 
 <strong>Estonia:</strong> Hann-Liis Lao, Sandra Vabarna, Cätlin Mägi, Merike Paberits, Säde Tatar, Juhan Suits.
 </p>
 
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
+<strong>Slovakia:</strong> Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný.
+</p>
+
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Romania:</strong> Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian.
+<strong>Romania:</strong> Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian, Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
@@ -72,7 +77,7 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin.
+<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
@@ -81,6 +86,16 @@ It is possible to play any tone between the closed and open note with same kind 
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
 <strong>Chile:</strong> Nano Stern.
+</p>
+
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
+<strong>Scotland:</strong> Paul Towndrow.
+</p>
+
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
+<strong>USA:</strong> Bob Rychlik.
 </p>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">
