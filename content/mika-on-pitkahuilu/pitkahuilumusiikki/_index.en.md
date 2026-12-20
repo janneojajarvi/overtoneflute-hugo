@@ -48,7 +48,7 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Norway:</strong> Steinar Ofsdal, Styrbjörn Bergelt, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg.
+<strong>Norway:</strong> Steinar Ofsdal, Styrbjörn Bergelt, Silje Hegg, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
