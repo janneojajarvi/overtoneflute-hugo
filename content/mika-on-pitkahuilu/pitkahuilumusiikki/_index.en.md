@@ -44,11 +44,11 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Sweden:</strong> Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert, Simon Stålspets, Johanna Hongell-Darsee.
+<strong>Sweden:</strong> Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert, Simon Stålspets, Styrbjörn Bergelt, Johanna Hongell-Darsee.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Norway:</strong> Steinar Ofsdal, Styrbjörn Bergelt, Silje Hegg, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen, Marius Nytrøen, Lillebjørn Nilsen, Lars Holø, Knut Stordok, Hans Brimi.
+<strong>Norway:</strong> Steinar Ofsdal, Silje Hegg, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen, Marius Nytrøen, Lillebjørn Nilsen, Lars Holø, Knut Stordok, Hans Brimi.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
