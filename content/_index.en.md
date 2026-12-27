@@ -85,7 +85,26 @@ Check out our [free fingering charts for willow flute](soitto-opas/sormitusmerki
     "F1fl60ypdLs",
     "Z8Z51no1TD0",
     "B0guALHZg30",
-    "jad2oY7elzA"
+    "jad2oY7elzA",
+      "I2JnbwJD54E",
+      "7nh-J7sd_7g",
+      "mhw0BVbrXUI",
+      "hoSefY0E5P4",
+      "4jaLEKARUIs",
+      "vDv96KtS7r4",
+      "UiEGVYOruLk",
+      "TSJhzDy1ID8",
+      "GNKKSHf4W8Q",
+      "o8sibdyT7Fk",
+      "QPby01qNro8",
+      "GaWxxytV55A",
+      "IkDeFPpdREE",
+      "Oyae55fAZzU",
+      "ZZc5yLRr4M4",
+      "duKuMZ_5kx0",
+      "YcCmpdbVGuQ",
+      "z93uksrLSnI",
+      "348i1gdxOqo"
   ];
 
   function getWeekNumber(d) {
