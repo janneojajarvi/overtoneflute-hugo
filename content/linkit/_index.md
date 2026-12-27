@@ -8,24 +8,88 @@ draft: false
 
 *Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
 
-* [http://overtone-flute.com/](http://overtone-flute.com/)
 * [http://www.ofsdal.no/fl%C3%B8yter.php](http://www.ofsdal.no/fl%C3%B8yter.php)
-* [https://uulu.fi/101/pitkahuilu](https://uulu.fi/101/pitkahuilu)
 
-Eräs YouTubesta löytyvä ohje pitkähuilun rakennukseen: [https://www.youtube.com/watch?v=gz0L05YHL90](https://www.youtube.com/watch?v=gz0L05YHL90)
+Eräs YouTubesta löytyvä ohje pitkähuilun rakennukseen: [https://www.youtube.com/watch?v=qzOLO5YHL9Q](https://www.youtube.com/watch?v=qzOLO5YHL9Q)
 
 Tietopaketti ja oppimateriaalia huuliharpusta: [https://huuliharppu.fi/](https://huuliharppu.fi/)
 
+Huiluille omistettu nuottisivusto: [https://www.flutetunes.com/](https://www.flutetunes.com/)
+
+YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list=PLzMPAFZ7zR-Rynlh15-0FRj2lKV333Uct](https://www.youtube.com/playlist?list=PLzMPAFZ7zR-Rynlh15-0FRj2lKV333Uct)
+
 **Soitinrakentajat ja verkkokaupat:**
 * [http://raunonieminen.com/](http://raunonieminen.com/)
-* [http://uulu.fi/](https://uulu.fi/101/pitkahuilu)
+* Uulu, pitkähuilu: [https://uulu.fi/101/pitkahuilu](https://uulu.fi/101/pitkahuilu)
 * [http://maxbrumbergflutes.eu/](http://maxbrumbergflutes.eu/)
 * [http://shop.nadishana.com](http://shop.nadishana.com)
 * [http://www.fujaraflutes.com/overtone-flutes/](http://www.fujaraflutes.com/overtone-flutes/)
 * [http://www.ofsdal.no/](http://www.ofsdal.no/)
 * [http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm](http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm)
-* [http://www.fredmansmusik.com](http://www.fredmansmusik.com)
 * [http://www.afolk.hu](https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html)
+* Soundwell, sälgflöjt (Ruotsi): [https://soundwell.com/butik/salgflojt/](https://soundwell.com/butik/salgflojt/) ja multiflöjt: [https://soundwell.com/butik/multiflojt](https://soundwell.com/butik/multiflojt)
+* folk.ee, pikkvile (Viro): [https://folk.ee/en/products/products/pikkvile-1](https://folk.ee/en/products/products/pikkvile-1)
+* Singing Fujara / Marek Gonda, koncovka: [https://singing-fujara.com/en/flutes/](https://singing-fujara.com/en/flutes/)
+* Tuliatuli, koncovka: [https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood](https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood)
+* Ethno World, telinka (Ukraina): [https://ethno-world.art/handmade/kazarka-telinka/](https://ethno-world.art/handmade/kazarka-telinka/)
+* TA-MUSICA, kalyuka (Venäjä, venäjäksi): [https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2](https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2)
+* Kirsi Vinkki, pitkähuilut: [https://kirsivinkki.wordpress.com](https://kirsivinkki.wordpress.com)
+* Nicolas Bras, yläsävelhuilu: [https://instrumentsbybras.com/products/overtone-flute-5-in-1-20-mm-by-bras](https://instrumentsbybras.com/products/overtone-flute-5-in-1-20-mm-by-bras)
+* Dan Moi, yläsävelhuilut: [https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles](https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles)
+* Lichtbringer, koncovka: [https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz](https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz)
+
+## Tietosivut
+
+* [Willow flute – Wikipedia (englanniksi)](https://en.wikipedia.org/wiki/Willow_flute)
+* [Overtone flute – Wikipedia (englanniksi)](https://en.wikipedia.org/wiki/Overtone_flute)
+* [Pajupilli – Wikipedia](https://fi.wikipedia.org/wiki/Pajupilli)
+* [Seljefløyte – Store norske leksikon (norjaksi)](https://snl.no/seljefl%C3%B8yte)
+* [Koncovka – Wikipedia (englanniksi)](https://en.wikipedia.org/wiki/Koncovka)
+* [Telenka – Wikipedia (englanniksi)](https://en.wikipedia.org/wiki/Telenka)
+* [Tilincă – Wikipedia (saksaksi)](https://de.wikipedia.org/wiki/Tilinc%C4%83) ja [Fluier – Wikipedia (englanniksi)](https://en.wikipedia.org/wiki/Fluier)
+* [Tilinkó – Wikipedia (unkariksi)](https://hu.wikipedia.org/wiki/Tilink%C3%B3)
+* [Sälgflöjt – Wikipedia (ruotsiksi)](https://sv.wikipedia.org/wiki/S%C3%A4lgfl%C3%B6jt)
+* [Umtshingo – Encyclopaedia Britannica (englanniksi)](https://www.britannica.com/art/umtshingo)
+
+## Museot, arkistot ja tutkimus
+
+* [Edinburghin yliopiston kokoelmat (MIMEd): seljefløyte (englanniksi)](https://collections.ed.ac.uk/mimed/record/15803)
+* [Edinburghin yliopiston kokoelmat (MIMEd): ludaya (englanniksi)](https://collections.ed.ac.uk/mimed/record/18609)
+* [Nasjonalbiblioteket, Norsk folkemusikksamling (norjaksi)](https://www.nb.no/samlingen/musikk/folkemusikk/)
+* [Kansanmusiikki-instituutin arkisto](https://kansanmusiikki-instituutti.fi/en/arkisto-ja-kirjasto/)
+* [Svenskt visarkiv, äänitteet (englanniksi)](https://svensktvisarkiv.se/en/in-our-collections/recordings/)
+* [Hall & Josić: The Mathematics of Musical Instruments (PDF, englanniksi)](https://www.math.uh.edu/~josic/content/05-publications/mathandmusic.pdf)
+* [Cooke: 'Ludaya' 1971 (PDF, englanniksi)](https://www.drpetercooke.uk/wp-content/uploads/2015/11/Ludaya.pdf)
+* [Kirby 1961, umtshingo (englanniksi)](https://journal.ru.ac.za/index.php/africanmusic/article/view/701)
+* [Montagu: Overtone (Harmonic) Flutes (englanniksi)](https://jeremymontagu.co.uk/OvertoneFlutes.html)
+* [Ledang: A Bark-Flute World, 2022 (norjaksi/englanniksi)](https://www.dknvs.no/skrifter-3-2022-den-norske-seljefloyta/)
+* [Eivind Groven – Nasjonalbiblioteket (norjaksi)](https://www.nb.no/forskning/folkemusikknedtegnelser/eivind-groven/)
+
+## Opetus ja työkalut
+
+* [Blåsemaker: Overtone Flute Calculator – pituus- ja virelaskuri (englanniksi)](https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/)
+* [Blåsemaker: Overtone Flute Arranger – melodian sovittaminen yläsävelsarjaan (englanniksi)](https://www.blasemaker.no/en/ressursar/tools/overtone-flute-arranger/)
+* [Blåsemaker: Norwegian Wind Instruments (englanniksi)](https://www.blasemaker.no/en/norwegian-wind-instruments/)
+* [Yvert: Spela sälgflöjt – soitto-opas Libris-tietokannassa (ruotsiksi)](https://libris.kb.se/m4xt7scz5bw6b1j)
+* [Minna Hokka: Pitkähuilu](https://minnahokka.com/soittimet/huilut/sylinterimaiset-tai-kartiomaiset-tulppakanavahuilut/sivupuhalteiset-tulppakanavahuilut/pitkahuilu.html) ja [Soittaminen](https://minnahokka.com/paimensoittimet/soittaminen)
+* [Pilliportaal: Viled (viroksi)](https://pilliportaal.kultuur.ut.ee/parimuspillid/viled/)
+
+## Soittajien omat sivut
+
+* [Hans Fredrik Jacobsen: Svadilja (Bandcamp)](https://hansfredrikjacobsen.bandcamp.com/album/svadilja)
+* [Cätlin Mägi](https://catlin.ee/en/)
+* [Michaela Antalová](https://www.michaelaantalova.com/)
+* [Nina Pixel](https://www.ninapixel.com/)
+* [Wardruna](https://www.wardruna.com/) – seljefløyte raidalla "Dvaledraumar" on Hans Fredrik Jacobsen
+* [Kalush Orchestra (YouTube, telenka)](https://www.youtube.com/@kalush.orchestra)
+* [Aviva Endean](https://www.avivaendean.com/biography/)
+* [Lillebjørn Nilsen](https://www.lillebjorn.no)
+* [Anu Taul](https://www.willendorf.ee/my-story/listen)
+* [Mihály Borbély](http://www.mihalyborbely.hu/)
+* [Veretski Pass, soittimet (englanniksi)](https://www.veretskipass.com/veretskipass.com/Instruments.html)
+* [Pablo Canalís](https://www.pablocanalis.es)
+* [Arto Järvelä: Far In! (Bandcamp)](https://artojarvela.bandcamp.com/album/arto-j-rvel-far-in)
+* [David Rothenberg: Lost Steps (Bandcamp)](https://terranovamusic.bandcamp.com/album/lost-steps)
 
 ## Valikoima youtube-videoita aakkosjärjestyksessä:
 *(suluissa pitkähuilun soittaja)*
@@ -133,7 +197,7 @@ D-pitkähuilu (rakentanut Rauno Nieminen):
 * [https://www.youtube.com/watch?v=iYWuc3qR5ys](https://www.youtube.com/watch?v=iYWuc3qR5ys)  
 * [https://www.youtube.com/watch?v=DYN16utru1o](https://www.youtube.com/watch?v=DYN16utru1o)
 
-**Verde (Raino Nieminen)**  
+**Verde (Rauno Nieminen)**  
 Matala A-pitkähuilu (rakentanut Rauno Nieminen):  
 * [https://vimeo.com/172391564](https://vimeo.com/172391564)
 

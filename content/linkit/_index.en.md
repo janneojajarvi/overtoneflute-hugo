@@ -8,10 +8,9 @@ aliases:
 Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
-  <a href="http://overtone-flute.com/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">http://overtone-flute.com/</a><br />
   <a href="https://www.ofsdal.no/fl%C3%B8yter.php" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">https://www.ofsdal.no/fløyter.php</a><br />
   
-  <a href="https://uulu.fi/101/pitkahuilu" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">http://uulu.fi/product/pitkahuilu/</a><br /><br />
+<br />
   How to build an overtone flute?: <a href="https://www.youtube.com/watch?v=qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">https://www.youtube.com/watch?v=qzOLO5YHL9Q</a>
 </p>
 
@@ -38,8 +37,73 @@ Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=g
   <a href="http://www.fujaraflutes.com/overtone-flutes/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">http://www.fujaraflutes.com/overtone-flutes/</a><br />
   <a href="https://www.ofsdal.no/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">https://www.ofsdal.no/</a><br />
   <a href="http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm</a><br />
-  <a href="http://www.fredmansmusik.com" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">http://www.fredmansmusik.com</a><br />
-  <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html</a>
+  <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html</a><br />
+  <a href="https://soundwell.com/butik/salgflojt/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Soundwell, sälgflöjt (Sweden)</a><br />
+  <a href="https://soundwell.com/butik/multiflojt" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Soundwell, multiflöjt (Sweden)</a><br />
+  <a href="https://folk.ee/en/products/products/pikkvile-1" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">folk.ee, pikkvile (Estonia)</a><br />
+  <a href="https://singing-fujara.com/en/flutes/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Singing Fujara / Marek Gonda, koncovka</a><br />
+  <a href="https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Tuliatuli, koncovka</a><br />
+  <a href="https://ethno-world.art/handmade/kazarka-telinka/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Ethno World, telinka (Ukraine)</a><br />
+  <a href="https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">TA-MUSICA, kalyuka (Russia, in Russian)</a><br />
+  <a href="https://instrumentsbybras.com/products/overtone-flute-5-in-1-20-mm-by-bras" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Nicolas Bras, overtone flute</a><br />
+  <a href="https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Dan Moi, harmonic flutes</a><br />
+  <a href="https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Lichtbringer, koncovka</a><br />
+</p>
+
+<h3 style="margin-top: 2rem; margin-bottom: 1rem;">Reference</h3>
+<p style="line-height: 1.8; margin-bottom: 1.5rem;">
+  <a href="https://en.wikipedia.org/wiki/Willow_flute" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Willow flute – Wikipedia</a><br />
+  <a href="https://en.wikipedia.org/wiki/Overtone_flute" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Overtone flute – Wikipedia</a><br />
+  <a href="https://snl.no/seljefl%C3%B8yte" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Seljefløyte – Store norske leksikon (in Norwegian)</a><br />
+  <a href="https://en.wikipedia.org/wiki/Koncovka" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Koncovka – Wikipedia</a><br />
+  <a href="https://en.wikipedia.org/wiki/Telenka" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Telenka – Wikipedia</a><br />
+  <a href="https://de.wikipedia.org/wiki/Tilinc%C4%83" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Tilincă – Wikipedia (in German)</a><br />
+  <a href="https://en.wikipedia.org/wiki/Fluier" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Fluier – Wikipedia</a><br />
+  <a href="https://hu.wikipedia.org/wiki/Tilink%C3%B3" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Tilinkó – Wikipedia (in Hungarian)</a><br />
+  <a href="https://sv.wikipedia.org/wiki/S%C3%A4lgfl%C3%B6jt" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Sälgflöjt – Wikipedia (in Swedish)</a><br />
+  <a href="https://www.britannica.com/art/umtshingo" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Umtshingo – Encyclopaedia Britannica</a><br />
+</p>
+
+<h3 style="margin-top: 2rem; margin-bottom: 1rem;">Museums, archives and research</h3>
+<p style="line-height: 1.8; margin-bottom: 1.5rem;">
+  <a href="https://collections.ed.ac.uk/mimed/record/15803" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">University of Edinburgh collections (MIMEd): seljefløyte</a><br />
+  <a href="https://collections.ed.ac.uk/mimed/record/18609" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">University of Edinburgh collections (MIMEd): ludaya</a><br />
+  <a href="https://www.nb.no/samlingen/musikk/folkemusikk/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Nasjonalbiblioteket, Norsk folkemusikksamling (in Norwegian)</a><br />
+  <a href="https://kansanmusiikki-instituutti.fi/en/arkisto-ja-kirjasto/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Finnish Folk Music Institute archive</a><br />
+  <a href="https://svensktvisarkiv.se/en/in-our-collections/recordings/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Svenskt visarkiv, recordings</a><br />
+  <a href="https://www.math.uh.edu/~josic/content/05-publications/mathandmusic.pdf" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Hall &amp; Josić: The Mathematics of Musical Instruments (PDF)</a><br />
+  <a href="https://www.drpetercooke.uk/wp-content/uploads/2015/11/Ludaya.pdf" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Cooke: 'Ludaya' 1971 (PDF)</a><br />
+  <a href="https://journal.ru.ac.za/index.php/africanmusic/article/view/701" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Kirby 1961, umtshingo</a><br />
+  <a href="https://jeremymontagu.co.uk/OvertoneFlutes.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Montagu: Overtone (Harmonic) Flutes</a><br />
+  <a href="https://www.dknvs.no/skrifter-3-2022-den-norske-seljefloyta/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Ledang: A Bark-Flute World, 2022</a><br />
+  <a href="https://www.nb.no/forskning/folkemusikknedtegnelser/eivind-groven/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Eivind Groven – Nasjonalbiblioteket (in Norwegian)</a><br />
+</p>
+
+<h3 style="margin-top: 2rem; margin-bottom: 1rem;">Learning and tools</h3>
+<p style="line-height: 1.8; margin-bottom: 1.5rem;">
+  <a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Blåsemaker: Overtone Flute Calculator</a><br />
+  <a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-arranger/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Blåsemaker: Overtone Flute Arranger</a><br />
+  <a href="https://www.blasemaker.no/en/norwegian-wind-instruments/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Blåsemaker: Norwegian Wind Instruments</a><br />
+  <a href="https://libris.kb.se/m4xt7scz5bw6b1j" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Yvert: Spela sälgflöjt – method book in the Libris catalogue (in Swedish)</a><br />
+  <a href="https://pilliportaal.kultuur.ut.ee/parimuspillid/viled/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Pilliportaal: Viled (in Estonian)</a><br />
+</p>
+
+<h3 style="margin-top: 2rem; margin-bottom: 1rem;">Players' own pages</h3>
+<p style="line-height: 1.8; margin-bottom: 1.5rem;">
+  <a href="https://hansfredrikjacobsen.bandcamp.com/album/svadilja" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Hans Fredrik Jacobsen: Svadilja (Bandcamp)</a><br />
+  <a href="https://catlin.ee/en/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Cätlin Mägi</a><br />
+  <a href="https://www.michaelaantalova.com/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Michaela Antalová</a><br />
+  <a href="https://www.ninapixel.com/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Nina Pixel</a><br />
+  <a href="https://www.wardruna.com/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Wardruna – the seljefløyte on "Dvaledraumar" is played by Hans Fredrik Jacobsen</a><br />
+  <a href="https://www.youtube.com/@kalush.orchestra" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Kalush Orchestra (YouTube, telenka)</a><br />
+  <a href="https://www.avivaendean.com/biography/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Aviva Endean</a><br />
+  <a href="https://www.lillebjorn.no" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Lillebjørn Nilsen</a><br />
+  <a href="https://www.willendorf.ee/my-story/listen" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Anu Taul</a><br />
+  <a href="http://www.mihalyborbely.hu/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Mihály Borbély</a><br />
+  <a href="https://www.veretskipass.com/veretskipass.com/Instruments.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Veretski Pass, instruments</a><br />
+  <a href="https://www.pablocanalis.es" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Pablo Canalís</a><br />
+  <a href="https://artojarvela.bandcamp.com/album/arto-j-rvel-far-in" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Arto Järvelä: Far In! (Bandcamp)</a><br />
+  <a href="https://terranovamusic.bandcamp.com/album/lost-steps" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">David Rothenberg: Lost Steps (Bandcamp)</a><br />
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Selection of videos in alphabetical order:</h3>
