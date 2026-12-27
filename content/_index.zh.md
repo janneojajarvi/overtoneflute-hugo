@@ -8,7 +8,7 @@ aliases:
 ---
  
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/banner.jpg" alt="" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/banner.jpg" alt="手工制作的木制泛音笛（柳笛）特写，展示吹口与笛唇的细节" style="max-width: 100%; height: auto; border-radius: 2px;">
 </div>
 
 <div style="background: rgba(255, 255, 255, 0.05); padding: 1rem; border-radius: 4px; margin-bottom: 1.5rem; text-align: center; font-style: italic; color: #cbd5e0;">
@@ -37,16 +37,16 @@ aliases:
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/bassopitkahuilu.jpg" alt="" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/bassopitkahuilu.jpg" alt="Vladiswar Nadishana 制作的专业低音泛音笛" style="max-width: 100%; height: auto; border-radius: 2px;">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">低音泛音笛（制作者：Vladiswar Nadishana）</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/d-pitkahuilu.jpg" alt="" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/d-pitkahuilu.jpg" alt="Kirsi Vinkki 制作的 D 调柳笛（芬兰泛音笛）" style="max-width: 100%; height: auto; border-radius: 2px;">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">D 调柳笛（制作者：Kirsi Vinkki）</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="各种不同尺寸的斯堪的纳维亚泛音笛与柳笛" style="max-width: 100%; height: auto; border-radius: 2px;">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">不同类型的柳笛</p>
 </div>
