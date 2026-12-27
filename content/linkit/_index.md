@@ -20,6 +20,7 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 
 **Soitinrakentajat ja verkkokaupat:**
 * [http://raunonieminen.com/](http://raunonieminen.com/)
+* Kirsi Vinkki, pitkähuilut: [https://kirsivinkki.wordpress.com](https://kirsivinkki.wordpress.com)
 * Uulu, pitkähuilu: [https://uulu.fi/101/pitkahuilu](https://uulu.fi/101/pitkahuilu)
 * [http://maxbrumbergflutes.eu/](http://maxbrumbergflutes.eu/)
 * [http://shop.nadishana.com](http://shop.nadishana.com)
@@ -33,7 +34,6 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * Tuliatuli, koncovka: [https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood](https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood)
 * Ethno World, telinka (Ukraina): [https://ethno-world.art/handmade/kazarka-telinka/](https://ethno-world.art/handmade/kazarka-telinka/)
 * TA-MUSICA, kalyuka (Venäjä, venäjäksi): [https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2](https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2)
-* Kirsi Vinkki, pitkähuilut: [https://kirsivinkki.wordpress.com](https://kirsivinkki.wordpress.com)
 * Nicolas Bras, yläsävelhuilu: [https://instrumentsbybras.com/products/overtone-flute-5-in-1-20-mm-by-bras](https://instrumentsbybras.com/products/overtone-flute-5-in-1-20-mm-by-bras)
 * Dan Moi, yläsävelhuilut: [https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles](https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles)
 * Lichtbringer, koncovka: [https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz](https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz)
