@@ -61,12 +61,36 @@ An ideal flute choice depends heavily on your intended repertoire, personal play
     <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" style="color: #ed8936; text-decoration: underline;">https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html</a>
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Fredmansmusik.com</strong> (sålgflöjt / Swedish side-blown overtone flute)<br>
-    <a href="http://www.fredmansmusik.com" target="_blank" style="color: #ed8936; text-decoration: underline;">http://www.fredmansmusik.com</a>
-  </li>
-  <li style="margin-bottom: 0.75rem;">
     <strong>Thomann</strong> (overtone flute)<br>
     <a href="https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rsit_auris_389330_9" target="_blank" style="color: #ed8936; text-decoration: underline;">https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rsit_auris_389330_9</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>folk.ee</strong> (pikkvile / Estonian overtone flute)<br>
+    <a href="https://folk.ee/en/products/products/pikkvile-1" target="_blank" style="color: #ed8936; text-decoration: underline;">https://folk.ee/en/products/products/pikkvile-1</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>Singing Fujara / Marek Gonda</strong> (koncovka / Slovakian end-blown overtone flute)<br>
+    <a href="https://singing-fujara.com/en/flutes/" target="_blank" style="color: #ed8936; text-decoration: underline;">https://singing-fujara.com/en/flutes/</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>Tuliatuli</strong> (koncovka / Slovakian end-blown overtone flute)<br>
+    <a href="https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood" target="_blank" style="color: #ed8936; text-decoration: underline;">https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>Ethno World</strong> (telinka / Ukrainian overtone flute)<br>
+    <a href="https://ethno-world.art/handmade/kazarka-telinka/" target="_blank" style="color: #ed8936; text-decoration: underline;">https://ethno-world.art/handmade/kazarka-telinka/</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>TA-MUSICA</strong> (kalyuka / Russian overtone flute)<br>
+    <a href="https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2" target="_blank" style="color: #ed8936; text-decoration: underline;">https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>Dan Moi</strong> (harmonic flutes)<br>
+    <a href="https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles" target="_blank" style="color: #ed8936; text-decoration: underline;">https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles</a>
+  </li>
+  <li style="margin-bottom: 0.75rem;">
+    <strong>Lichtbringer</strong> (koncovka / Slovakian end-blown overtone flute)<br>
+    <a href="https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz" target="_blank" style="color: #ed8936; text-decoration: underline;">https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz</a>
   </li>
 </ul>
 

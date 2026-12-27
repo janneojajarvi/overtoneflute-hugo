@@ -27,7 +27,13 @@ Tähän on koottuna lista pitkähuiluja ja vastaavia yläsävelhuiluja valmistav
 * **Steinar Ofsdal (vårfløyta / seljefløyta):** [https://www.ofsdal.no/](https://www.ofsdal.no/)
 * **Fujara.sk (overtone flute / koncovka):** [http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm](http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm)
 * **Afolk.hu (Tilinko):** [http://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html](http://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html)
-* **Fredmansmusik.com (sålgflöjt):** [http://www.fredmansmusik.com](http://www.fredmansmusik.com)
 * **Thomann (overtone flute):** [Thomannin verkkokauppa](https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rslt_auris_389330_9)
+* **folk.ee (pikkvile, Viro):** [https://folk.ee/en/products/products/pikkvile-1](https://folk.ee/en/products/products/pikkvile-1)
+* **Singing Fujara / Marek Gonda (koncovka):** [https://singing-fujara.com/en/flutes/](https://singing-fujara.com/en/flutes/)
+* **Tuliatuli (koncovka):** [https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood](https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood)
+* **Ethno World (telinka, Ukraina):** [https://ethno-world.art/handmade/kazarka-telinka/](https://ethno-world.art/handmade/kazarka-telinka/)
+* **TA-MUSICA (kalyuka, Venäjä):** [https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2](https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2)
+* **Dan Moi (harmonic flutes):** [https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles](https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles)
+* **Lichtbringer (koncovka):** [https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz](https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz)
 
 © Janne Ojajärvi
