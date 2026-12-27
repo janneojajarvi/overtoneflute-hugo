@@ -12,7 +12,7 @@ Here is a list of publications related to the overtone flute and recordings feat
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
 
-Goss, Katherine: <em>Tunes for Willow Flutes</em> (2023)<br />
+Goss, Catherine: <em>Tunes for Willow Flutes</em> (2023)<br />
 Ojajärvi, Janne: <a href="https://kansanmusiikkiliitto.fi/tuote/ojajarvi-janne-pitkahuilu-opas-sormireiattomien-ylasavelhuilujen-soittamiseen-ja-rakentamiseen" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Pitkähuilu - Opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</a> (2022).
 </p>
 
