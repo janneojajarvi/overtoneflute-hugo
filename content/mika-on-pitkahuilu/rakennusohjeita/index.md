@@ -53,7 +53,7 @@ Alkuperäinen pitkähuilu tehdään pajun kuoresta, ja se onnistuu vain kevääl
 </p>
 
 <p style="margin-bottom: 1.5rem;">
-<strong>Tarvitset</strong> terävän puukon ja tuoreen, suoran ja oksattoman raidan (<em>Salix caprea</em>) oksan. Pitkään huiluun sopiva aihio on noin 60–80 cm pitkä ja noin 2 cm paksu, ilman sivuoksia ja isoja silmuja, sillä jokainen epätasaisuus voi repiä kuoren irrotettaessa. Paksumpi pää tulee suukappaleen puolelle.
+<strong>Tarvitset</strong> terävän puukon ja tuoreen, suoran ja oksattoman pajun (Esim. raidan) (<em>Salix caprea</em>) oksan. Pitkään huiluun sopiva aihio on noin 60–80 cm pitkä ja noin 2 cm paksu, ilman sivuoksia ja isoja silmuja, sillä jokainen epätasaisuus voi repiä kuoren irrotettaessa. Paksumpi pää tulee suukappaleen puolelle.
 </p>
 
 <p style="margin-bottom: 1rem;">
