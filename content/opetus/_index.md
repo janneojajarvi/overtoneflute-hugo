@@ -1,5 +1,6 @@
 ---
 title: "Pitkähuilun opetus"
+description: "Pitkähuilun opetus ja opettajat Suomessa: yksityisopetusta, alkeiskursseja ja verkko-opetusta yläsävelhuilun soittoon."
 ---
 
 Pitkähuilun opetusta tarjoaa toistaiseksi harva opettaja. Ajoittain on tarjolla pitkähuilun alkeiskursseja Käpylän musiikkiopistossa (www.kmo.fi) Helsingissä. Yksityisopetusta tarjoaa ajoittain aikataulujensa salliessa tämän sivun laatija [Janne Ojajärvi](https://janneojajarvi.com/) (Helsinki/etäopetus) lisäksi mm. seuraavat opettajat:

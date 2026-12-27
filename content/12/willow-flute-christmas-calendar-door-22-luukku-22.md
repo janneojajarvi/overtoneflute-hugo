@@ -1,5 +1,6 @@
 ---
 title: "Willow Flute Christmas Calendar - Door 22. / Luukku 22."
+description: "Willow Flute Christmas Calendar, door 22: a daily pitkähuilu video for December. Pitkähuilun joulukalenterin luukku 22 – yläsävelhuiluvideo."
 date: "2026-12-21"
 ---
 

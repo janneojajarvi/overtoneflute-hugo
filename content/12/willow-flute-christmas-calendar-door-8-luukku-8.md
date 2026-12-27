@@ -1,5 +1,6 @@
 ---
 title: "Willow Flute Christmas Calendar - Door 8. / Luukku 8."
+description: "Willow Flute Christmas Calendar, door 8: a daily pitkähuilu video for December. Pitkähuilun joulukalenterin luukku 8 – yläsävelhuiluvideo."
 date: "2026-12-07"
 ---
 

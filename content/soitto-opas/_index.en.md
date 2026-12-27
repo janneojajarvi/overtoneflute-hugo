@@ -1,5 +1,6 @@
 ---
 title: "How to play"
+description: "How to play the overtone flute: a beginner's guide to breath pressure, closing the flute end and finding the notes of the willow flute."
 aliases:
   - /how-to-play/
   - /howtoplay

@@ -1,5 +1,6 @@
 ---
 title: "Fingering chart and tabs"
+description: "Overtone flute fingering chart and tabs explained: how to read the tablature markings in willow flute and pitkähuilu sheet music."
 aliases:
   - /how-to-play/fingering-chart-and-tabs/
   - /fingering-chart-and-tabs/

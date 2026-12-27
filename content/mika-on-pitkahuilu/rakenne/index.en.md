@@ -1,5 +1,6 @@
 ---
 title: "Structure of the Finnish overtone flute"
+description: "The structure of the Finnish overtone flute (pitkähuilu): block and rim-blown willow flutes, materials, parts and how the sound is produced."
 aliases:
   - /what-is-overtone-flute/structure-of-the-finnish-overtone-flute/
 ---

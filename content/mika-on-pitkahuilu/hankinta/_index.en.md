@@ -1,5 +1,6 @@
 ---
 title: "Buying an overtone flute"
+description: "Tips for buying an overtone flute: handmade pitkähuilu and willow flute makers, materials, sizes and what to test before purchasing your flute."
 aliases:
   - /what-is-overtone-flute/buying-an-overtone-flute/
 

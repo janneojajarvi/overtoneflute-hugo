@@ -1,5 +1,6 @@
 ---
 title: "Posture and playing position"
+description: "Posture and playing position for the overtone flute: how to hold the willow flute and open and close its end while standing and playing."
 aliases:
   - /how-to-play/posture-and-playing-position/
   - /posture-and-playing-position/

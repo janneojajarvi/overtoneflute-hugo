@@ -1,5 +1,6 @@
 ---
 title: "Sources"
+description: "Sources used to compile overtoneflute.fi: books, articles and research on the Finnish pitkähuilu, willow flute and other overtone flutes."
 aliases:
   - "/sources/"
 ---

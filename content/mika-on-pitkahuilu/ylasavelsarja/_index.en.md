@@ -1,5 +1,6 @@
 ---
 title: "Overtones"
+description: "The harmonic overtone series explained: fundamental tone and partials behind the scale of the overtone flute, willow flute and pitkähuilu."
 aliases:
   - /tag/harmonic-series/
   - /harmonic-series/

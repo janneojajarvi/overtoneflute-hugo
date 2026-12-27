@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "See Your Sound: Exploring Harmonics with our Real-Time Visualizer"
+description: "See your sound: a real-time harmonics visualizer showing the overtone series of the willow flute, harmonica and other acoustic instruments."
 date: 2024-11-27
 aliases:
   - "/2026/03/24/visualizing-the-invisible-a-real-time-guide-to-harmonics/"

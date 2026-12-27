@@ -1,5 +1,6 @@
 ---
 title: "Overtone flute scale"
+description: "The overtone flute scale explained: how the harmonic series shapes the notes of the pitkähuilu and willow flute, with notation and audio examples."
 aliases:
   - /overtone-flute-scale/
   - /what-is-overtone-flute/overtone-flute-scale/

@@ -1,5 +1,6 @@
 ---
 title: "Overtone flute music"
+description: "Overtone flute music and players worldwide: pitkähuilu, seljefløyte, koncovka, tilincă and telenka traditions, melodies and recordings."
 aliases:
   - /what-is-overtone-flute/overtone-flute-music/
 ---

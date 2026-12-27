@@ -1,5 +1,6 @@
 ---
 title: "Breathing"
+description: "Breathing technique for overtone flute playing: diaphragmatic breathing and steady breath support for the willow flute and pitkähuilu."
 aliases:
   - /how-to-play/breathing/
   - /breathing/

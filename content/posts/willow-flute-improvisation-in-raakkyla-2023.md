@@ -1,5 +1,6 @@
 ---
 title: "Janne Ojajärvi - Willow flute & stomp box"
+description: "Janne Ojajärvi improvising on a willow flute built by Kirsi Vinkki, with stomp box. Pitkähuilu improvisation recorded in Rääkkylä, Finland."
 date: 2026-03-30T12:00:00+03:00
 draft: false
 aliases:

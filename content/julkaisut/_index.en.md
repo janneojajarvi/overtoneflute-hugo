@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description: "Sheet music, recordings and literature featuring the overtone flute: willow flute, seljefløyte, koncovka, tilincă and other fingerhole-less flutes."
 aliases:
   - /publications/
 ---

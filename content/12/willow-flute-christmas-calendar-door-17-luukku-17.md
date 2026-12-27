@@ -1,5 +1,6 @@
 ---
 title: "Willow Flute Christmas Calendar - Door 17. / Luukku 17."
+description: "Willow Flute Christmas Calendar, door 17: a daily pitkähuilu video for December. Pitkähuilun joulukalenterin luukku 17 – yläsävelhuiluvideo."
 date: "2026-12-16"
 ---
 

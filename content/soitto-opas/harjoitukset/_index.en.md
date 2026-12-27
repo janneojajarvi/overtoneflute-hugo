@@ -1,5 +1,6 @@
 ---
 title: "Exercises"
+description: "Overtone flute exercises with sheet music and audio samples to develop your willow flute technique, intonation and melodic playing."
 aliases:
   - /exercises/
   - /how-to-play/exercises/

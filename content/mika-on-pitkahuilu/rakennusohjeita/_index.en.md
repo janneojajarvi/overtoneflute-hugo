@@ -1,5 +1,6 @@
 ---
 title: "Building a flute"
+description: "How to build an overtone flute: tutorial videos and guidance for making a willow flute, pitkähuilu or South African umtshingo yourself."
 aliases:
   - "/building-a-flute/"
 ---

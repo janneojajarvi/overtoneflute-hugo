@@ -1,5 +1,6 @@
 ---
 title: "Soitto-opas"
+description: "Pitkähuilun soitto-opas aloittelijalle: miten yläsävelhuilu toimii, puhallus, putken pään peittäminen ja sävelten löytäminen."
 images:
   - "/images/huiluukko.jpg"
 ---

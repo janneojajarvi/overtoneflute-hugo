@@ -1,5 +1,6 @@
 ---
 title: "Overtone flute tunes"
+description: "Tunes for the overtone flute with sheet music, fingering markings and audio: folk melodies for pitkähuilu and willow flute players."
 aliases:
   - /how-to-play/overtone-flute-tunes/
 ---

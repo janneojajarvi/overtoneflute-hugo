@@ -1,5 +1,6 @@
 ---
 title: "Links"
+description: "Links related to the overtone flute and willow flute: playlists, players, makers and resources for pitkähuilu, seljefløyte and koncovka."
 aliases:
   - /links/
 ---

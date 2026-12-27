@@ -1,5 +1,6 @@
 ---
 title: "Teachers and lessons"
+description: "Overtone flute teachers and lessons in Finland and online: learn to play the pitkähuilu and willow flute with experienced teachers."
 aliases:
   - /teachers-and-lessons/
   - /teachers/
