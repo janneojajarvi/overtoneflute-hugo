@@ -40,7 +40,7 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 **Ukraina:** Vitalii Duzhyk,Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop, Tymofii Muzychuk, Ostap Kostyuk.  
 **Romania:** Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian, Sabin Mureșan, Pechea Constantin, Daniel Pop, Alexandru Anton, Răzvan Krivach.  
 **Ranska:** Max Brumberg,Nicolas Bras, Emmanuelle Troy.  
-**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov, Alex Derevlev.  
+**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov.  
 **Tšekki:** Marian Friedl, Jiří Stivín.  
 **Unkari:** Mihály Borbély, Lambert Lédeczy, Kerényi Róbert, Boglarka Raksanyi, Zoltán Székely.  
 **Puola:** Jacek Hałas.  
@@ -53,7 +53,7 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 **Australia:** Aviva Endean.  
 **Chile:** Nano Stern.
 **Skotlanti:** Paul Towndrow.
-**USA:** Bob Rychlik, Stuart Brotman, David Rothenberg, Bohdan Hilash.  
+**USA:** Bob Rychlik, Stuart Brotman, David Rothenberg.  
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="/images/extrahole.jpg" alt="Lisäsormiaukollinen pitkähuilun soitto-ote" style="max-width: 100%; height: auto;" />

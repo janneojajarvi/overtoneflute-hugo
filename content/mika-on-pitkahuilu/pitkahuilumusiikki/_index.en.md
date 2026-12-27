@@ -107,7 +107,7 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov, Alex Derevlev.
+<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
@@ -134,7 +134,7 @@ It is possible to play any tone between the closed and open note with same kind 
 
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
-<strong>USA:</strong> Bob Rychlik, Stuart Brotman, David Rothenberg, Bohdan Hilash.
+<strong>USA:</strong> Bob Rychlik, Stuart Brotman, David Rothenberg.
 </p>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">
