@@ -40,15 +40,15 @@ It is possible to play any tone between the closed and open note with same kind 
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Overtone flute players from the present and the past:</h3>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Finland:</strong> Martti Pokela, Kurt Lindblad, Hannu Syrjälahti, Kristiina Ilmonen, Rauno Nieminen, Hannu Saha, Heikki Laitinen, Sakari Kukko, Leena Joutsenlahti, Riitta-Liisa Joutsenlahti, Tapani Varis, Veera Voima, Kirsi Ojala, Mimmi Laaksonen, Kirsi Vinkki, Lassi Logrén, Juulia Salonen, Patrik Weckman, Jarmo Romppanen, Nathan Thomson, Maija Karhinen-Ilo, Janne Ojajärvi, Joonas Ojajärvi, Satu Lankinen, Ringa Koskinen, Mikko Vanhasalo, Ilkka Heinonen, Senni Valtonen, etc.
+<strong>Finland:</strong> Martti Pokela, Kurt Lindblad, Hannu Syrjälahti, Kristiina Ilmonen, Rauno Nieminen, Hannu Saha, Heikki Laitinen, Sakari Kukko, Leena Joutsenlahti, Riitta-Liisa Joutsenlahti, Tapani Varis, Veera Voima, Kirsi Ojala, Mimmi Laaksonen, Kirsi Vinkki, Lassi Logrén, Juulia Salonen, Patrik Weckman, Jarmo Romppanen, Nathan Thomson, Maija Karhinen-Ilo, Janne Ojajärvi, Joonas Ojajärvi, Satu Lankinen, Ringa Koskinen, Mikko Vanhasalo, Ilkka Heinonen, Senni Valtonen, Arto Järvelä, Liisa Matveinen, Minna Hokka, etc.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Sweden:</strong> Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert.
+<strong>Sweden:</strong> Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert, Simon Stålspets, Johanna Hongell-Darsee.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Norway:</strong> Steinar Ofsdal, Styrbjörn Bergelt, Silje Hegg, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen.
+<strong>Norway:</strong> Steinar Ofsdal, Styrbjörn Bergelt, Silje Hegg, Ånon Egeland, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen, Marius Nytrøen, Lillebjørn Nilsen, Lars Holø, Knut Stordok, Hans Brimi.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
@@ -56,33 +56,72 @@ It is possible to play any tone between the closed and open note with same kind 
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Estonia:</strong> Hann-Liis Lao, Sandra Vabarna, Cätlin Mägi, Merike Paberits, Säde Tatar, Juhan Suits.
+<strong>Estonia:</strong> Hann-Liis Lao, Sandra Vabarna, Cätlin Mägi, Merike Paberits, Säde Tatar, Juhan Suits, Triinu Taul, Eva Mitreikina, Karolin Übner, Susanna Viktoria.
 </p>
 
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
-<strong>Slovakia:</strong> Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný.
+<strong>Slovakia:</strong> Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný, Michaela Antalová, Nina Pixel, Juraj Klein, Marek Klein.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Romania:</strong> Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian, Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop.
+<strong>Romania:</strong> Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian, Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop, Sabin Mureșan, Pechea Constantin, Daniel Pop, Alexandru Anton, Răzvan Krivach.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Czech Republic:</strong> Marian Friedl.
+<strong>Ukraine:</strong> Vitalii Duzhyk, Tymofii Muzychuk, Ostap Kostyuk.
+</p>
+
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Czech Republic:</strong> Marian Friedl, Jiří Stivín.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>France:</strong> Max Brumberg, Nicolas Bras.
+<strong>Hungary:</strong> Mihály Borbély, Lambert Lédeczy, Kerényi Róbert, Boglarka Raksanyi, Zoltán Székely.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov.
+<strong>Poland:</strong> Jacek Hałas.
 </p>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
-<strong>South-Africa:</strong> Pedro Espi-Sanchis.
+<strong>Belgium:</strong> Winne Clement.
 </p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>United Kingdom:</strong> Nigel Shaw.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Spain:</strong> Pablo Canalís, Luis Delgado.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Italy:</strong> Marco Ferrari.
+</p>
+
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>France:</strong> Max Brumberg, Nicolas Bras, Emmanuelle Troy.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Siberia/Russia:</strong> Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov, Alex Derevlev.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>South-Africa:</strong> Pedro Espi-Sanchis, Sazi Dlamini.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Uganda:</strong> Kibulo.
+</p>
+
+<p style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">
+<strong>Australia:</strong> Aviva Endean.
+</p>
+
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
 <strong>Chile:</strong> Nano Stern.
@@ -95,7 +134,7 @@ It is possible to play any tone between the closed and open note with same kind 
 
 
 <p style="font-size: 1rem; line-height: 1.6; margin-bottom: 2rem;">
-<strong>USA:</strong> Bob Rychlik.
+<strong>USA:</strong> Bob Rychlik, Stuart Brotman, David Rothenberg, Bohdan Hilash.
 </p>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">

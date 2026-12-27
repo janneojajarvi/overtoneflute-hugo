@@ -31,21 +31,29 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 </div>
 
 ### Pitkähuilun soittajia tästä päivästä sekä menneisyydestä:
-**Suomi:** Martti Pokela, Kurt Lindblad, Hannu Syrjälahti, Kristiina Ilmonen, Rauno Nieminen, Hannu Saha, Heikki Laitinen, Sakari Kukko, Leena Joutsenlahti, Riitta-Liisa Joutsenlahti, Tapani Varis, Veera Voima, Kirsi Ojala, Mimmi Laaksonen, Kirsi Vinkki, Lassi Logrén, Juulia Salonen, Patrik Weckman, Jarmo Romppanen, Nathan Thomson, Maija Karhinen-Ilo, Janne Ojajärvi, Joonas Ojajärvi, Satu Lankinen, Ringa Koskinen, Mikko Vanhasalo, Ilkka Heinonen ja Senni Valtonen ym.  
-**Ruotsi:** Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert.  
-**Norja:** Steinar Ofsdal, Styrbjörn Bergelt, Ånon Egeland, Silje Hegg, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen.  
+**Suomi:** Martti Pokela, Kurt Lindblad, Hannu Syrjälahti, Kristiina Ilmonen, Rauno Nieminen, Hannu Saha, Heikki Laitinen, Sakari Kukko, Leena Joutsenlahti, Riitta-Liisa Joutsenlahti, Tapani Varis, Veera Voima, Kirsi Ojala, Mimmi Laaksonen, Kirsi Vinkki, Lassi Logrén, Juulia Salonen, Patrik Weckman, Jarmo Romppanen, Nathan Thomson, Maija Karhinen-Ilo, Janne Ojajärvi, Joonas Ojajärvi, Satu Lankinen, Ringa Koskinen, Mikko Vanhasalo, Ilkka Heinonen, Senni Valtonen, Arto Järvelä, Liisa Matveinen ja Minna Hokka ym.  
+**Ruotsi:** Jonas Simonson, Anders Norudde, Ale Möller, Göran Månsson, Jean-Pierre Yvert, Simon Stålspets, Johanna Hongell-Darsee.  
+**Norja:** Steinar Ofsdal, Styrbjörn Bergelt, Ånon Egeland, Silje Hegg, Eivind Groven, Hans Fredrik Jacobsen, Hallgrim Berg, Eilif Gundersen, Marius Nytrøen, Lillebjørn Nilsen, Lars Holø, Knut Stordok, Hans Brimi.  
 **Tanska:** Mads Kjøller-Henningsen.  
-**Viro:** Hann-Liis Lao, Sandra Vabarna, Cätling Mägi, Merike Paberits, Säde Tatar, Juhan Suits.  
-**Slovakia:** Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný.
-**Ukraina:** Vitalii Duzhyk,Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop. 
-**Romania:** Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian  
-**Ranska:** Max Brumberg,Nicolas Bras.  
-**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov.  
-**Tšekki:** Marian Friedl.
-**Etelä-Afrikka:** Pedro Espi-Sanchis.  
+**Viro:** Hann-Liis Lao, Sandra Vabarna, Cätling Mägi, Merike Paberits, Säde Tatar, Juhan Suits, Triinu Taul, Eva Mitreikina, Karolin Übner, Susanna Viktoria.  
+**Slovakia:** Veronika Vitazkova, Michal Smetanka, Dušan Holík, Pavol Smutný, Michaela Antalová, Nina Pixel, Juraj Klein, Marek Klein.  
+**Ukraina:** Vitalii Duzhyk,Samuel Freiburghaus, Călin Han, Ioan "Popicu" Pop, Tymofii Muzychuk, Ostap Kostyuk.  
+**Romania:** Silvestru Lungoci, Mihai Lăcătușu, Constantin Sofian, Sabin Mureșan, Pechea Constantin, Daniel Pop, Alexandru Anton, Răzvan Krivach.  
+**Ranska:** Max Brumberg,Nicolas Bras, Emmanuelle Troy.  
+**Siperia, Venäjä:** Vladiswar Nadishana, Svetlana Kondesyuk, Dmitri "Dima" Demin, Alexey Belkin, Aleksandr Leonov, Sergey Starostin, Viktor Klimov, Alex Derevlev.  
+**Tšekki:** Marian Friedl, Jiří Stivín.  
+**Unkari:** Mihály Borbély, Lambert Lédeczy, Kerényi Róbert, Boglarka Raksanyi, Zoltán Székely.  
+**Puola:** Jacek Hałas.  
+**Belgia:** Winne Clement.  
+**Iso-Britannia:** Nigel Shaw.  
+**Espanja:** Pablo Canalís, Luis Delgado.  
+**Italia:** Marco Ferrari.  
+**Etelä-Afrikka:** Pedro Espi-Sanchis, Sazi Dlamini.  
+**Uganda:** Kibulo.  
+**Australia:** Aviva Endean.  
 **Chile:** Nano Stern.
 **Skotlanti:** Paul Towndrow.
-**USA:** Bob Rychlik.
+**USA:** Bob Rychlik, Stuart Brotman, David Rothenberg, Bohdan Hilash.  
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="/images/extrahole.jpg" alt="Lisäsormiaukollinen pitkähuilun soitto-ote" style="max-width: 100%; height: auto;" />
