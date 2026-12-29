@@ -11,6 +11,8 @@ draft: false
 
 Pitkähuilun erikoisuus on siitä saatava asteikko, harmoninen yläsävelsarja. Asteikko soitetaan alhaalta ylöspäin puhalluksen voimakkuutta lisäten (puhalletaan "nopeammin") ja putken loppupäätä vuoroin avaamalla (avotekniikka) ja sulkemalla (tukkotekniikka).
 
+Kuuntele pitkähuilumusiikkia: [Spotify-soittolista](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq) · [YouTube-soittolista](https://www.youtube.com/playlist?list=PLzMPAFZ7zR-Rynlh15-0FRj2lKV333Uct) · [Julkaisut](/julkaisut/)
+
 Yläsävelasteikolla on useimmiten vaikeaa saada soitettua muiden soittimien melodioita. Tästä johtuen yläsävelhuilulle soitetut ja sävelletyt kappaleet eivät kuulosta välttämättä aluksi ollenkaan tutuilta tai helposti mieleen jääviltä. Pitkähuilu on luonteeltaan improvisointiin kannustava. Timo Leisiön haastattelema Mikko Asunta kuvaili asiaa seuraavasti: ”Tässä soitossa on vähä sama asia niin kun keskustelussa, ja sanotaan esimerkiksi laulurastaankin laulussa, että siinä tulee mieleenjohtumia, joka voi johtaa ihan erilaisiin tahteihin ja äänialoihin.”
 
 Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaattomasti saman puhallusvoimakkuuden omaavien tukko- ja avotekniikalla saatavien sävelien väliltä. Putken osittaisen sulkemisen voi tehdä joko yhdellä tai useammalla sormella. Useampaa sormea apuna käyttäessä putken pää peitetään esim. kahdella sormella ja toisen sormen nosto pois avaa putken pään osittain esim. puoliksi.

@@ -14,6 +14,10 @@ aliases:
 The speciality of the overtone flute is the characteristic scale, harmonic overtone scale. The scale can be played from low to high by growing the hardiness of the blowing (like you were blowing “faster”) and alternately closing (closed tones) and opening (open tones) the flute end. With overtone scale it is somewhat difficult to transfer melodies from other instruments. The characteristic scale is the reason why the melodies played with overtone flute may not sound familiar at all in the beginning. It is often easier to make up your own melodies or to improvise, which is quite fluent way to play the overtone flute.
 </p>
 
+<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
+Listen to overtone flute music: <a href="https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq">Spotify playlist</a> · <a href="https://www.youtube.com/playlist?list=PLzMPAFZ7zR-Rynlh15-0FRj2lKV333Uct">YouTube playlist</a> · <a href="/en/julkaisut/">Publications</a>
+</p>
+
 <div class="tc pv2" style="margin-bottom: 2rem;">
   <img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Jonas Simonson, Kirsi Ojala & Kristiina Ilmonen" style="max-width: 100%; height: auto; border-radius: 2px;">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Jonas Simonson, Kirsi Ojala & Kristiina Ilmonen. Photo by Sascha Kajic</p>
