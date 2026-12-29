@@ -8,9 +8,7 @@ draft: false
 
 {{< listsearch placeholder="Hae linkeistä…" noresults="Ei osumia" singular="%d osuma" plural="%d osumaa" >}}
 
-*Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
-
-* [http://www.ofsdal.no/fl%C3%B8yter.php](http://www.ofsdal.no/fl%C3%B8yter.php)
+Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
 
 Eräs YouTubesta löytyvä ohje pitkähuilun rakennukseen: [https://www.youtube.com/watch?v=qzOLO5YHL9Q](https://www.youtube.com/watch?v=qzOLO5YHL9Q)
 
@@ -27,7 +25,7 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [http://maxbrumbergflutes.eu/](http://maxbrumbergflutes.eu/)
 * [http://shop.nadishana.com](http://shop.nadishana.com)
 * [http://www.fujaraflutes.com/overtone-flutes/](http://www.fujaraflutes.com/overtone-flutes/)
-* [http://www.ofsdal.no/](http://www.ofsdal.no/)
+* Steinar Ofsdal, seljefløyte (Norja): [https://www.ofsdal.no/fl%C3%B8yter.php](https://www.ofsdal.no/fl%C3%B8yter.php)
 * [http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm](http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm)
 * [http://www.afolk.hu](https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html)
 * Soundwell, sälgflöjt (Ruotsi): [https://soundwell.com/butik/salgflojt/](https://soundwell.com/butik/salgflojt/) ja multiflöjt: [https://soundwell.com/butik/multiflojt](https://soundwell.com/butik/multiflojt)

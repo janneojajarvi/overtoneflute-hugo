@@ -10,9 +10,6 @@ aliases:
 Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
-  <a href="https://www.ofsdal.no/fl%C3%B8yter.php" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.ofsdal.no/fløyter.php</a><br />
-  
-<br />
   How to build an overtone flute?: <a href="https://www.youtube.com/watch?v=qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.youtube.com/watch?v=qzOLO5YHL9Q</a>
 </p>
 
@@ -37,7 +34,7 @@ Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=g
   <a href="http://maxbrumbergflutes.eu/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">http://maxbrumbergflutes.eu/</a><br />
   <a href="http://shop.nadishana.com" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">http://shop.nadishana.com</a><br />
   <a href="http://www.fujaraflutes.com/overtone-flutes/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">http://www.fujaraflutes.com/overtone-flutes/</a><br />
-  <a href="https://www.ofsdal.no/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.ofsdal.no/</a><br />
+  Steinar Ofsdal, seljefløyte (Norway): <a href="https://www.ofsdal.no/fl%C3%B8yter.php" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.ofsdal.no/fløyter.php</a><br />
   <a href="http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm</a><br />
   <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html</a><br />
   <a href="https://soundwell.com/butik/salgflojt/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Soundwell, sälgflöjt (Sweden)</a><br />
