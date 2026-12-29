@@ -16,22 +16,22 @@ Rakennusohjeita verkossa:
 
 <ul style="line-height: 1.8; margin-bottom: 1.5rem;">
   
-  <li><a href="http://www.roima.fi/teeitsesoitin.htm" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Mikko Perkoilan ja Erkki Okkosen ohjeet</a> (muovinen huilu, puinen tulppa)</li>
-  <li><a href="https://youtu.be/qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Nicolas Brasin rakennusohje Youtubessa</a> (muovinen huilu, puinen tulppa)</li>
-  <li><a href="https://www.youtube.com/watch?v=gr89-Ofq0GM" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Dizu Plaatjiesin rakennusohje Youtubessa</a> (eteläafrikkalainen moderni versio nimeltään umtshingo, jossa ei ole tulppaa)</li>
-  <li><a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Blåsemaker: yläsävelhuilulaskuri</a> (mitat ja viritys)</li>
-  <li><a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Oslon yliopisto: seljefløyten teko pajun kuoresta</a> (norjaksi)</li>
-  <li><a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norwegian Crafts Institute: pitkä seljefløyte, perinteenkantajan menetelmä</a> (englanniksi)</li>
-  <li><a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norges speiderforbund: seljefløyte-ohje kuvineen</a> (norjaksi)</li>
-  <li><a href="https://ofsdal.com/resources/06%20-%20seljefl%C3%B8yte.pdf" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Steinar Ofsdal: Seljefløyte (PDF)</a> (englanniksi, seljefløyten teko pajun kuoresta)</li>
-  <li><a href="http://www.norcalspelmanslag.org/ncsnlf2002/ncsnlf2002c.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Sarah Kirton: PVC-pitkähuilun ohje mitoineen</a> (englanniksi)</li>
-  <li><a href="https://atomicshrimp.com/post/2016/05/28/Making-A-Koncovka-%28Slovak-Wooden-Flute%29" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Atomic Shrimp: koncovkan teko</a> (englanniksi)</li>
-  <li><a href="https://www.fujara.sk/faq/koncovka.htm" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Fujara.sk: miten koncovka tehdään</a> (englanniksi)</li>
-  <li><a href="https://fi.wikipedia.org/wiki/Pajupilli" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Pajupilli – Wikipedia</a></li>
+  <li><a href="http://www.roima.fi/teeitsesoitin.htm" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Mikko Perkoilan ja Erkki Okkosen ohjeet</a> (muovinen huilu, puinen tulppa)</li>
+  <li><a href="https://youtu.be/qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nicolas Brasin rakennusohje Youtubessa</a> (muovinen huilu, puinen tulppa)</li>
+  <li><a href="https://www.youtube.com/watch?v=gr89-Ofq0GM" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Dizu Plaatjiesin rakennusohje Youtubessa</a> (eteläafrikkalainen moderni versio nimeltään umtshingo, jossa ei ole tulppaa)</li>
+  <li><a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Blåsemaker: yläsävelhuilulaskuri</a> (mitat ja viritys)</li>
+  <li><a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Oslon yliopisto: seljefløyten teko pajun kuoresta</a> (norjaksi)</li>
+  <li><a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norwegian Crafts Institute: pitkä seljefløyte, perinteenkantajan menetelmä</a> (englanniksi)</li>
+  <li><a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norges speiderforbund: seljefløyte-ohje kuvineen</a> (norjaksi)</li>
+  <li><a href="https://ofsdal.com/resources/06%20-%20seljefl%C3%B8yte.pdf" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Steinar Ofsdal: Seljefløyte (PDF)</a> (englanniksi, seljefløyten teko pajun kuoresta)</li>
+  <li><a href="http://www.norcalspelmanslag.org/ncsnlf2002/ncsnlf2002c.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Sarah Kirton: PVC-pitkähuilun ohje mitoineen</a> (englanniksi)</li>
+  <li><a href="https://atomicshrimp.com/post/2016/05/28/Making-A-Koncovka-%28Slovak-Wooden-Flute%29" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Atomic Shrimp: koncovkan teko</a> (englanniksi)</li>
+  <li><a href="https://www.fujara.sk/faq/koncovka.htm" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Fujara.sk: miten koncovka tehdään</a> (englanniksi)</li>
+  <li><a href="https://fi.wikipedia.org/wiki/Pajupilli" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Pajupilli – Wikipedia</a></li>
 </ul>
 
 <p style="margin-bottom: 1.5rem;">
-Lisäksi Youtubesta löytyy runsaasti rakennusohjeita hakusanoilla: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">how to make overtone flute</a>
+Lisäksi Youtubesta löytyy runsaasti rakennusohjeita hakusanoilla: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">how to make overtone flute</a>
 </p>
 
 <p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
@@ -78,5 +78,5 @@ Alkuperäinen pitkähuilu tehdään pajun kuoresta, ja se onnistuu vain kevääl
 </p>
 
 <p style="font-size: 0.9rem; color: #a0aec0; margin-bottom: 1.5rem;">
-Lähteet: <a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Oslon yliopisto</a>; <a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norwegian Crafts Institute</a> (perinteenkantaja Jon Bojer Godal); <a href="https://collections.ed.ac.uk/mimed/record/15803" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Edinburghin yliopiston kokoelma</a>; <a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norges speiderforbund</a>.
+Lähteet: <a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Oslon yliopisto</a>; <a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norwegian Crafts Institute</a> (perinteenkantaja Jon Bojer Godal); <a href="https://collections.ed.ac.uk/mimed/record/15803" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Edinburghin yliopiston kokoelma</a>; <a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norges speiderforbund</a>.
 </p>

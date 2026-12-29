@@ -46,7 +46,7 @@ Whether you are a beginner looking for your first tutorial or a professional sea
 </ul>
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
-<a href="https://janneojajarvi.com/" target="_blank" style="color: #ed8936; text-decoration: underline;">https://janneojajarvi.com/</a>
+<a href="https://janneojajarvi.com/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://janneojajarvi.com/</a>
 </p>
 
 <div class="tc pv2" style="margin-bottom: 2.5rem;">
@@ -98,7 +98,7 @@ Whether you are a beginner looking for your first tutorial or a professional sea
     </select>
   </div>
 
-  <button type="submit" style="background-color: #ed8936; color: #1a202c; font-weight: bold; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">
+  <button type="submit" style="background-color: #f0c040; color: #1a202c; font-weight: bold; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">
     Send Message
   </button>
 

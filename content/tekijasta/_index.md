@@ -75,7 +75,7 @@ Voit ottaa yhteyttä lähettämällä sähköpostia osoitteeseen tai täyttämä
     </select>
   </div>
 
-  <button type="submit" style="background-color: #ed8936; color: #1a202c; font-weight: bold; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">
+  <button type="submit" style="background-color: #f0c040; color: #1a202c; font-weight: bold; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">
     Lähetä viesti
   </button>
 

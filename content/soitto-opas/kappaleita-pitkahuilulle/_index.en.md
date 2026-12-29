@@ -18,53 +18,53 @@ aliases:
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Easy</h3>
 
 <div style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0;">
-  <div>📄 <a href="/pdf/ukko-nooa-1.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Ukko-nooa</a></div>
-  <div>📄 <a href="/pdf/pitkisblues1.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Pitkisblues 1</a></div>
-  <div>📄 <a href="/pdf/halling-one.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Halling one</a></div>
-  <div>📄 <a href="/pdf/polska-fran-roros.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Polska från Røros</a></div>
-  <div>📄 <a href="/pdf/pajupuun-iltasatu.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Pajupuun iltasatu</a></div>
-  <div>📄 <a href="/pdf/waltz-one.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Waltz one</a></div>
-  <div>📄 <a href="/pdf/vals-fracc8an-acc8asen.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Vals från Åsen</a></div>
-  <div>📄 <a href="/pdf/koti-polka.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Koti polka</a></div>
-  <div>📄 <a href="/pdf/labajalg-torupillilugu-2.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Labajalg "Torupillilugu"</a></div>
-  <div>📄 <a href="/pdf/leikade-liiso.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Leikade liiso</a></div>
-  <div>📄 <a href="/pdf/halling-from-bohuslaen.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Halling från Bohuslän</a></div>
+  <div>📄 <a href="/pdf/ukko-nooa-1.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Ukko-nooa</a></div>
+  <div>📄 <a href="/pdf/pitkisblues1.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Pitkisblues 1</a></div>
+  <div>📄 <a href="/pdf/halling-one.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Halling one</a></div>
+  <div>📄 <a href="/pdf/polska-fran-roros.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Polska från Røros</a></div>
+  <div>📄 <a href="/pdf/pajupuun-iltasatu.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Pajupuun iltasatu</a></div>
+  <div>📄 <a href="/pdf/waltz-one.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Waltz one</a></div>
+  <div>📄 <a href="/pdf/vals-fracc8an-acc8asen.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Vals från Åsen</a></div>
+  <div>📄 <a href="/pdf/koti-polka.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Koti polka</a></div>
+  <div>📄 <a href="/pdf/labajalg-torupillilugu-2.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Labajalg "Torupillilugu"</a></div>
+  <div>📄 <a href="/pdf/leikade-liiso.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Leikade liiso</a></div>
+  <div>📄 <a href="/pdf/halling-from-bohuslaen.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Halling från Bohuslän</a></div>
 </div>
 
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.4rem;">Medium</h3>
 
 <div style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0;">
-  <div>📄 <a href="/pdf/mardi-tandi-polka-2.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Mardi tandi polka</a></div>
-  <div>📄 <a href="/pdf/saunan-sammalilla-1.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Saunan sammalilla</a></div>
-  <div>📄 <a href="/pdf/polska-fran-bohuslan.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Polska från Bohuslän</a></div>
-  <div>📄 <a href="/pdf/ylasavelmoottori.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Yläsävelmoottori</a></div>
-  <div>📄 <a href="/pdf/wind-engine.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Wing engine</a></div>
-  <div>📄 <a href="/pdf/torupilli-jussi-lugu-nr-21.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Torupilli Jussi lugu nr. 21</a></div>
+  <div>📄 <a href="/pdf/mardi-tandi-polka-2.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Mardi tandi polka</a></div>
+  <div>📄 <a href="/pdf/saunan-sammalilla-1.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Saunan sammalilla</a></div>
+  <div>📄 <a href="/pdf/polska-fran-bohuslan.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Polska från Bohuslän</a></div>
+  <div>📄 <a href="/pdf/ylasavelmoottori.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Yläsävelmoottori</a></div>
+  <div>📄 <a href="/pdf/wind-engine.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Wing engine</a></div>
+  <div>📄 <a href="/pdf/torupilli-jussi-lugu-nr-21.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Torupilli Jussi lugu nr. 21</a></div>
 </div>
 
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.4rem;">Containing half-holes</h3>
 
 <div style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0;">
-  <div>📄 <a href="/pdf/pitkisblues2.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Pitkisblues 2</a></div>
-  <div>📄 <a href="/pdf/oikotie.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Oikotie</a></div>
-  <div>📄 <a href="/pdf/nordfjordhallingen.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Nordfjordhallingen</a></div>
-  <div>📄 <a href="/pdf/salgfloytism.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Sälgflöjtism</a></div>
+  <div>📄 <a href="/pdf/pitkisblues2.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Pitkisblues 2</a></div>
+  <div>📄 <a href="/pdf/oikotie.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Oikotie</a></div>
+  <div>📄 <a href="/pdf/nordfjordhallingen.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Nordfjordhallingen</a></div>
+  <div>📄 <a href="/pdf/salgfloytism.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Sälgflöjtism</a></div>
 </div>
 
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.4rem;">Difficult</h3>
 
 <div style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0;">
-  <div>📄 <a href="/pdf/veitsen-teralla.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Veitsen terällä</a></div>
-  <div>📄 <a href="/pdf/fundrar.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Fundrar</a></div>
-  <div>📄 <a href="/pdf/taklax-1034-pitkis.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Taklax 1034</a></div>
-  <div>📄 <a href="/pdf/a-taklax.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">A-taklax (Taklax 939)</a></div>
-  <div>📄 <a href="/pdf/satiaisen-polska.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Satiaisen polska</a></div>
-  <div>📄 <a href="/pdf/taklax-958-pitkis.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Taklax 958</a></div>
-  <div>📄 <a href="/pdf/emma-valssi.pdf" target="_blank" style="color: #ed8936; text-decoration: underline;">Emma-valssi</a></div>
+  <div>📄 <a href="/pdf/veitsen-teralla.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Veitsen terällä</a></div>
+  <div>📄 <a href="/pdf/fundrar.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Fundrar</a></div>
+  <div>📄 <a href="/pdf/taklax-1034-pitkis.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Taklax 1034</a></div>
+  <div>📄 <a href="/pdf/a-taklax.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">A-taklax (Taklax 939)</a></div>
+  <div>📄 <a href="/pdf/satiaisen-polska.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Satiaisen polska</a></div>
+  <div>📄 <a href="/pdf/taklax-958-pitkis.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Taklax 958</a></div>
+  <div>📄 <a href="/pdf/emma-valssi.pdf" target="_blank" style="color: #f0c040; text-decoration: underline;">Emma-valssi</a></div>
 </div>
 
 <p style="font-size: 1rem; line-height: 1.6; margin-top: 2rem; margin-bottom: 2rem;">
-MORE WILLOW FLUTE TUNES IN PDF BOOK "TRADITIONAL FOLK TUNES FOR WILLOW FLUTE". <a href="https://payhip.com/b/n04oe" target="_blank" style="color: #ed8936; text-decoration: underline; font-weight: bold;">BUY HERE.</a>
+MORE WILLOW FLUTE TUNES IN PDF BOOK "TRADITIONAL FOLK TUNES FOR WILLOW FLUTE". <a href="https://payhip.com/b/n04oe" target="_blank" style="color: #f0c040; text-decoration: underline; font-weight: bold;">BUY HERE.</a>
 </p>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">

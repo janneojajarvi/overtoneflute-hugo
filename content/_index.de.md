@@ -14,7 +14,7 @@ aliases:
 </div>
 
 <h2 style="color: #ffffff; font-size: 1.8rem; margin-bottom: 0.5rem;">Die finnische Obertonflöte und Weidenflöte</h2>
-<h3 style="color: #ed8936; font-size: 1.4rem; margin-top: 0; margin-bottom: 1.5rem;">Die Magie der finnischen Obertonflöte</h3>
+<h3 style="color: #f0c040; font-size: 1.4rem; margin-top: 0; margin-bottom: 1.5rem;">Die Magie der finnischen Obertonflöte</h3>
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Die Obertonflöte (auf Finnisch <em>pitkähuilu</em>) ist eines der ältesten und faszinierendsten Instrumente der nordischen Musiktradition. Bei overtoneflute.fi widmen wir uns der Erhaltung dieses einzigartigen Erbes durch Instrumente, die sowohl Tradition als auch moderne Qualität vereinen.

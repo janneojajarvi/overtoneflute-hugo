@@ -1,13 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+/* Yksi korostusväri koko sivustolle: kulta (jo navigaatiossa käytössä) */
+:root {
+  --accent: #f0c040;
+  --bg: #15222e;
+  --bg-raised: #1c2f3f;
+  --text: #e2e8f0;
+}
+
 /* Tummansininen taustaväri koko sivustolle */
 body, main, header, article, footer, .bg-near-black {
-  background-color: #15222e !important;
+  background-color: var(--bg) !important;
   color: #e2e8f0 !important;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
 }
 
-h1, .f1 {
-  font-weight: 300 !important;
+/* Otsikkotypografia: Alegreya (serif), leipäteksti pysyy järjestelmäfonttina.
+   Fallbackit kattavat myös JP/ZH-sivut, joilla Alegreya ei kata merkistöä. */
+h1, h2, h3, h4, h5, h6, .f1, .site-title a {
+  font-family: "Alegreya", Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", "Songti SC", "SimSun", serif !important;
   color: #ffffff !important;
+  letter-spacing: 0.01em;
+}
+
+h1, .f1 {
+  font-weight: 600 !important;
+}
+
+h2, h3, h4, h5, h6 {
+  font-weight: 600 !important;
 }
 
 /* Varmistetaan, että ylätunniste ei leikkaa valikkoja piiloon */
@@ -33,7 +54,7 @@ header, .site-header, nav {
 
 /* Keltaiset linkit */
 a.gold-link, .gold-link, .gold {
-  color: #f0c040 !important;
+  color: var(--accent) !important;
   text-decoration: underline !important;
   font-size: 1.05rem !important;
   font-weight: 500 !important;
@@ -50,7 +71,8 @@ a.gold-link:hover {
   top: 100% !important;
   left: 50% !important;
   transform: translateX(-50%) !important;
-  background-color: #ffffff !important;
+  background-color: var(--bg-raised) !important;
+  border: 1px solid rgba(240, 192, 64, 0.35) !important;
   min-width: 250px !important;
   box-shadow: 0px 8px 16px rgba(0,0,0,0.4) !important;
   padding: 16px !important;
@@ -85,15 +107,15 @@ a.gold-link:hover {
 
 
 .custom-dropdown li a {
-  color: #d69e2e !important;
+  color: var(--text) !important;
   font-size: 1rem !important;
   text-decoration: underline !important;
   font-weight: 500 !important;
   display: block !important;
 }
 
-.custom-dropdown li a:hover {
-  color: #b7791f !important;
+.custom-dropdown li a:hover, .custom-dropdown li a:focus {
+  color: var(--accent) !important;
 }
 
 .mw8 {
@@ -105,12 +127,12 @@ p, li, span, strong, em, .page-paragraph, .nested-links {
   color: #e2e8f0 !important;
 }
 
-/* Varmistetaan myös otsikkojen kirkkaus */
-h2, h3, h4, h5, h6 {
-  color: #ffffff !important;
+article a, .nested-copy-line-height a {
+  color: var(--accent) !important;
+  text-decoration: underline;
 }
 
-article a, .nested-copy-line-height a {
-  color: #ed8936 !important;
-  text-decoration: underline;
+article a:hover, .nested-copy-line-height a:hover,
+article a:focus, .nested-copy-line-height a:focus {
+  color: #ffffff !important;
 }

@@ -33,7 +33,7 @@ Listening closely to the overtone scale helps your ear adapt to its characterist
  <!-- Formspree-lomake -->
 <form action="https://formspree.io/f/moejpdvb" method="POST" style="max-width: 400px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1rem;">
   <input type="email" name="email" placeholder="Your email address" required style="padding: 10px; font-size: 1rem; border-radius: 4px; border: 1px solid #ccc;">
-  <button type="submit" style="padding: 10px 20px; font-size: 1rem; background-color: #ed8936; color: white; border: none; border-radius: 4px; cursor: pointer;">Join the Global Community</button>
+  <button type="submit" style="padding: 10px 20px; font-size: 1rem; background-color: #f0c040; color: white; border: none; border-radius: 4px; cursor: pointer;">Join the Global Community</button>
 </form>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">

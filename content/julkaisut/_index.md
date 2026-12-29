@@ -15,7 +15,7 @@ Tässä epäsäännöllisen säännöllisesti päivittyvä lista pitkähuiluun l
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
 
 Goss, Catherine. 2023. Tunes for Willow Flutes.<br />
-Ojajärvi, Janne: <a href="https://kansanmusiikkiliitto.fi/tuote/ojajarvi-janne-pitkahuilu-opas-sormireiattomien-ylasavelhuilujen-soittamiseen-ja-rakentamiseen" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Pitkähuilu – Opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</a> (2022).
+Ojajärvi, Janne: <a href="https://kansanmusiikkiliitto.fi/tuote/ojajarvi-janne-pitkahuilu-opas-sormireiattomien-ylasavelhuilujen-soittamiseen-ja-rakentamiseen" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Pitkähuilu – Opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</a> (2022).
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Äänitteet</h3>

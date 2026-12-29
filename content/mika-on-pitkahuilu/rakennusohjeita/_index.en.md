@@ -14,21 +14,21 @@ Building instructions online:
 </p>
 
 <ul style="line-height: 1.8; margin-bottom: 1.5rem;">
-  <li><a href="https://youtu.be/qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Nicolas Bras: building tutorial on YouTube</a> (plastic flute, wooden plug)</li>
-  <li><a href="https://www.youtube.com/watch?v=gr89-Ofq0GM" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Dizu Plaatjies: building tutorial on YouTube</a> (South African umtshingo, no plug)</li>
-  <li><a href="http://www.roima.fi/teeitsesoitin.htm" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Mikko Perkoila and Erkki Okkonen: instructions</a> (in Finnish; plastic flute, wooden plug)</li>
-  <li><a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Blåsemaker: overtone flute calculator</a> (dimensions and tuning)</li>
-  <li><a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">University of Oslo: making a seljefløyte from willow bark</a> (in Norwegian)</li>
-  <li><a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norwegian Crafts Institute: the long willow flute, a tradition bearer’s method</a></li>
-  <li><a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norges speiderforbund: seljefløyte instructions with pictures</a> (in Norwegian)</li>
-  <li><a href="https://ofsdal.com/resources/06%20-%20seljefl%C3%B8yte.pdf" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Steinar Ofsdal: Seljefløyte (PDF)</a> (making a willow-bark flute, in English)</li>
-  <li><a href="http://www.norcalspelmanslag.org/ncsnlf2002/ncsnlf2002c.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Sarah Kirton: PVC willow flute instructions with dimensions</a></li>
-  <li><a href="https://atomicshrimp.com/post/2016/05/28/Making-A-Koncovka-%28Slovak-Wooden-Flute%29" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Atomic Shrimp: making a koncovka</a></li>
-  <li><a href="https://www.fujara.sk/faq/koncovka.htm" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Fujara.sk: how is the koncovka made</a></li>
+  <li><a href="https://youtu.be/qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nicolas Bras: building tutorial on YouTube</a> (plastic flute, wooden plug)</li>
+  <li><a href="https://www.youtube.com/watch?v=gr89-Ofq0GM" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Dizu Plaatjies: building tutorial on YouTube</a> (South African umtshingo, no plug)</li>
+  <li><a href="http://www.roima.fi/teeitsesoitin.htm" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Mikko Perkoila and Erkki Okkonen: instructions</a> (in Finnish; plastic flute, wooden plug)</li>
+  <li><a href="https://www.blasemaker.no/en/ressursar/tools/overtone-flute-calculator/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Blåsemaker: overtone flute calculator</a> (dimensions and tuning)</li>
+  <li><a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">University of Oslo: making a seljefløyte from willow bark</a> (in Norwegian)</li>
+  <li><a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norwegian Crafts Institute: the long willow flute, a tradition bearer’s method</a></li>
+  <li><a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norges speiderforbund: seljefløyte instructions with pictures</a> (in Norwegian)</li>
+  <li><a href="https://ofsdal.com/resources/06%20-%20seljefl%C3%B8yte.pdf" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Steinar Ofsdal: Seljefløyte (PDF)</a> (making a willow-bark flute, in English)</li>
+  <li><a href="http://www.norcalspelmanslag.org/ncsnlf2002/ncsnlf2002c.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Sarah Kirton: PVC willow flute instructions with dimensions</a></li>
+  <li><a href="https://atomicshrimp.com/post/2016/05/28/Making-A-Koncovka-%28Slovak-Wooden-Flute%29" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Atomic Shrimp: making a koncovka</a></li>
+  <li><a href="https://www.fujara.sk/faq/koncovka.htm" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Fujara.sk: how is the koncovka made</a></li>
 </ul>
 
 <p style="margin-bottom: 1.5rem;">
-You can find many more tutorial videos on YouTube with the keywords: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">how to make overtone flute</a>
+You can find many more tutorial videos on YouTube with the keywords: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">how to make overtone flute</a>
 </p>
 
 <p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
@@ -51,7 +51,7 @@ The original pitkähuilu is made from willow bark, and only in spring, when the 
 </p>
 
 <p style="font-size: 0.9rem; color: #a0aec0; margin-bottom: 1.5rem;">
-Sources: <a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">University of Oslo</a>; <a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norwegian Crafts Institute</a> (tradition bearer Jon Bojer Godal); <a href="https://collections.ed.ac.uk/mimed/record/15803" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">University of Edinburgh collection</a>; <a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #ed8936; text-decoration: underline;">Norges speiderforbund</a>.
+Sources: <a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/s/sevje.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">University of Oslo</a>; <a href="https://safeguardingpractices.com/good-practice/long-willow-flute-safeguarding-an-embodied-practice/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norwegian Crafts Institute</a> (tradition bearer Jon Bojer Godal); <a href="https://collections.ed.ac.uk/mimed/record/15803" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">University of Edinburgh collection</a>; <a href="http://speiding.no/speiderprogram/speiderbasen/aktiviteter/seljefloyte" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Norges speiderforbund</a>.
 </p>
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">
