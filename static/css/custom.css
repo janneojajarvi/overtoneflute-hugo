@@ -260,3 +260,64 @@ article a:focus, .nested-copy-line-height a:focus {
   font-size: 0.9rem;
   color: #a0aec0;
 }
+
+/* Etusivun osakortit */
+.section-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.section-card {
+  display: block;
+  background-color: var(--bg-raised);
+  border: 1px solid rgba(240, 192, 64, 0.35);
+  border-radius: 4px;
+  overflow: hidden;
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.section-card:hover,
+.section-card:focus {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.section-card img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.section-card-body {
+  display: block;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.section-card-title {
+  display: block;
+  font-family: Alegreya, Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.3rem;
+}
+
+.section-card-text {
+  display: block;
+  color: #cbd5e0;
+  line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+  .section-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section-card img {
+    height: 140px;
+  }
+}

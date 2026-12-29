@@ -30,6 +30,13 @@ Learn to play the overtone flute (willow flute) with our free tutorials, sheet m
 The objective of this site is to offer as much information, self-study material, repertoire (sheets & audio) and listening tips on the Scandinavian overtone flute, in one place. This site focuses especially on side-blown overtone flutes with no tone holes, though all the exercises and tunes can be played with most of the overtone flutes (with no tone holes).
 
 Check out our [free fingering charts for willow flute](soitto-opas/sormitusmerkinnat/) here.
+<nav class="section-cards" aria-label="Site sections">
+<a class="section-card" href="/en/mika-on-pitkahuilu/"><img src="/images/erilaisia-pitkahuiluja.jpg" alt="A collection of various overtone flutes in different sizes." loading="lazy"><span class="section-card-body"><span class="section-card-title">What is the pitkähuilu?</span><span class="section-card-text">The instrument, its structure and history.</span></span></a>
+<a class="section-card" href="/en/soitto-opas/"><img src="/images/soittoasento.jpg" alt="Playing position of the overtone flute. Musician: Janne Ojajärvi." loading="lazy"><span class="section-card-body"><span class="section-card-title">Playing guide</span><span class="section-card-text">Start playing: exercises and tunes.</span></span></a>
+<a class="section-card" href="/en/mika-on-pitkahuilu/hankinta/"><img src="/images/d-pitkahuilu.jpg" alt="D-tuned pitkähuilu built by Kirsi Vinkki." loading="lazy"><span class="section-card-body"><span class="section-card-title">Getting and making</span><span class="section-card-text">Where to get a flute — or how to make one.</span></span></a>
+<a class="section-card" href="/en/julkaisut/"><img src="/images/bassopitkahuilu.jpg" alt="Bass overtone flute crafted by Vladiswar Nadishana." loading="lazy"><span class="section-card-body"><span class="section-card-title">Listen</span><span class="section-card-text">Recordings and listening tips.</span></span></a>
+</nav>
+
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Video of the week</h3>
 <div id="weekly-video-container" style="margin: 20px 0;">
   <!-- Viikon video latautuu tähän -->

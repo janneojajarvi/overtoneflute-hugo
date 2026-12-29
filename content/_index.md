@@ -44,6 +44,13 @@ aliases:
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Tämä sivusto pyrkii tarjoamaan tietoa, oppimateriaalia, ohjelmistoa (nuotteineen ja ääninäytteineen) sekä kuunteluvinkkejä soittimesta jota kutsutaan muun muassa nimillä pitkähuilu ja yläsävelhuilu. Tässä tapauksessa yläsävelhuilusta puhuttaessa viitataan sormiaukottomaan sivusta tai päästä puhallettavaan huiluun.
 </p>
+<nav class="section-cards" aria-label="Sivuston osat">
+<a class="section-card" href="/mika-on-pitkahuilu/"><img src="/images/erilaisia-pitkahuiluja.jpg" alt="Erilaisia pitkähuiluja" loading="lazy"><span class="section-card-body"><span class="section-card-title">Mikä on pitkähuilu?</span><span class="section-card-text">Soitin, sen rakenne ja historia.</span></span></a>
+<a class="section-card" href="/soitto-opas/"><img src="/images/soittoasento.jpg" alt="Pitkähuilun soittoasento" loading="lazy"><span class="section-card-body"><span class="section-card-title">Soitto-opas</span><span class="section-card-text">Aloita soittaminen: harjoitukset ja kappaleet.</span></span></a>
+<a class="section-card" href="/mika-on-pitkahuilu/hankinta/"><img src="/images/d-pitkahuilu.jpg" alt="D-pitkähuilu, rakentanut Kirsi Vinkki" loading="lazy"><span class="section-card-body"><span class="section-card-title">Hankinta ja rakentaminen</span><span class="section-card-text">Mistä huilu — tai miten se tehdään itse.</span></span></a>
+<a class="section-card" href="/julkaisut/"><img src="/images/bassopitkahuilu.jpg" alt="Bassopitkähuilu, rakentanut Vladiswar Nadishana" loading="lazy"><span class="section-card-body"><span class="section-card-title">Kuuntele</span><span class="section-card-text">Äänitteet ja kuunteluvinkit.</span></span></a>
+</nav>
+
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Video of the week</h3>
 <div id="weekly-video-container" style="margin: 20px 0;">
   <!-- Viikon video latautuu tähän -->
