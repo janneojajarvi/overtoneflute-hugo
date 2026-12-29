@@ -227,3 +227,36 @@ article a:focus, .nested-copy-line-height a:focus {
     box-sizing: border-box !important;
   }
 }
+
+/* Listasivujen haku (Julkaisut, Linkit) */
+.list-search {
+  margin: 0 0 1.5rem;
+}
+
+.list-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.9rem;
+  background-color: var(--bg-raised);
+  border: 1px solid rgba(240, 192, 64, 0.45);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 1rem;
+  color-scheme: dark;
+}
+
+.list-search-input::placeholder {
+  color: #a0aec0;
+}
+
+.list-search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(240, 192, 64, 0.25);
+}
+
+.list-search-status {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: #a0aec0;
+}

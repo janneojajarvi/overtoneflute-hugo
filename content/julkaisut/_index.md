@@ -10,6 +10,8 @@ draft: false
 Tässä epäsäännöllisen säännöllisesti päivittyvä lista pitkähuiluun liittyvistä julkaisuista sekä pitkähuilun soittoa sisältävistä äänitteistä. Jos huomaat, että jokin julkaisu puuttuu niin vinkkaa toki :)
 </p>
 
+{{< listsearch placeholder="Hae julkaisuista…" noresults="Ei osumia" singular="%d osuma" plural="%d osumaa" >}}
+
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Nuotit</h3>
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">

@@ -1,0 +1,140 @@
+{{- /* Hakukenttä pitkille listasivuille (Julkaisut, Linkit).
+       Suodattaa sivun listakohteet (li-elementit ja <br>-erotellut rivit)
+       reaaliajassa. Otsikot piilotetaan, jos niiden alla ei ole osumia.
+       Käyttö: {{< listsearch placeholder="Hae…" noresults="Ei osumia"
+                              singular="%d osuma" plural="%d osumaa" >}} */ -}}
+<div class="list-search">
+  <input type="search" class="list-search-input" autocomplete="off"
+    placeholder="{{ .Get "placeholder" }}" aria-label="{{ .Get "placeholder" }}"
+    data-noresults="{{ .Get "noresults" }}"
+    data-singular="{{ .Get "singular" }}"
+    data-plural="{{ .Get "plural" }}">
+  <p class="list-search-status" aria-live="polite"></p>
+</div>
+<script>
+(function () {
+  var box = document.currentScript.previousElementSibling;
+  if (!box || !box.classList.contains('list-search')) return;
+  var input = box.querySelector('.list-search-input');
+  var status = box.querySelector('.list-search-status');
+  var scope = box.closest('article') || box.closest('main') || document.body;
+
+  function norm(s) {
+    return (s || '').toLowerCase()
+      .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/œ/g, 'oe')
+      .replace(/đ/g, 'd').replace(/ł/g, 'l').replace(/ß/g, 'ss')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+  function searchText(el) {
+    var text = el.textContent || '';
+    el.querySelectorAll('a[href]').forEach(function (a) { text += ' ' + a.getAttribute('href'); });
+    return norm(text);
+  }
+  function strongOnly(el) {
+    var strongs = el.querySelectorAll('strong, b');
+    if (!strongs.length) return false;
+    var strongText = '';
+    strongs.forEach(function (s) { strongText += s.textContent; });
+    return strongText.trim() !== '' &&
+      strongText.replace(/\s+/g, ' ').trim() === (el.textContent || '').replace(/\s+/g, ' ').trim();
+  }
+
+  /* Kääri <p>-elementtien <br>-erotellut rivit span-elementteihin,
+     jotta yksittäisiä rivejä (esim. albumilista) voi piilottaa. */
+  scope.querySelectorAll('p').forEach(function (p) {
+    if (box.contains(p) || !p.querySelector('br')) return;
+    var group = [];
+    function flush(br) {
+      var text = group.map(function (n) { return n.textContent || ''; }).join('').trim();
+      if (text) {
+        var span = document.createElement('span');
+        span.className = 'list-search-line';
+        p.insertBefore(span, group[0]);
+        group.forEach(function (n) { span.appendChild(n); });
+        if (br) span.appendChild(br);
+      }
+      group = [];
+    }
+    Array.prototype.slice.call(p.childNodes).forEach(function (n) {
+      if (n.nodeName === 'BR') flush(n); else group.push(n);
+    });
+    flush(null);
+  });
+
+  /* Kerää otsikot ja kohteet dokumenttijärjestyksessä. */
+  var entries = [];
+  var containers = [];
+  scope.querySelectorAll('h2, h3, h4, li, p, .list-search-line').forEach(function (el) {
+    if (box.contains(el)) return;
+    var tag = el.tagName.toLowerCase();
+    if (tag === 'h2' || tag === 'h3' || tag === 'h4') {
+      entries.push({ el: el, heading: true, level: Number(tag[1]), text: searchText(el) });
+    } else if (tag === 'li') {
+      if (el.parentElement && el.parentElement.closest('li')) return;
+      entries.push({ el: el, heading: false, text: searchText(el) });
+    } else if (el.classList.contains('list-search-line')) {
+      if (el.closest('li')) return;
+      if (strongOnly(el)) entries.push({ el: el, heading: true, level: 4, text: searchText(el) });
+      else entries.push({ el: el, heading: false, text: searchText(el) });
+    } else if (tag === 'p') {
+      if (el.querySelector('.list-search-line')) { containers.push(el); return; }
+      if (strongOnly(el)) entries.push({ el: el, heading: true, level: 4, text: searchText(el) });
+      else if (el.querySelector('a')) entries.push({ el: el, heading: false, text: searchText(el) });
+    }
+  });
+  scope.querySelectorAll('ul, ol').forEach(function (el) {
+    if (!box.contains(el)) containers.push(el);
+  });
+
+  /* Jokaiselle kohteelle sen yläotsikot (otsikko-osuma näyttää koko osion). */
+  var stack = [];
+  entries.forEach(function (entry) {
+    if (entry.heading) {
+      while (stack.length && stack[stack.length - 1].level >= entry.level) stack.pop();
+      entry.parents = stack.slice();
+      stack.push(entry);
+    } else {
+      entry.parents = stack.slice();
+    }
+  });
+
+  function apply() {
+    var tokens = norm(input.value).split(/\s+/).filter(Boolean);
+    function matches(text) {
+      return tokens.every(function (t) { return text.indexOf(t) !== -1; });
+    }
+    var visibleItems = 0;
+    entries.forEach(function (entry) {
+      if (entry.heading) return;
+      entry.visible = !tokens.length || matches(entry.text) ||
+        entry.parents.some(function (h) { return matches(h.text); });
+      if (entry.visible) visibleItems++;
+    });
+    entries.forEach(function (entry) {
+      if (entry.heading) {
+        entry.visible = !tokens.length || matches(entry.text) ||
+          entries.some(function (e) {
+            return !e.heading && e.visible && e.parents.indexOf(entry) !== -1;
+          });
+      }
+      entry.el.style.display = entry.visible ? '' : 'none';
+    });
+    containers.forEach(function (el) {
+      var anyVisible = entries.some(function (e) {
+        return e.visible && el.contains(e.el);
+      });
+      el.style.display = (!tokens.length || anyVisible) ? '' : 'none';
+    });
+    if (!tokens.length) {
+      status.textContent = '';
+    } else if (visibleItems === 0) {
+      status.textContent = input.getAttribute('data-noresults') || '';
+    } else if (visibleItems === 1) {
+      status.textContent = (input.getAttribute('data-singular') || '%d').replace('%d', visibleItems);
+    } else {
+      status.textContent = (input.getAttribute('data-plural') || '%d').replace('%d', visibleItems);
+    }
+  }
+  input.addEventListener('input', apply);
+})();
+</script>

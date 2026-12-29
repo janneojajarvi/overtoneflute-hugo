@@ -6,6 +6,8 @@ images:
 draft: false
 ---
 
+{{< listsearch placeholder="Hae linkeistä…" noresults="Ei osumia" singular="%d osuma" plural="%d osumaa" >}}
+
 *Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
 
 * [http://www.ofsdal.no/fl%C3%B8yter.php](http://www.ofsdal.no/fl%C3%B8yter.php)

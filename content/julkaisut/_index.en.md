@@ -9,6 +9,8 @@ aliases:
 Here is a list of publications related to the overtone flute and recordings featuring overtone flute playing, updated with irregular regularity. If you notice that a publication is missing, please let me know :)
 </p>
 
+{{< listsearch placeholder="Search publications…" noresults="No matches" singular="%d match" plural="%d matches" >}}
+
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Sheet music</h3>
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
