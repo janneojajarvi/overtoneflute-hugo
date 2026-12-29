@@ -14,6 +14,10 @@ Overtone flutes are predominantly hand-crafted instruments. Much like any musica
 An ideal flute choice depends heavily on your intended repertoire, personal playing touch, and stylistic preferences. For instance, players focusing on rhythmic patterns or specific closed-end techniques will require an instrument suited for those functions. Conversely, excessively thick or low flutes offer unique timbres but may require more air support when navigating high passages. Selecting the perfect instrument generally becomes easier once you have developed some foundational playing experience.
 </p>
 
+<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
+Want to make a flute yourself? See the <a href="/en/mika-on-pitkahuilu/rakennusohjeita/" style="color: #f0c040; text-decoration: underline;">building instructions</a>.
+</p>
+
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Overtone flute makers and suppliers:</h3>
 
 <ul style="line-height: 1.8; margin-bottom: 3rem; padding-left: 1.2rem;">
