@@ -93,7 +93,6 @@ Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=g
   <a href="https://catlin.ee/en/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Cätlin Mägi</a><br />
   <a href="https://www.michaelaantalova.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Michaela Antalová</a><br />
   <a href="https://www.ninapixel.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nina Pixel</a><br />
-  <a href="https://www.wardruna.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Wardruna – the seljefløyte on "Dvaledraumar" is played by Hans Fredrik Jacobsen</a><br />
   <a href="https://www.youtube.com/@kalush.orchestra" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Kalush Orchestra (YouTube, telenka)</a><br />
   <a href="https://www.avivaendean.com/biography/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Aviva Endean</a><br />
   <a href="https://www.lillebjorn.no" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Lillebjørn Nilsen</a><br />

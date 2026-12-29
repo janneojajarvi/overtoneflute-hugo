@@ -80,7 +80,6 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Cätlin Mägi](https://catlin.ee/en/)
 * [Michaela Antalová](https://www.michaelaantalova.com/)
 * [Nina Pixel](https://www.ninapixel.com/)
-* [Wardruna](https://www.wardruna.com/) – seljefløyte raidalla "Dvaledraumar" on Hans Fredrik Jacobsen
 * [Kalush Orchestra (YouTube, telenka)](https://www.youtube.com/@kalush.orchestra)
 * [Aviva Endean](https://www.avivaendean.com/biography/)
 * [Lillebjørn Nilsen](https://www.lillebjorn.no)
