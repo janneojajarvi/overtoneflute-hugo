@@ -13,8 +13,18 @@
 </div>
 <script>
 (function () {
+  /* currentScript on voimassa vain scriptin suorituksen aikana, joten
+     hakulaatikko poimitaan heti. Itse alustus odottaa DOMContentLoaded-
+     tapahtumaa: scripti on sivun yläosassa, eikä sen alapuolinen lista
+     ole vielä DOMissa scriptin ajautuessa. */
   var box = document.currentScript.previousElementSibling;
   if (!box || !box.classList.contains('list-search')) return;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+  function init() {
   var input = box.querySelector('.list-search-input');
   var status = box.querySelector('.list-search-status');
   var scope = box.closest('article') || box.closest('main') || document.body;
@@ -136,5 +146,6 @@
     }
   }
   input.addEventListener('input', apply);
+  }
 })();
 </script>
