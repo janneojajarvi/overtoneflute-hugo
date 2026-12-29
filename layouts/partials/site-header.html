@@ -5,13 +5,13 @@
     </a>
     
     <!-- Tagline -->
-    <span style="font-size: 0.85rem; color: #a0aec0; margin-left: 10px;">
+    <span class="site-tagline" style="font-size: 0.85rem; color: #a0aec0; margin-left: 10px;">
       Overtone Flute & Pitkähuilu | Tutorials, Sheet Music and Resources
     </span>
   </div>
 
   <!-- Kielivalikko -->
-  <div style="margin-top: 4px; margin-bottom: 16px; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 4px 12px;">
+  <div class="language-links" style="margin-top: 4px; margin-bottom: 16px; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 4px 12px;">
     <a href="/" style="color: #f0c040; text-decoration: underline;">Suomi</a>
     <a href="/en/" style="color: #f0c040; text-decoration: underline;">English</a>
     <a href="/jp/" style="color: #f0c040; text-decoration: underline;">日本語</a>
@@ -19,6 +19,19 @@
     <a href="/fr/" style="color: #f0c040; text-decoration: underline;">Français</a>
     <a href="/zh/" style="color: #f0c040; text-decoration: underline;">中文</a>
   </div>
+
+  <!-- Kielivalikko mobiilissa: yksi avattava valikko kuuden linkin rivin sijaan -->
+  <details class="mobile-language-menu">
+    <summary>Kieli / Language ˅</summary>
+    <ul>
+      <li><a href="/">Suomi</a></li>
+      <li><a href="/en/">English</a></li>
+      <li><a href="/jp/">日本語</a></li>
+      <li><a href="/de/">Deutsch</a></li>
+      <li><a href="/fr/">Français</a></li>
+      <li><a href="/zh/">中文</a></li>
+    </ul>
+  </details>
 
   <!-- Navigointivalikko (piilotetaan japaninkieliseltä ja kiinankieliseltä sivustolta) -->
   {{ if and (ne .Site.Language.Lang "jp") (ne .Site.Language.Lang "zh") }}
@@ -29,7 +42,7 @@
         <li class="custom-nav-item"><a href="/" class="link white-90 hover-silver fs-6 fw7">Etusivu</a></li>
         
         <li class="custom-nav-item has-dropdown">
-          <a href="/mika-on-pitkahuilu/" class="link white-90 hover-silver fs-6 fw7">Mikä on pitkähuilu ˅</a>
+          <a href="/mika-on-pitkahuilu/" class="link white-90 hover-silver fs-6 fw7" aria-haspopup="true" aria-expanded="false">Mikä on pitkähuilu ˅</a>
           <ul class="custom-dropdown">
             <li><a href="/mika-on-pitkahuilu/" style="font-weight: bold; border-bottom: 1px solid rgba(240, 192, 64, 0.35); padding-bottom: 6px; margin-bottom: 4px;">Mikä on pitkähuilu</a></li>
             <li><a href="/mika-on-pitkahuilu/pitkahuilumusiikki/">Pitkähuilumusiikki</a></li>
@@ -43,7 +56,7 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/soitto-opas/" class="link white-90 hover-silver fs-6 fw7">Soitto-opas ˅</a>
+          <a href="/soitto-opas/" class="link white-90 hover-silver fs-6 fw7" aria-haspopup="true" aria-expanded="false">Soitto-opas ˅</a>
           <ul class="custom-dropdown">
             <li><a href="/soitto-opas/" style="font-weight: bold; border-bottom: 1px solid rgba(240, 192, 64, 0.35); padding-bottom: 6px; margin-bottom: 4px;">Soitto-opas</a></li>
             <li><a href="/soitto-opas/soittoasento-seisten/">Soittoasento seisten</a></li>
@@ -63,7 +76,7 @@
         <!-- ENGLISH (näkyy englannin, saksan ja ranskan sivuilla) -->
         <li class="custom-nav-item"><a href="/en/" class="link white-90 hover-silver fs-6 fw7">Home</a></li>
         <li class="custom-nav-item has-dropdown">
-          <a href="/en/mika-on-pitkahuilu/" class="link white-90 hover-silver fs-6 fw7">What is overtone flute ˅</a>
+          <a href="/en/mika-on-pitkahuilu/" class="link white-90 hover-silver fs-6 fw7" aria-haspopup="true" aria-expanded="false">What is overtone flute ˅</a>
           <ul class="custom-dropdown">
             <li><a href="/en/mika-on-pitkahuilu/" style="font-weight: bold; border-bottom: 1px solid rgba(240, 192, 64, 0.35); padding-bottom: 6px; margin-bottom: 4px;">What is overtone flute</a></li>
             <li><a href="/en/mika-on-pitkahuilu/pitkahuilumusiikki/">Overtone flute music</a></li>
@@ -76,7 +89,7 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/en/soitto-opas/" class="link white-90 hover-silver fs-6 fw7">How to play ˅</a>
+          <a href="/en/soitto-opas/" class="link white-90 hover-silver fs-6 fw7" aria-haspopup="true" aria-expanded="false">How to play ˅</a>
           <ul class="custom-dropdown">
             <li><a href="/en/soitto-opas/" style="font-weight: bold; border-bottom: 1px solid rgba(240, 192, 64, 0.35); padding-bottom: 6px; margin-bottom: 4px;">How to play</a></li>
             <li><a href="/en/soitto-opas/soittoasento-seisten/">Standing playing posture</a></li>
@@ -99,16 +112,27 @@
 
 <!-- JavaScript mobiililaitteiden alavalikoille -->
 <script>
+  function closeDropdowns(except) {
+    document.querySelectorAll('.custom-nav-item.has-dropdown').forEach(function(li) {
+      if (li !== except) {
+        li.classList.remove('open');
+        const link = li.querySelector(':scope > a');
+        if (link) link.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
   document.querySelectorAll('.custom-nav-item.has-dropdown > a').forEach(function(item) {
     item.addEventListener('click', function(e) {
-      if (window.matchMedia('(hover: none)').matches) {
+      // Kosketusnäyttö tai kapea näyttö: ensimmäinen napautus avaa
+      // alavalikon, toinen napautus seuraa linkkiä pääsivulle.
+      if (window.matchMedia('(hover: none), (pointer: coarse), (max-width: 640px)').matches) {
         const parentLi = this.parentElement;
         if (!parentLi.classList.contains('open')) {
           e.preventDefault();
-          document.querySelectorAll('.custom-nav-item.has-dropdown').forEach(function(li) {
-            if (li !== parentLi) li.classList.remove('open');
-          });
+          closeDropdowns(parentLi);
           parentLi.classList.add('open');
+          this.setAttribute('aria-expanded', 'true');
         }
       }
     });
@@ -116,9 +140,11 @@
 
   document.addEventListener('click', function(e) {
     if (!e.target.closest('.custom-nav-item.has-dropdown')) {
-      document.querySelectorAll('.custom-nav-item.has-dropdown').forEach(function(li) {
-        li.classList.remove('open');
-      });
+      closeDropdowns(null);
+    }
+    const langMenu = document.querySelector('.mobile-language-menu');
+    if (langMenu && langMenu.open && !e.target.closest('.mobile-language-menu')) {
+      langMenu.removeAttribute('open');
     }
   });
 </script>

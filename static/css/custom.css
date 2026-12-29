@@ -136,3 +136,94 @@ article a:hover, .nested-copy-line-height a:hover,
 article a:focus, .nested-copy-line-height a:focus {
   color: #ffffff !important;
 }
+
+/* Kielivalikko mobiilissa näkyy vain pienillä näytöillä (ks. alla) */
+.mobile-language-menu {
+  display: none;
+}
+
+/* Mobiilin ylätunnisteen tiivistys */
+@media (max-width: 640px) {
+  .site-header {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 0.75rem 1rem !important;
+  }
+
+  .site-header .site-title {
+    margin-bottom: 0 !important;
+  }
+
+  /* Tagline piiloon pienillä näytöillä */
+  .site-tagline {
+    display: none !important;
+  }
+
+  /* Kuuden kielilinkin rivi korvautuu yhdellä avattavalla valikolla */
+  .language-links {
+    display: none !important;
+  }
+
+  .mobile-language-menu {
+    display: block;
+    position: relative;
+    font-size: 0.85rem;
+  }
+
+  .mobile-language-menu summary {
+    color: var(--accent);
+    text-decoration: underline;
+    cursor: pointer;
+    list-style: none;
+    padding: 0.5rem 0.25rem;
+  }
+
+  .mobile-language-menu summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-language-menu ul {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 9998;
+    min-width: 160px;
+    margin: 4px 0 0;
+    padding: 10px 16px;
+    list-style: none;
+    background-color: var(--bg-raised);
+    border: 1px solid rgba(240, 192, 64, 0.35);
+    border-radius: 4px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.4);
+  }
+
+  .mobile-language-menu li a {
+    display: block;
+    color: var(--accent) !important;
+    text-decoration: underline;
+    padding: 0.45rem 0;
+  }
+
+  .site-header nav {
+    width: 100%;
+    margin-top: 0.35rem;
+  }
+
+  .custom-nav-menu {
+    gap: 0.25rem 1rem !important;
+    justify-content: flex-start !important;
+  }
+
+  /* Riittävän isot kosketuskohteet tiiviimmästä asettelusta huolimatta */
+  .custom-nav-item > a {
+    display: inline-block;
+    padding: 0.4rem 0;
+  }
+
+  .custom-dropdown {
+    max-width: calc(100vw - 2rem) !important;
+    box-sizing: border-box !important;
+  }
+}
