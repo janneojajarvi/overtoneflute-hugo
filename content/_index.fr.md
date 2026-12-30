@@ -9,7 +9,7 @@ aliases:
 
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/banner.jpg" alt="Flûte harmonique détail" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/banner.jpg" alt="Flûte harmonique détail" style="max-width: 100%; height: auto; border-radius: 2px;" loading="eager" decoding="async" width="560" height="158">
 </div>
 
 <h2 style="color: #ffffff; font-size: 1.8rem; margin-bottom: 0.5rem;">La Flûte Harmonique Scandinave : L'Art de la Flûte en Saule</h2>
@@ -25,10 +25,10 @@ Ce site se concentre particulièrement sur les flûtes à harmoniques à souffla
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-bottom: 0;">Plus de contenu en anglais :</p>
 <nav class="section-cards" aria-label="Plus de contenu en anglais" style="margin-top: 0.75rem;">
-<a class="section-card" href="/en/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Silhouette d'un joueur de flûte harmonique." loading="lazy"><span class="section-card-body"><span class="section-card-title">Qu'est-ce que la pitkähuilu ?</span><span class="section-card-text">L'instrument, sa structure et son histoire. (en anglais)</span></span></a>
-<a class="section-card" href="/en/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi jouant de la pitkähuilu en forêt." loading="lazy"><span class="section-card-body"><span class="section-card-title">Guide de jeu</span><span class="section-card-text">Commencer à jouer : exercices et morceaux. (en anglais)</span></span></a>
-<a class="section-card" href="/en/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Une pitkähuilu posée sur un tapis." loading="lazy"><span class="section-card-body"><span class="section-card-title">Acheter et fabriquer</span><span class="section-card-text">Où trouver une flûte — ou comment en fabriquer une. (en anglais)</span></span></a>
-<a class="section-card" href="/en/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Un trio de flûtes harmoniques sur scène." loading="lazy"><span class="section-card-body"><span class="section-card-title">Écouter</span><span class="section-card-text">Enregistrements et conseils d'écoute. (en anglais)</span></span></a>
+<a class="section-card" href="/en/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Silhouette d'un joueur de flûte harmonique." loading="lazy" decoding="async" width="595" height="595"><span class="section-card-body"><span class="section-card-title">Qu'est-ce que la pitkähuilu ?</span><span class="section-card-text">L'instrument, sa structure et son histoire. (en anglais)</span></span></a>
+<a class="section-card" href="/en/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi jouant de la pitkähuilu en forêt." loading="lazy" decoding="async" width="2000" height="1333"><span class="section-card-body"><span class="section-card-title">Guide de jeu</span><span class="section-card-text">Commencer à jouer : exercices et morceaux. (en anglais)</span></span></a>
+<a class="section-card" href="/en/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Une pitkähuilu posée sur un tapis." loading="lazy" decoding="async" width="1280" height="960"><span class="section-card-body"><span class="section-card-title">Acheter et fabriquer</span><span class="section-card-text">Où trouver une flûte — ou comment en fabriquer une. (en anglais)</span></span></a>
+<a class="section-card" href="/en/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Un trio de flûtes harmoniques sur scène." loading="lazy" decoding="async" width="2048" height="1363"><span class="section-card-body"><span class="section-card-title">Écouter</span><span class="section-card-text">Enregistrements et conseils d'écoute. (en anglais)</span></span></a>
 </nav>
 
 <div class="tc pv2" style="margin-bottom: 2.5rem;">
@@ -146,17 +146,17 @@ La plupart des exercices et des morceaux proposés sur site sont écrits pour de
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/bassopitkahuilu.jpg" alt="Flûte à harmoniques basse" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/bassopitkahuilu.jpg" alt="Flûte à harmoniques basse" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="210">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Flûte à harmoniques basse (fabricant : Vladiswar Nadishana)</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/soittoasento.jpg" alt="Flûte à harmoniques accordée en ré" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/soittoasento.jpg" alt="Flûte à harmoniques accordée en ré" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="327">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Flûte à harmoniques accordée en ré (fabriquée par Ying Ming Zhang)</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Une pile de flûtes à harmoniques" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Une pile de flûtes à harmoniques" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="417">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Une pile de flûtes à harmoniques.</p>
 </div>
 

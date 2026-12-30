@@ -54,7 +54,7 @@ Janne graduated as a music pedagogue (Bachelor of Culture and Arts) from Karelia
 </p>
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi playing a wooden overtone flute in the forest" style="max-width: 100%; height: auto;" />
+  <img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi playing a wooden overtone flute in the forest" style="max-width: 100%; height: auto;" / loading="eager" decoding="async" width="2000" height="1333">
   <p style="font-size: 0.9rem; color: #a0aec0;">Photo: Liisa Haapanen</p>
 </div>
 

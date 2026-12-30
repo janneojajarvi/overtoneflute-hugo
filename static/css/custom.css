@@ -177,6 +177,10 @@ article a:focus, .nested-copy-line-height a:focus {
     text-decoration: underline;
     cursor: pointer;
     list-style: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
     padding: 0.5rem 0.25rem;
   }
 
@@ -200,10 +204,13 @@ article a:focus, .nested-copy-line-height a:focus {
   }
 
   .mobile-language-menu li a {
-    display: block;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
     color: var(--accent) !important;
     text-decoration: underline;
-    padding: 0.45rem 0;
+    padding: 0.6rem 0;
   }
 
   .site-header nav {
@@ -218,13 +225,45 @@ article a:focus, .nested-copy-line-height a:focus {
 
   /* Riittävän isot kosketuskohteet tiiviimmästä asettelusta huolimatta */
   .custom-nav-item > a {
-    display: inline-block;
-    padding: 0.4rem 0;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0.55rem 0;
   }
 
+  .site-title a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  /* Pudotusvalikko koko ruudun levyisenä reunoista sisään,
+     ettei keskitys vuoda ruudun reunan yli kapealla näytöllä */
   .custom-dropdown {
-    max-width: calc(100vw - 2rem) !important;
+    position: fixed !important;
+    left: 1rem !important;
+    right: 1rem !important;
+    top: auto !important;
+    transform: none !important;
+    min-width: 0 !important;
+    max-width: none !important;
     box-sizing: border-box !important;
+    padding: 8px 16px !important;
+  }
+
+  .custom-nav-item.has-dropdown.open .custom-dropdown,
+  .custom-nav-item.has-dropdown:hover .custom-dropdown,
+  .custom-nav-item.has-dropdown:focus-within .custom-dropdown {
+    gap: 2px !important;
+  }
+
+  .custom-dropdown li a {
+    display: flex !important;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0.6rem 0;
   }
 }
 
@@ -344,4 +383,11 @@ article a, .nested-copy-line-height a {
   color: #fff;
   font-weight: 600;
   margin-right: 0.25rem;
+}
+
+/* Sisältökuvat palstan levyisiksi kuvasuhdetta vääristämättä.
+   width/height-attribuutit varaavat tilan, joten asettelu ei hyppää. */
+article img {
+  max-width: 100%;
+  height: auto;
 }

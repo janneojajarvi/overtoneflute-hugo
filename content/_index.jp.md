@@ -11,18 +11,18 @@ aliases:
 
 <h2 style="font-size:28px">柳の笛 (Pitkähuilu / Overtone Flute)</h2>
 
-<p style="text-align:center;"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="​柳の笛を演奏するヤンネ・オヤヤルヴィ（撮影：リーサ・ハーパネン）/ Janne Ojajärvi plays willow flute (photo by Liisa Haapanen)" style="max-width: 100%; height: auto; border-radius: 4px;"></p>
+<p style="text-align:center;"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="​柳の笛を演奏するヤンネ・オヤヤルヴィ（撮影：リーサ・ハーパネン）/ Janne Ojajärvi plays willow flute (photo by Liisa Haapanen)" style="max-width: 100%; height: auto; border-radius: 4px;" loading="eager" decoding="async" width="2000" height="1333"></p>
 
 柳の笛（オーバートーン・フルート）の世界へようこそ。  
 柳の笛（芬: Pitkähuilu）は、北欧の伝統的な楽器で、自然の倍音を利用して演奏する非常にユニークな笛です。フィンランドをはじめとする北欧諸国では、古くから羊飼いや子供たちが春の訪れとともにこの笛を作って楽しんできました。
 
 フィンランドの伝統楽器「柳の笛」の特徴
 
-<p style="text-align:center;"><img src="/images/huilu-kirsivinkki_med.jpg" alt="Kirsi Vinkki 製の柳の笛（ピトカフイル、フィンランドの倍音笛）" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async"></p>
+<p style="text-align:center;"><img src="/images/huilu-kirsivinkki_med.jpg" alt="Kirsi Vinkki 製の柳の笛（ピトカフイル、フィンランドの倍音笛）" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="1555" height="1037"></p>
 
 指穴がない: 一般的なリコーダーやフルートとは異なり、この笛には音階を決めるための指穴がありません。
 
-<p style="text-align:center;"><img src="/images/infograph.png" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）についてのインフォグラフィック" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async"></p>
+<p style="text-align:center;"><img src="/images/infograph.png" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）についてのインフォグラフィック" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="800" height="2000"></p>
 
 <strong>伝統的な楽器との比較</strong>
 
@@ -50,25 +50,25 @@ aliases:
   <!-- Kuva 1 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/d-overtoneflutescalejap2141018713469552964.jpg" target="_blank" rel="noopener">
-      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
+      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="1596" height="936">
     </a>
   </div>
   <!-- Kuva 2 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" target="_blank" rel="noopener">
-      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
+      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="490" height="446">
     </a>
   </div>
   <!-- Kuva 3 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" target="_blank" rel="noopener">
-      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
+      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="490" height="432">
     </a>
   </div>
   <!-- Kuva 4 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/pitkc3a4huilu4739336284139122242.jpg" target="_blank" rel="noopener">
-      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
+      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="1280" height="960">
     </a>
   </div>
 </div>

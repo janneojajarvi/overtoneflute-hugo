@@ -10,7 +10,7 @@ aliases:
 
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/banner.jpg" alt="Obertonflöte Detail" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/banner.jpg" alt="Obertonflöte Detail" style="max-width: 100%; height: auto; border-radius: 2px;" loading="eager" decoding="async" width="560" height="158">
 </div>
 
 <h2 style="color: #ffffff; font-size: 1.8rem; margin-bottom: 0.5rem;">Die finnische Obertonflöte und Weidenflöte</h2>
@@ -23,10 +23,10 @@ Die Obertonflöte (auf Finnisch <em>pitkähuilu</em>) ist eines der ältesten un
 
 <p style="font-size: 0.95rem; color: #a0aec0; margin-bottom: 0;">Weitere Inhalte auf Englisch:</p>
 <nav class="section-cards" aria-label="Weitere Inhalte auf Englisch" style="margin-top: 0.75rem;">
-<a class="section-card" href="/en/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Silhouette eines Obertonflötenspielers." loading="lazy"><span class="section-card-body"><span class="section-card-title">Was ist die Pitkähuilu?</span><span class="section-card-text">Das Instrument, sein Aufbau und seine Geschichte. (Englisch)</span></span></a>
-<a class="section-card" href="/en/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi spielt Pitkähuilu im Wald." loading="lazy"><span class="section-card-body"><span class="section-card-title">Spielanleitung</span><span class="section-card-text">Mit dem Spielen beginnen: Übungen und Melodien. (Englisch)</span></span></a>
-<a class="section-card" href="/en/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Eine Pitkähuilu auf einem Teppich." loading="lazy"><span class="section-card-body"><span class="section-card-title">Kaufen und Bauen</span><span class="section-card-text">Wo man eine Flöte bekommt — oder wie man eine baut. (Englisch)</span></span></a>
-<a class="section-card" href="/en/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Ein Obertonflötentrio auf der Bühne." loading="lazy"><span class="section-card-body"><span class="section-card-title">Anhören</span><span class="section-card-text">Aufnahmen und Hörtipps. (Englisch)</span></span></a>
+<a class="section-card" href="/en/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Silhouette eines Obertonflötenspielers." loading="lazy" decoding="async" width="595" height="595"><span class="section-card-body"><span class="section-card-title">Was ist die Pitkähuilu?</span><span class="section-card-text">Das Instrument, sein Aufbau und seine Geschichte. (Englisch)</span></span></a>
+<a class="section-card" href="/en/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi spielt Pitkähuilu im Wald." loading="lazy" decoding="async" width="2000" height="1333"><span class="section-card-body"><span class="section-card-title">Spielanleitung</span><span class="section-card-text">Mit dem Spielen beginnen: Übungen und Melodien. (Englisch)</span></span></a>
+<a class="section-card" href="/en/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Eine Pitkähuilu auf einem Teppich." loading="lazy" decoding="async" width="1280" height="960"><span class="section-card-body"><span class="section-card-title">Kaufen und Bauen</span><span class="section-card-text">Wo man eine Flöte bekommt — oder wie man eine baut. (Englisch)</span></span></a>
+<a class="section-card" href="/en/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Ein Obertonflötentrio auf der Bühne." loading="lazy" decoding="async" width="2048" height="1363"><span class="section-card-body"><span class="section-card-title">Anhören</span><span class="section-card-text">Aufnahmen und Hörtipps. (Englisch)</span></span></a>
 </nav>
 
 <h3 style="color: #ffffff; font-size: 1.4rem; margin-top: 2rem; margin-bottom: 1rem;">Was ist eine Obertonflöte?</h3>
@@ -36,7 +36,7 @@ Im Gegensatz zu herkömmlichen Flöten hat eine Obertonflöte keine Grifflöcher
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/soittoasento.jpg" alt="D-gestimmte Obertonflöte" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/soittoasento.jpg" alt="D-gestimmte Obertonflöte" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="327">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">D-gestimmte Obertonflöte (Hersteller: Ying Ming Zhang)</p>
 </div>
 
@@ -45,7 +45,7 @@ Das Ziel dieser Website ist es, möglichst viele Informationen, Materialien zum 
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/bassopitkahuilu.jpg" alt="Bass-Obertonflöte" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/bassopitkahuilu.jpg" alt="Bass-Obertonflöte" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="210">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Bass-Obertonflöte (Hersteller: Vladiswar Nadishana)</p>
 </div>
 
@@ -170,7 +170,7 @@ Die meisten Übungen und Melodien auf dieser Website sind für Flöten in D gesc
 </p>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Ein Stapel Obertonflöten" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Ein Stapel Obertonflöten" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="417">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Ein Stapel Obertonflöten.</p>
 </div>
 

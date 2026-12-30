@@ -1,13 +1,13 @@
 {{ define "main" }}
   <!-- Etusivun oma sisältö (tekstit, bannerit ja kuvat _index.md tiedostosta) -->
   <article class="cf pv4-ns">
-    <div class="pa4 pa4-ns mw8 center">
+    <div class="ph3 pv4 pa4-ns mw8 center">
       {{ .Content }}
     </div>
   </article>
 
   <!-- Viimeisimmät blogipostaukset alapuolelle -->
-  <div class="pa4 pa4-ns mw8 center">
+  <div class="ph3 pv4 pa4-ns mw8 center">
     <h2 class="f3 fw4 text-capitalize mb3" style="border-top: 1px solid #2d3748; padding-top: 2rem;">
       {{ if eq .Lang "fi" }}Viimeisimmät blogipostaukset{{ else }}Latest blog posts{{ end }}
     </h2>

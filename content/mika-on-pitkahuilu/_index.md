@@ -7,7 +7,7 @@ draft: false
 ---
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/dsc_4956.jpg" alt="Tapani Varis" style="max-width: 100%; height: auto; border-radius: 2px;" />
+  <img src="/images/dsc_4956.jpg" alt="Tapani Varis" style="max-width: 100%; height: auto; border-radius: 2px;" / loading="eager" decoding="async" width="4898" height="3265">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">Tapani Varis. Kuvaaja: Jorma Airola</p>
 </div>
 

@@ -11,7 +11,7 @@ aliases:
 </div>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/Dpitkiksenskaala3.jpg" alt="A scale of D-tuned overtone flute in exercises and tunes" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/Dpitkiksenskaala3.jpg" alt="A scale of D-tuned overtone flute in exercises and tunes" style="max-width: 100%; height: auto; border-radius: 2px;" loading="eager" decoding="async" width="490" height="231">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">A scale of D-tuned overtone flute in exercises and tunes</p>
 </div>
 

@@ -8,7 +8,7 @@ aliases:
 ---
  
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/banner.jpg" alt="手工制作的木制泛音笛（柳笛）特写，展示吹口与笛唇的细节" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/banner.jpg" alt="手工制作的木制泛音笛（柳笛）特写，展示吹口与笛唇的细节" style="max-width: 100%; height: auto; border-radius: 2px;" loading="eager" decoding="async" width="560" height="158">
 </div>
 
 <div style="background: rgba(255, 255, 255, 0.05); padding: 1rem; border-radius: 4px; margin-bottom: 1.5rem; text-align: center; font-style: italic; color: #cbd5e0;">
@@ -126,7 +126,7 @@ aliases:
 
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/infograph_chn2.png" alt="图像描述：一张关于芬兰传统乐器“柳笛”的介绍信息图。内容分为四个部分：首先介绍了柳笛是一种基于物理规律和自然泛音、无指孔的极简长笛。其次将柳笛与中国笛子和箫进行了对比，强调了其独特的呼吸控制法。第三部分列出了适合人群，包括：无音乐经验的初学者、追求深度冥想的人，以及热爱大自然的音色探索者。最后提供了官方网站的链接信息和《柳笛传统民谣》乐谱包的购买指南。" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/infograph_chn2.png" alt="图像描述：一张关于芬兰传统乐器“柳笛”的介绍信息图。内容分为四个部分：首先介绍了柳笛是一种基于物理规律和自然泛音、无指孔的极简长笛。其次将柳笛与中国笛子和箫进行了对比，强调了其独特的呼吸控制法。第三部分列出了适合人群，包括：无音乐经验的初学者、追求深度冥想的人，以及热爱大自然的音色探索者。最后提供了官方网站的链接信息和《柳笛传统民谣》乐谱包的购买指南。" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="800" height="2000">
 </div>
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
@@ -134,17 +134,17 @@ aliases:
 </p>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/bassopitkahuilu.jpg" alt="Vladiswar Nadishana 制作的专业低音泛音笛" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/bassopitkahuilu.jpg" alt="Vladiswar Nadishana 制作的专业低音泛音笛" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="210">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">低音泛音笛（制作者：Vladiswar Nadishana）</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 1.5rem;">
-  <img src="/images/d-pitkahuilu.jpg" alt="Kirsi Vinkki 制作的 D 调柳笛（芬兰泛音笛）" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/d-pitkahuilu.jpg" alt="Kirsi Vinkki 制作的 D 调柳笛（芬兰泛音笛）" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="1024" height="682">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">D 调柳笛（制作者：Kirsi Vinkki）</p>
 </div>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">
-  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="各种不同尺寸的斯堪的纳维亚泛音笛与柳笛" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async">
+  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="各种不同尺寸的斯堪的纳维亚泛音笛与柳笛" style="max-width: 100%; height: auto; border-radius: 2px;" loading="lazy" decoding="async" width="490" height="417">
   <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">不同类型的柳笛</p>
 </div>
 

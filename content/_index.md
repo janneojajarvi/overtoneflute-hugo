@@ -34,7 +34,7 @@ aliases:
 ---
 
 <div class="tc pv2">
-  <img src="/images/banner.jpg" alt="Pitkähuilun suukappale" style="max-width: 100%; height: auto; border-radius: 2px;">
+  <img src="/images/banner.jpg" alt="Pitkähuilun suukappale" style="max-width: 100%; height: auto; border-radius: 2px;" loading="eager" decoding="async" width="560" height="158">
 </div>
  
 <p style="font-style: italic; color: #a0aec0; margin-top: 1.5rem; margin-bottom: 1.5rem;">
@@ -45,14 +45,14 @@ aliases:
 Tämä sivusto pyrkii tarjoamaan tietoa, oppimateriaalia, ohjelmistoa (nuotteineen ja ääninäytteineen) sekä kuunteluvinkkejä soittimesta jota kutsutaan muun muassa nimillä pitkähuilu ja yläsävelhuilu. Tässä tapauksessa yläsävelhuilusta puhuttaessa viitataan sormiaukottomaan sivusta tai päästä puhallettavaan huiluun.
 </p>
 <nav class="section-cards" aria-label="Sivuston osat">
-<a class="section-card" href="/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Pitkähuilun soittajan siluetti" loading="lazy"><span class="section-card-body"><span class="section-card-title">Mikä on pitkähuilu?</span><span class="section-card-text">Soitin, sen rakenne ja historia.</span></span></a>
-<a class="section-card" href="/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi soittamassa pitkähuilua metsässä" loading="lazy"><span class="section-card-body"><span class="section-card-title">Soitto-opas</span><span class="section-card-text">Aloita soittaminen: harjoitukset ja kappaleet.</span></span></a>
-<a class="section-card" href="/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Pitkähuilu matolla" loading="lazy"><span class="section-card-body"><span class="section-card-title">Hankinta ja rakentaminen</span><span class="section-card-text">Mistä huilu — tai miten se tehdään itse.</span></span></a>
-<a class="section-card" href="/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Pitkähuilutrio esiintymässä lavalla" loading="lazy"><span class="section-card-body"><span class="section-card-title">Kuuntele</span><span class="section-card-text">Äänitteet ja kuunteluvinkit.</span></span></a>
+<a class="section-card" href="/mika-on-pitkahuilu/"><img src="/images/huiluukko.jpg" style="object-position: center 5%;" alt="Pitkähuilun soittajan siluetti" loading="lazy" decoding="async" width="595" height="595"><span class="section-card-body"><span class="section-card-title">Mikä on pitkähuilu?</span><span class="section-card-text">Soitin, sen rakenne ja historia.</span></span></a>
+<a class="section-card" href="/soitto-opas/"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi soittamassa pitkähuilua metsässä" loading="lazy" decoding="async" width="2000" height="1333"><span class="section-card-body"><span class="section-card-title">Soitto-opas</span><span class="section-card-text">Aloita soittaminen: harjoitukset ja kappaleet.</span></span></a>
+<a class="section-card" href="/mika-on-pitkahuilu/hankinta/"><img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="Pitkähuilu matolla" loading="lazy" decoding="async" width="1280" height="960"><span class="section-card-body"><span class="section-card-title">Hankinta ja rakentaminen</span><span class="section-card-text">Mistä huilu — tai miten se tehdään itse.</span></span></a>
+<a class="section-card" href="/julkaisut/"><img src="/images/pitkacc88huilutrio_malmocc88-by-sascha-kajic.jpg" alt="Pitkähuilutrio esiintymässä lavalla" loading="lazy" decoding="async" width="2048" height="1363"><span class="section-card-body"><span class="section-card-title">Kuuntele</span><span class="section-card-text">Äänitteet ja kuunteluvinkit.</span></span></a>
 </nav>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Video of the week</h3>
-<div id="weekly-video-container" style="margin: 20px 0;">
+<div id="weekly-video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 20px 0;">
   <!-- Viikon video latautuu tähän -->
 </div>
 
@@ -154,7 +154,7 @@ Tämä sivusto pyrkii tarjoamaan tietoa, oppimateriaalia, ohjelmistoa (nuotteine
   // Upotetaan iframe sivulle dynaamisesti
   const container = document.getElementById('weekly-video-container');
   container.innerHTML = `
-    <iframe width="100%" height="450" src="https://www.youtube-nocookie.com/embed/${selectedVideoId}" title="Viikon video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="100%" height="100%" style="position:absolute;top:0;left:0;border:0;" loading="lazy" src="https://www.youtube-nocookie.com/embed/${selectedVideoId}" title="Viikon video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   `;
 </script>
 
@@ -166,17 +166,17 @@ Sivuston materiaaleja voi hyödyntää eri sävellajeihin rakennetuilla huiluill
 
 <div style="display: flex; flex-direction: column; gap: 2rem; margin-top: 2rem; margin-bottom: 2rem;">
   <div>
-    <img src="/images/bassopitkahuilu.jpg" alt="Bassopitkähuilu" style="width: 100%; max-width: 100%; height: auto; display: block;">
+    <img src="/images/bassopitkahuilu.jpg" alt="Bassopitkähuilu" style="width: 100%; max-width: 100%; height: auto; display: block;" loading="lazy" decoding="async" width="490" height="210">
     <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem;">Bassopitkähuilu (Rakentanut Vladiswar Nadishana)</p>
   </div>
 
   <div>
-    <img src="/images/d-pitkahuilu.jpg" alt="D-pitkähuilu" style="width: 100%; max-width: 100%; height: auto; display: block;">
+    <img src="/images/d-pitkahuilu.jpg" alt="D-pitkähuilu" style="width: 100%; max-width: 100%; height: auto; display: block;" loading="lazy" decoding="async" width="1024" height="682">
     <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem;">D-pitkähuilu (Rakentanut Kirsi Vinkki)</p>
   </div>
 
   <div>
-    <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Erilaisia pitkähuiluja" style="width: 100%; max-width: 100%; height: auto; display: block;">
+    <img src="/images/erilaisia-pitkahuiluja.jpg" alt="Erilaisia pitkähuiluja" style="width: 100%; max-width: 100%; height: auto; display: block;" loading="lazy" decoding="async" width="490" height="417">
     <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem;">Erilaisia pitkähuiluja</p>
   </div>
 </div>

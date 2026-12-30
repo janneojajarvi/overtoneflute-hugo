@@ -73,6 +73,7 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Yvert: Spela sälgflöjt – soitto-opas Libris-tietokannassa (ruotsiksi)](https://libris.kb.se/m4xt7scz5bw6b1j)
 * [Minna Hokka: Pitkähuilu](https://minnahokka.com/soittimet/huilut/sylinterimaiset-tai-kartiomaiset-tulppakanavahuilut/sivupuhalteiset-tulppakanavahuilut/pitkahuilu.html) ja [Soittaminen](https://minnahokka.com/paimensoittimet/soittaminen)
 * [Pilliportaal: Viled (viroksi)](https://pilliportaal.kultuur.ut.ee/parimuspillid/viled/)
+* [Folk Flute Academy – ruotsalaisten kansanhuilujen kesäkurssit Haverössä (ruotsiksi)](https://folkfluteacademy.com/)
 
 ## Soittajien omat sivut
 
