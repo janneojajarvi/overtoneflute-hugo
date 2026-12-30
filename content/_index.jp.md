@@ -11,18 +11,18 @@ aliases:
 
 <h2 style="font-size:28px">柳の笛 (Pitkähuilu / Overtone Flute)</h2>
 
-{{< figure src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="​柳の笛を演奏するヤンネ・オヤヤルヴィ（撮影：リーサ・ハーパネン）/ Janne Ojajärvi plays willow flute (photo by Liisa Haapanen)" >}}
+<p style="text-align:center;"><img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="​柳の笛を演奏するヤンネ・オヤヤルヴィ（撮影：リーサ・ハーパネン）/ Janne Ojajärvi plays willow flute (photo by Liisa Haapanen)" style="max-width: 100%; height: auto; border-radius: 4px;"></p>
 
 柳の笛（オーバートーン・フルート）の世界へようこそ。  
 柳の笛（芬: Pitkähuilu）は、北欧の伝統的な楽器で、自然の倍音を利用して演奏する非常にユニークな笛です。フィンランドをはじめとする北欧諸国では、古くから羊飼いや子供たちが春の訪れとともにこの笛を作って楽しんできました。
 
 フィンランドの伝統楽器「柳の笛」の特徴
 
-{{< figure src="/images/huilu-kirsivinkki_med.jpg" alt="Kirsi Vinkki 製の柳の笛（ピトカフイル、フィンランドの倍音笛）" >}}
+<p style="text-align:center;"><img src="/images/huilu-kirsivinkki_med.jpg" alt="Kirsi Vinkki 製の柳の笛（ピトカフイル、フィンランドの倍音笛）" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async"></p>
 
 指穴がない: 一般的なリコーダーやフルートとは異なり、この笛には音階を決めるための指穴がありません。
 
-{{< figure src="/images/infograph.png" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）についてのインフォグラフィック" link="/jp/" >}}
+<p style="text-align:center;"><img src="/images/infograph.png" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）についてのインフォグラフィック" style="max-width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async"></p>
 
 <strong>伝統的な楽器との比較</strong>
 
@@ -50,34 +50,136 @@ aliases:
   <!-- Kuva 1 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/d-overtoneflutescalejap2141018713469552964.jpg" target="_blank" rel="noopener">
-      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" />
+      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
     </a>
   </div>
   <!-- Kuva 2 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" target="_blank" rel="noopener">
-      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" />
+      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
     </a>
   </div>
   <!-- Kuva 3 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" target="_blank" rel="noopener">
-      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" />
+      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
     </a>
   </div>
   <!-- Kuva 4 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/pitkc3a4huilu4739336284139122242.jpg" target="_blank" rel="noopener">
-      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" />
+      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async">
     </a>
   </div>
 </div>
 
 伝統的には、春に樹液が回り始めた柳の枝から皮をきれいに剥ぎ取って作られていました。現在では、一年中演奏を楽しめるように、木製やプラスチック製のモダンな柳の笛も広く普及しています。
 
-<div style="margin: 20px 0;">
-  <iframe width="100%" height="315" src="https://www.youtube.com/embed/P0V0oLu799Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="tc pv2" style="margin-bottom: 2.5rem;">
+  <div id="weekly-video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
+  </div>
+  <p style="font-size: 0.9rem; color: #a0aec0; margin-top: 0.5rem; font-style: italic;">今週の動画</p>
 </div>
+
+<script>
+  // Lista YouTube-videoiden ID:istä
+  const weeklyVideos = [
+      "sQxQA46WuaY",
+    "i54uu2Lc7jk",
+    "P0V0oLu799Y",
+    "sEURxC5CeLc",
+    "iZlH1ET5ouc",
+    "FUWEN3dYwzY",
+    "pn1mn-RCiZ0",
+    "9Sm7pcVfbqQ",
+    "niqDIUnEfLU",
+    "5T9E6Fvv8II",
+    "Hv2vAQMpQps",
+    "s1Kf1DJXrHs",
+    "rceyUZqBgE8",
+    "dxNrQ3QkADA",
+    "B--FIbZd27o",
+    "ezureVn-cJQ",
+    "qDIK3JlYpeo",
+    "nVRmnqPDj2E",
+    "bgYVT_lxlxs",
+    "x2oW18XS6tk",
+    "1KqIbTe6chY",
+    "rYG9ZZch8QI",
+    "NCiCMhig0z0",
+    "y9ndzf_ev2Y",
+    "fNbs9eGK04s",
+    "0_W2Osel9gk",
+    "4lwnKR4vbLE",
+    "KI8mXl3xNN0",
+    "dCp6w6bf2NA",
+    "4a4rB6TDsOw",
+    "wjPfYymfcgs",
+    "ICU7RAp2frE",
+    "iYWuc3qR5ys",
+    "DYN16utru1o",
+    "Mk2obS_jEpc",
+    "xwRVLzKi-7Y",
+    "gMH0XyWw9r4",
+    "8ceUoWrF-EU",
+    "B3FIi7eS3i8",
+    "BAcgpamZNEM",
+    "Q0Mbsewq63o",
+    "E5FgUyyDhn8",
+    "vLe7g6HOWeM",
+    "DP6_I6zEcZc",
+    "F1fl60ypdLs",
+    "Z8Z51no1TD0",
+    "B0guALHZg30",
+    "jad2oY7elzA",
+      "I2JnbwJD54E",
+      "7nh-J7sd_7g",
+      "mhw0BVbrXUI",
+      "hoSefY0E5P4",
+      "4jaLEKARUIs",
+      "vDv96KtS7r4",
+      "UiEGVYOruLk",
+      "TSJhzDy1ID8",
+      "GNKKSHf4W8Q",
+      "o8sibdyT7Fk",
+      "QPby01qNro8",
+      "GaWxxytV55A",
+      "IkDeFPpdREE",
+      "Oyae55fAZzU",
+      "ZZc5yLRr4M4",
+      "duKuMZ_5kx0",
+      "YcCmpdbVGuQ",
+      "z93uksrLSnI",
+      "348i1gdxOqo",
+    "F2uk0v90gtI",
+    "ODd-OVyjzzw",
+    "iy82mQ0BwoU",
+    "FTlyq8SF1Lo",
+    "dA6LMbAm5V8",
+    "T3YWgorrqOM",
+    "9q1VXyJKRhg",
+    "HhM3Cce3ITk",
+    "KA5bGAwFDQA"
+  ];
+
+  function getWeekNumber(d) {
+    d = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay()||7));
+    var yearStart = new Date(Date.UTC(d.getUTCFullYear(),0,1));
+    var weekNo = Math.ceil((((d - yearStart) / 86400000) + 1)/7);
+    return weekNo;
+  }
+
+  const now = new Date();
+  const weekIndex = getWeekNumber(now) % weeklyVideos.length;
+  const selectedVideoId = weeklyVideos[weekIndex];
+
+  const container = document.getElementById('weekly-video-container');
+  container.innerHTML = `
+    <iframe width="100%" height="100%" style="position:absolute;top:0;left:0;border:0;" loading="lazy" src="https://www.youtube-nocookie.com/embed/${selectedVideoId}" title="Viikon video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  `;
+</script>
+
 
 当サイト（overtoneflute.fi）で学べること  
 当サイトは、フィンランドから世界に向けて、柳の笛の演奏法や魅力を発信しています。  
@@ -92,3 +194,13 @@ aliases:
 
 - [YouTubeで演奏を聴く](https://youtube.com/playlist?list=PLzMPAFZ7zR-TDcXPOH6xn6MzOInOqhoNK&si=jdfG3gILJir8Qq1R)
 - [Instagramをフォローする](https://www.instagram.com/overtoneflutefi/)
+
+<nav class="explore-links" aria-label="Explore in English">
+  <span class="explore-links-label">Explore in English:</span>
+  <a href="/en/mika-on-pitkahuilu/">What is the pitkähuilu?</a> ·
+  <a href="/en/soitto-opas/">Playing guide</a> ·
+  <a href="/en/mika-on-pitkahuilu/hankinta/">Getting and making</a> ·
+  <a href="/en/julkaisut/">Publications</a> ·
+  <a href="/en/linkit/">Links</a> ·
+  <a href="/en/tekijasta/">About</a>
+</nav>

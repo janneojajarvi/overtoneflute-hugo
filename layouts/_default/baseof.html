@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang }}">
+<html lang="{{ if eq .Site.Language.Lang "jp" }}ja-JP{{ else }}{{ .Site.Language.Lang }}{{ end }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,7 +33,7 @@
   <link rel="apple-touch-icon" href="{{ "images/huiluukko.jpg" | relURL }}">
   {{ partial "head-additions.html" . }}
   <link rel="canonical" href="{{ .Permalink }}">
-  <link rel="stylesheet" href="{{ "css/custom.css?v=3" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/custom.css?v=4" | relURL }}">
   <link rel="stylesheet" href="https://unpkg.com/tachyons@4.12.0/css/tachyons.min.css"/>
 
   <!-- 1. Google Consent Mode v2 oletusasetukset (evästeet estetty ennen lupaa) -->
