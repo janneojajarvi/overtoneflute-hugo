@@ -96,13 +96,10 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://catlin.ee/en/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Cätlin Mägi</a><br />
   <a href="https://www.michaelaantalova.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Michaela Antalová</a><br />
   <a href="https://www.ninapixel.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nina Pixel</a><br />
-  <a href="https://www.youtube.com/@kalush.orchestra" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Kalush Orchestra (YouTube, telenka)</a><br />
-  <a href="https://www.avivaendean.com/biography/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Aviva Endean</a><br />
   <a href="https://www.lillebjorn.no" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Lillebjørn Nilsen</a><br />
   <a href="https://www.willendorf.ee/my-story/listen" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Anu Taul</a><br />
   <a href="http://www.mihalyborbely.hu/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Mihály Borbély</a><br />
   <a href="https://www.veretskipass.com/veretskipass.com/Instruments.html" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Veretski Pass, instruments</a><br />
-  <a href="https://www.pablocanalis.es" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Pablo Canalís</a><br />
   <a href="https://artojarvela.bandcamp.com/album/arto-j-rvel-far-in" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Arto Järvelä: Far In! (Bandcamp)</a><br />
   <a href="https://terranovamusic.bandcamp.com/album/lost-steps" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">David Rothenberg: Lost Steps (Bandcamp)</a><br />
   <a href="https://kirsiojala.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Kirsi Ojala (Finland)</a><br />
@@ -110,14 +107,12 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://www.nathanrikithomson.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nathan Thomson (Finland)</a><br />
   <a href="https://www.maijakarhinen-ilo.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Maija Karhinen-Ilo (Finland)</a><br />
   <a href="https://www.jojarvi.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Joonas Ojajärvi (Finland)</a><br />
-  <a href="https://www.ilkkaheinonenmusic.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Ilkka Heinonen (Finland)</a><br />
   <a href="https://simonson.nu/jonas-simonson-eng/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Jonas Simonson (Sweden, sälgflöjt)</a><br />
   <a href="https://marianfriedl.cz/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Marian Friedl (Austria/Czechia)</a><br />
   <a href="https://www.ofsdal.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Steinar Ofsdal (Norway, seljefløyte)</a><br />
   <a href="https://www.alemoller.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Ale Möller (Sweden, sälgpipa)</a><br />
   <a href="https://goranmansson.se/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Göran Månsson (Sweden, folk flutes)</a><br />
   <a href="https://simonstalspets.se/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Simon Stålspets (Sweden, sälgflöjt)</a><br />
-  <a href="https://www.hongelldarsee.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Johanna Hongell-Darsee (Scott &amp; Johanna duo page, sälgpipa)</a><br />
   <a href="https://arkhan-asso.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Emmanuelle Troy / Cie AR'KHAN (France, flûte harmonique)</a><br />
   <a href="https://www.seventhwavemusic.co.uk/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nigel Shaw (UK, koncovka)</a><br />
   <a href="https://www.instagram.com/sopilkar/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Tymofii Muzychuk (Ukraine, tylynka; Instagram @sopilkar)</a><br />
