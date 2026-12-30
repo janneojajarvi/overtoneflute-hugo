@@ -86,6 +86,7 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://libris.kb.se/m4xt7scz5bw6b1j" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Yvert: Spela sälgflöjt – method book in the Libris catalogue (in Swedish)</a><br />
   <a href="https://pilliportaal.kultuur.ut.ee/parimuspillid/viled/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Pilliportaal: Viled (in Estonian)</a><br />
   <a href="https://folkfluteacademy.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Folk Flute Academy – summer courses in Swedish folk flutes in Haverö (in Swedish)</a><br />
+  <a href="https://www.facebook.com/people/Folk-Flute-Academy-Finland/100064050341361/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Folk Flute Academy Finland (Facebook)</a><br />
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Players' own pages</h3>

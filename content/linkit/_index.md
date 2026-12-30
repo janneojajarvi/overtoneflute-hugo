@@ -74,6 +74,7 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Minna Hokka: Pitkähuilu](https://minnahokka.com/soittimet/huilut/sylinterimaiset-tai-kartiomaiset-tulppakanavahuilut/sivupuhalteiset-tulppakanavahuilut/pitkahuilu.html) ja [Soittaminen](https://minnahokka.com/paimensoittimet/soittaminen)
 * [Pilliportaal: Viled (viroksi)](https://pilliportaal.kultuur.ut.ee/parimuspillid/viled/)
 * [Folk Flute Academy – ruotsalaisten kansanhuilujen kesäkurssit Haverössä (ruotsiksi)](https://folkfluteacademy.com/)
+* [Folk Flute Academy Finland (Facebook)](https://www.facebook.com/people/Folk-Flute-Academy-Finland/100064050341361/)
 
 ## Soittajien omat sivut
 
