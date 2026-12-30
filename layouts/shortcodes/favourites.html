@@ -1,0 +1,58 @@
+{{- /* Suosikkilinkki + pieni ikkuna (natiivi <dialog>) Julkaisut-sivulle.
+       Käyttö: {{< favourites id="suosikit" prefix="Kurkkaa" link="tästä"
+                 suffix="sivuston ylläpitäjän suosikit."
+                 title="Sivuston ylläpitäjän suosikit" close="Sulje" >}} */ -}}
+{{ .Get "prefix" }} <a href="#{{ .Get "id" }}" class="favourites-open" data-favourites-target="{{ .Get "id" }}">{{ .Get "link" }}</a>{{ .Get "suffix" }}
+<dialog id="{{ .Get "id" }}" class="favourites-dialog" data-listsearch-ignore aria-labelledby="{{ .Get "id" }}-title">
+  <div class="favourites-dialog-head">
+    <h3 id="{{ .Get "id" }}-title">{{ .Get "title" }}</h3>
+    <button type="button" class="favourites-close" aria-label="{{ .Get "close" }}">&times;</button>
+  </div>
+  <ul class="favourites-list">
+    <li>Ruumen: Silo (2009): 1, 3, 6, 8, 10</li>
+    <li>Arto Järvelä &amp; Tapani Varis (2018): 2, 7, 9, 11</li>
+    <li>Groupa: Imeland (1995): 1, 6</li>
+    <li>Groupa: Kind of Folk, Vol. 2 Norway (2018): 1, 4, 6, 9</li>
+    <li>Hans Fredrik Jacobsen: Svadilja (2022): 1-20</li>
+    <li>Hedningarna: Kaksi! (1992): 4, 11</li>
+    <li>Jonas Simonson: Crane Dance (2007): 1, 6, 7, 12, 15, 17</li>
+    <li>Marian Friedl, RukyNaDudy &amp; Grunik: Píseň země (2019): 2, 4, 10, 12, 13</li>
+    <li>Nord-Sud: Fragments De Routes (2000): 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15</li>
+    <li>Ojajärvi Blom Ojajärvi: Ojajärvi Blom Ojajärvi (2020): 1, 2, 3, 4, 5, 6, 7, 8</li>
+    <li>Steinar Ofsdal, Hallgrim Berg &amp; Hans Fredrik Jacobsen: Seljefløyta (1997): 1-40</li>
+    <li>Styrbjörn Bergelt: Tagelharppa och videflöjt (1979): 3, 5, 14, 18</li>
+    <li>Hurja Halla: Surma hiihti (2025): 1, 7, 8</li>
+    <li>Tapani Varis Collective: Värisevä rauta (2014): 4, 8</li>
+    <li>Teppo Repo: Paimensoittaja Teppo Repo (1979): 6, 11, 24</li>
+    <li>Tuultenpesä: Vindstilla (2022): 4, 8, 9</li>
+    <li>Vladiswar Nadishana: Move Your Chakra! (2013): 8, 10</li>
+    <li>Winne Clement: Improvisations Fujara-Flute (2013): 3, 7</li>
+  </ul>
+</dialog>
+<noscript><style>
+  /* Ilman JavaScriptiä suosikit näkyvät sivulla ikkunan sijaan. */
+  .favourites-dialog { display: block; position: static; margin: 1rem 0; }
+  .favourites-close { display: none; }
+</style></noscript>
+<script>
+(function () {
+  var link = document.currentScript.parentElement.querySelector('.favourites-open');
+  if (!link) return;
+  var dialog = document.getElementById(link.getAttribute('data-favourites-target'));
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (!dialog.open) dialog.showModal();
+  });
+  dialog.querySelector('.favourites-close').addEventListener('click', function () {
+    dialog.close();
+  });
+  /* Taustan (backdrop) napautus sulkee: klikkaus dialogin laatikon ulkopuolella. */
+  dialog.addEventListener('click', function (e) {
+    var r = dialog.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) {
+      dialog.close();
+    }
+  });
+})();
+</script>

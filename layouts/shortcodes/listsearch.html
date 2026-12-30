@@ -52,7 +52,7 @@
   /* Kääri <p>-elementtien <br>-erotellut rivit span-elementteihin,
      jotta yksittäisiä rivejä (esim. albumilista) voi piilottaa. */
   scope.querySelectorAll('p').forEach(function (p) {
-    if (box.contains(p) || !p.querySelector('br')) return;
+    if (box.contains(p) || p.closest('[data-listsearch-ignore]') || !p.querySelector('br')) return;
     var group = [];
     function flush(br) {
       var text = group.map(function (n) { return n.textContent || ''; }).join('').trim();
@@ -75,7 +75,7 @@
   var entries = [];
   var containers = [];
   scope.querySelectorAll('h2, h3, h4, li, p, .list-search-line').forEach(function (el) {
-    if (box.contains(el)) return;
+    if (box.contains(el) || el.closest('[data-listsearch-ignore]')) return;
     var tag = el.tagName.toLowerCase();
     if (tag === 'h2' || tag === 'h3' || tag === 'h4') {
       entries.push({ el: el, heading: true, level: Number(tag[1]), text: searchText(el) });
@@ -93,7 +93,7 @@
     }
   });
   scope.querySelectorAll('ul, ol').forEach(function (el) {
-    if (!box.contains(el)) containers.push(el);
+    if (!box.contains(el) && !el.closest('[data-listsearch-ignore]')) containers.push(el);
   });
 
   /* Jokaiselle kohteelle sen yläotsikot (otsikko-osuma näyttää koko osion). */
