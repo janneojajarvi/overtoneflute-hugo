@@ -4,8 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ .Title }} | {{ .Site.Title }}</title>
+  {{- $codes := dict "fi" "fi-FI" "en" "en-US" "jp" "ja-JP" "de" "de-DE" "fr" "fr-FR" "zh" "zh-CN" }}
+  {{- $desc := .Description | default .Site.Params.site_description | default .Site.Params.tagline }}
+  {{- $ogTitle := .Title | default .Site.Title }}
+  {{- $ogImage := "images/huiluukko.jpg" | absURL }}
+  {{- with .Params.images }}{{ $ogImage = index . 0 | absURL }}{{ end }}
+  {{- with .Params.featured_image }}{{ $ogImage = . | absURL }}{{ end }}
+  <meta name="description" content="{{ $desc }}">
+  <meta property="og:title" content="{{ $ogTitle }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $ogImage }}">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:locale" content="{{ replace (index $codes .Lang | default .Lang) "-" "_" }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $ogTitle }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $ogImage }}">
+  {{- range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ index $codes .Lang | default .Lang }}" href="{{ .Permalink }}">
+  {{- if eq .Lang "fi" }}
+  <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+  {{- end }}
+  {{- end }}
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  <link rel="icon" type="image/jpeg" href="{{ "images/huiluukko.jpg" | relURL }}">
+  <link rel="apple-touch-icon" href="{{ "images/huiluukko.jpg" | relURL }}">
+  {{ partial "head-additions.html" . }}
   <link rel="canonical" href="{{ .Permalink }}">
-  <link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/custom.css?v=3" | relURL }}">
   <link rel="stylesheet" href="https://unpkg.com/tachyons@4.12.0/css/tachyons.min.css"/>
 
   <!-- 1. Google Consent Mode v2 oletusasetukset (evästeet estetty ennen lupaa) -->

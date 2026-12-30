@@ -8,7 +8,7 @@ draft: false
 
 {{< listsearch placeholder="Hae linkeistä…" noresults="Ei osumia" singular="%d osuma" plural="%d osumaa" >}}
 
-Spotify-soittolista: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
+Spotify-soittolista: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq)
 
 Eräs YouTubesta löytyvä ohje pitkähuilun rakennukseen: [https://www.youtube.com/watch?v=qzOLO5YHL9Q](https://www.youtube.com/watch?v=qzOLO5YHL9Q)
 
@@ -126,7 +126,8 @@ Matala E-yläsävelhuilu (rakentanut Winne Clement):
 D-pitkähuilu (rakentanut Steinar Ofsdal):  
 * [https://www.youtube.com/watch?v=oDD-0Vyizzw](https://www.youtube.com/watch?v=oDD-0Vyizzw)  
 Bassopitkähuilu G (rakentanut Max Brumberg):  
-* [https://www.youtube.com/watch?v=iy82m0QBWuU](https://www.youtube.com/watch?v=FTlygBSF1Lo&t=6s](https://www.youtube.com/watch?v=iy82m0QBWuU)
+* [https://www.youtube.com/watch?v=iy82m0QBWuU](https://www.youtube.com/watch?v=iy82m0QBWuU)
+* [https://www.youtube.com/watch?v=FTlygBSF1Lo&t=6s](https://www.youtube.com/watch?v=FTlygBSF1Lo&t=6s)
 
 **Jan Garbarek Group**  
 F-pitkähuilu:  

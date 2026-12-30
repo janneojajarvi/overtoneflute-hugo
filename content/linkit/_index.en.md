@@ -7,7 +7,7 @@ aliases:
 
 {{< listsearch placeholder="Search links…" noresults="No matches" singular="%d match" plural="%d matches" >}}
 
-Spotify playlist: [https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq?si=gbCbf-fXRc6k8j9VPgZd_Q&utm_source=copy-link&sci=spotify%3Acard-config%3A77HfeHJfa4qpNqMiWQs8gV)
+Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://open.spotify.com/playlist/029Y3wfNt3zNrXkwvu58Eq)
 
 <p style="line-height: 1.8; margin-bottom: 1.5rem;">
   How to build an overtone flute?: <a href="https://www.youtube.com/watch?v=qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">https://www.youtube.com/watch?v=qzOLO5YHL9Q</a>

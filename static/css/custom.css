@@ -321,3 +321,12 @@ article a:focus, .nested-copy-line-height a:focus {
     height: 140px;
   }
 }
+
+/* Pitkät URL:t ja sanat eivät aiheuta vaakavieritystä mobiilissa */
+p, li {
+  overflow-wrap: break-word;
+}
+
+article a, .nested-copy-line-height a {
+  overflow-wrap: anywhere;
+}

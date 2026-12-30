@@ -7,8 +7,6 @@ aliases:
   - "/2026/03/24/visualizing-the-invisible-a-real-time-guide-to-harmonics/"
 ---
 
-#### See Your Sound: Exploring Harmonics with our Real-Time Visualizer
-
 Have you ever wondered what makes the sound of an overtone flute so hauntingly beautiful, or why a harmonica has its characteristic "grit"? The answer lies in the harmonic series—a hidden stack of frequencies that exists within every note we play.
 
 While our ears perceive these frequencies as a single rich tone, our new Harmonic Visualizer allows you to see them with scientific precision. By using your device's microphone, this tool transforms sound waves into a live spectral graph, revealing the "DNA" of your instrument’s voice.
@@ -24,12 +22,13 @@ While our ears perceive these frequencies as a single rich tone, our new Harmoni
 3. Observe how the peaks react to different playing techniques.
 4. To get the most accurate reading, try practicing in a quiet room to minimize background noise.
 
-Ready to visualize your music? Kokeile työkalua suoraan alta!
+Ready to visualize your music? Try the tool right below!
 
 <style>
 .analyzer-container {
-  background: #fdfdfd;
-  border: 1px solid #7a8c5a;
+  background: #1c2f3f;
+  border: 1px solid rgba(240, 192, 64, 0.45);
+  color: #e2e8f0;
   border-radius: 15px;
   padding: 25px;
   max-width: 600px;
@@ -37,15 +36,16 @@ Ready to visualize your music? Kokeile työkalua suoraan alta!
   font-family: 'Segoe UI', sans-serif;
   text-align: center;
 }
-.analyzer-info { font-size: 0.85rem; color: #666; margin-bottom: 15px; }
+.analyzer-container h3 { color: #ffffff; margin-top: 0; }
+.analyzer-info { font-size: 0.85rem; color: #cbd5e0 !important; margin-bottom: 15px; }
 
 .canvas-wrapper {
   position: relative;
-  background: #1a1a1a;
+  background: #15222e;
   border-radius: 8px;
   padding: 10px;
   margin-bottom: 20px;
-  border: 2px solid #333;
+  border: 1px solid rgba(240, 192, 64, 0.25);
 }
 #visualizerCanvas { width: 100%; height: 200px; display: block; }
 
@@ -53,21 +53,21 @@ Ready to visualize your music? Kokeile työkalua suoraan alta!
   display: flex;
   justify-content: space-between;
   font-size: 0.7rem;
-  color: #888;
+  color: #a0aec0;
   margin-top: 5px;
 }
 
 .mic-btn {
   padding: 12px 24px;
-  background: #7a8c5a;
-  color: white;
+  background: #f0c040;
+  color: #15222e;
   border: none;
   border-radius: 6px;
   font-weight: bold;
   cursor: pointer;
   transition: 0.2s;
 }
-.mic-btn.active { background: #e74c3c; }
+.mic-btn.active { background: #e74c3c; color: #ffffff; }
 </style>
 
 <div class="analyzer-container">
@@ -157,7 +157,7 @@ function draw() {
   const dataArray = new Uint8Array(bufferLength);
   analyser.getByteFrequencyData(dataArray);
 
-  canvasCtx.fillStyle = '#1a1a1a';
+  canvasCtx.fillStyle = '#15222e';
   canvasCtx.fillRect(0, 0, canvas.width, canvas.height);
 
   const barWidth = (canvas.width / bufferLength) * 2.5;
@@ -166,7 +166,7 @@ function draw() {
   for (let i = 0; i < bufferLength; i++) {
     const barHeight = (dataArray[i] / 1.5) * (canvas.height / 200);
 
-    canvasCtx.fillStyle = `rgb(122, 140, 90)`;
+    canvasCtx.fillStyle = `rgb(240, 192, 64)`;
     canvasCtx.fillRect(x, canvas.height - barHeight, barWidth, barHeight);
 
     x += barWidth + 1;
