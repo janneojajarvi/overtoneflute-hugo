@@ -14,8 +14,8 @@ Overtone flute teachers are presently quite rare. Beginner courses are occasiona
 
 <ul style="line-height: 1.8; margin-bottom: 2rem; padding-left: 1.2rem;">
   <li style="margin-bottom: 0.5rem;"><strong>Finland:</strong> Janne Ojajärvi (Helsinki/Online lessons), Mimmi Laaksonen (Helsinki), Kirsi Ojala (Helsinki), Leena Joutsenlahti (Helsinki), Tapani Varis (Helsinki) & Rauno Nieminen (Ikaalinen).</li>
-  <li style="margin-bottom: 0.5rem;"><strong>Estonia:</strong> Säde Tatar (Viljandi), Hann-Liis Lao (Tallinn).</li>
-  <li style="margin-bottom: 0.5rem;"><strong>Sweden:</strong> Jonas Simonson (Göteborg).</li>
+  <li style="margin-bottom: 0.5rem;"><strong>Estonia:</strong> Hann-Liis Lao (Tallinn).</li>
+  <li style="margin-bottom: 0.5rem;"><strong>Sweden:</strong> Jonas Simonson (Göteborg), Säde Tatar (Stockholm).</li>
   <li style="margin-bottom: 0.5rem;"><strong>Norway:</strong> Steinar Ofsdal (Oslo).</li>
 </ul>
 
