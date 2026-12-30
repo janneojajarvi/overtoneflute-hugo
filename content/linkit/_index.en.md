@@ -104,6 +104,15 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://www.pablocanalis.es" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Pablo Canalís</a><br />
   <a href="https://artojarvela.bandcamp.com/album/arto-j-rvel-far-in" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Arto Järvelä: Far In! (Bandcamp)</a><br />
   <a href="https://terranovamusic.bandcamp.com/album/lost-steps" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">David Rothenberg: Lost Steps (Bandcamp)</a><br />
+  <a href="https://kirsiojala.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Kirsi Ojala (Finland)</a><br />
+  <a href="https://mimmilaaksonen.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Mimmi Laaksonen (Finland)</a><br />
+  <a href="https://www.nathanrikithomson.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nathan Thomson (Finland)</a><br />
+  <a href="https://www.maijakarhinen-ilo.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Maija Karhinen-Ilo (Finland)</a><br />
+  <a href="https://www.jojarvi.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Joonas Ojajärvi (Finland)</a><br />
+  <a href="https://www.ilkkaheinonenmusic.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Ilkka Heinonen (Finland)</a><br />
+  <a href="https://simonson.nu/jonas-simonson-eng/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Jonas Simonson (Sweden, sälgflöjt)</a><br />
+  <a href="https://marianfriedl.cz/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Marian Friedl (Austria/Czechia)</a><br />
+  <a href="https://www.ofsdal.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Steinar Ofsdal (Norway, seljefløyte)</a><br />
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Selection of videos in alphabetical order:</h3>

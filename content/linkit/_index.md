@@ -91,6 +91,15 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Pablo Canalís](https://www.pablocanalis.es)
 * [Arto Järvelä: Far In! (Bandcamp)](https://artojarvela.bandcamp.com/album/arto-j-rvel-far-in)
 * [David Rothenberg: Lost Steps (Bandcamp)](https://terranovamusic.bandcamp.com/album/lost-steps)
+* [Kirsi Ojala (Suomi)](https://kirsiojala.com/)
+* [Mimmi Laaksonen (Suomi)](https://mimmilaaksonen.com/)
+* [Nathan Thomson (Suomi)](https://www.nathanrikithomson.com/)
+* [Maija Karhinen-Ilo (Suomi)](https://www.maijakarhinen-ilo.com/)
+* [Joonas Ojajärvi (Suomi)](https://www.jojarvi.com/)
+* [Ilkka Heinonen (Suomi)](https://www.ilkkaheinonenmusic.com/)
+* [Jonas Simonson (Ruotsi, sälgflöjt)](https://simonson.nu/jonas-simonson-eng/)
+* [Marian Friedl (Itävalta/Tšekki)](https://marianfriedl.cz/)
+* [Steinar Ofsdal (Norja, seljefløyte)](https://www.ofsdal.com/)
 
 ## Valikoima youtube-videoita aakkosjärjestyksessä:
 *(suluissa pitkähuilun soittaja)*
