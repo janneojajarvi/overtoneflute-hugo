@@ -100,6 +100,12 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Jonas Simonson (Ruotsi, sälgflöjt)](https://simonson.nu/jonas-simonson-eng/)
 * [Marian Friedl (Itävalta/Tšekki)](https://marianfriedl.cz/)
 * [Steinar Ofsdal (Norja, seljefløyte)](https://www.ofsdal.com/)
+* [Ale Möller (Ruotsi, sälgpipa)](https://www.alemoller.com/)
+* [Göran Månsson (Ruotsi, kansanhuilut)](https://goranmansson.se/)
+* [Simon Stålspets (Ruotsi, sälgflöjt)](https://simonstalspets.se/)
+* [Johanna Hongell-Darsee (Scott & Johanna -duon sivu, sälgpipa)](https://www.hongelldarsee.com/)
+* [Emmanuelle Troy / Cie AR'KHAN (Ranska, flûte harmonique)](https://arkhan-asso.com/)
+* [Nigel Shaw (Iso-Britannia, koncovka)](https://www.seventhwavemusic.co.uk/)
 
 ## Valikoima youtube-videoita aakkosjärjestyksessä:
 *(suluissa pitkähuilun soittaja)*

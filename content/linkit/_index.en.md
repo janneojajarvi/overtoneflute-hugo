@@ -113,6 +113,12 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://simonson.nu/jonas-simonson-eng/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Jonas Simonson (Sweden, sälgflöjt)</a><br />
   <a href="https://marianfriedl.cz/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Marian Friedl (Austria/Czechia)</a><br />
   <a href="https://www.ofsdal.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Steinar Ofsdal (Norway, seljefløyte)</a><br />
+  <a href="https://www.alemoller.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Ale Möller (Sweden, sälgpipa)</a><br />
+  <a href="https://goranmansson.se/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Göran Månsson (Sweden, folk flutes)</a><br />
+  <a href="https://simonstalspets.se/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Simon Stålspets (Sweden, sälgflöjt)</a><br />
+  <a href="https://www.hongelldarsee.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Johanna Hongell-Darsee (Scott &amp; Johanna duo page, sälgpipa)</a><br />
+  <a href="https://arkhan-asso.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Emmanuelle Troy / Cie AR'KHAN (France, flûte harmonique)</a><br />
+  <a href="https://www.seventhwavemusic.co.uk/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nigel Shaw (UK, koncovka)</a><br />
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Selection of videos in alphabetical order:</h3>
