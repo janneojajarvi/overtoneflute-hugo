@@ -106,6 +106,7 @@ YouTube-soittolista pitkähuiluvideoista: [https://www.youtube.com/playlist?list
 * [Johanna Hongell-Darsee (Scott & Johanna -duon sivu, sälgpipa)](https://www.hongelldarsee.com/)
 * [Emmanuelle Troy / Cie AR'KHAN (Ranska, flûte harmonique)](https://arkhan-asso.com/)
 * [Nigel Shaw (Iso-Britannia, koncovka)](https://www.seventhwavemusic.co.uk/)
+* [Tymofii Muzychuk (Ukraina, tylynka; Instagram @sopilkar)](https://www.instagram.com/sopilkar/)
 
 ## Valikoima youtube-videoita aakkosjärjestyksessä:
 *(suluissa pitkähuilun soittaja)*

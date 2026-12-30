@@ -119,6 +119,7 @@ Spotify playlist: [Pitkähuilu | Seljeføyte | Willow flute | Telenka](https://o
   <a href="https://www.hongelldarsee.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Johanna Hongell-Darsee (Scott &amp; Johanna duo page, sälgpipa)</a><br />
   <a href="https://arkhan-asso.com/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Emmanuelle Troy / Cie AR'KHAN (France, flûte harmonique)</a><br />
   <a href="https://www.seventhwavemusic.co.uk/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nigel Shaw (UK, koncovka)</a><br />
+  <a href="https://www.instagram.com/sopilkar/" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Tymofii Muzychuk (Ukraine, tylynka; Instagram @sopilkar)</a><br />
 </p>
 
 <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Selection of videos in alphabetical order:</h3>
