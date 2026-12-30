@@ -66,8 +66,9 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
   <p style="font-size: 0.9rem; color: #a0aec0;">Lisäsormiaukollisen pitkähuilun soitto-ote.</p>
 </div>
 
-- ### Lähteet
+### Lähteet
 
-* Leisiö, T. 1983.
-* Joutsenlahti, R.-L. 2000.
+Leisiö, T. 1983.  
+Joutsenlahti, R.-L. 2000.
+
 © Janne Ojajärvi

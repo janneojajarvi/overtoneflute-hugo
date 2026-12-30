@@ -74,6 +74,12 @@ It is possible to play any tone between the closed and open note with same kind 
   <li style="margin-bottom: 0.5rem;"><strong>USA:</strong> Bob Rychlik, Stuart Brotman, David Rothenberg.</li>
 </ul>
 
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.1rem;">Sources</h3>
+<p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem; color: #cbd5e0;">
+Leisiö, T. 1983.<br>
+Joutsenlahti, R.-L. 2000.
+</p>
+
 <p style="font-size: 0.95rem; color: #a0aec0; margin-top: 3rem; border-top: 1px solid #2d3748; padding-top: 1rem;">
 &copy; Janne Ojajärvi
 </p>

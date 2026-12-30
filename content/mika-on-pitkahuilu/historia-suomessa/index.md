@@ -28,10 +28,10 @@ Pitkähuilun soitto väheni 1900-luvun loppua kohti miltei tyystin, mutta on alk
 
 ### Lähteet
 
-* Asplund, Hoppu, Laitinen, Leisiö, Saha & Westerholm. 2006.
-* Joutsenlahti, Riitta-Liisa. 2000. Sormireiätön pilli – Kokemuksia ja näkemyksiä pitkähuilusta.
-* Leisiö, Timo. 1983. Suomen ja Karjalan vanhankantaiset torvi- ja pillisoittimet.
-* Nieminen, Rauno. 2000. Soittimia Rakentamaan, Pitkähuilu, Friiti 3/2000, 8–10.
-* Nieminen, Rauno. 2021. Sähköpostihaastattelu 12/2021.
+Asplund, Hoppu, Laitinen, Leisiö, Saha & Westerholm. 2006.  
+Joutsenlahti, Riitta-Liisa. 2000. Sormireiätön pilli – Kokemuksia ja näkemyksiä pitkähuilusta.  
+Leisiö, Timo. 1983. Suomen ja Karjalan vanhankantaiset torvi- ja pillisoittimet.  
+Nieminen, Rauno. 2000. Soittimia Rakentamaan, Pitkähuilu, Friiti 3/2000, 8–10.  
+Nieminen, Rauno. 2021. Sähköpostihaastattelu 12/2021.
 
 © Janne Ojajärvi
