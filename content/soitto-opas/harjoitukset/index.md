@@ -9,7 +9,7 @@ draft: false
 Tältä sivulta löytyy muutamia harjoituksia pitkähuilun soittotekniikan hiomiseksi. Harjoitukset ovat sekä nuotteina että ääninäytteinä. Nuotinlukuaito ei ole välttämätön, jos hyödynnät ääninäytteitä ja soitat D-vireisellä pitkähuilulla (tai muutat ääninäytteiden sävelkorkeuden huilusi mukaiseksi). Nuotituksen etumerkinnät mukailevat yläsävelasteikon sitä osaa, joka on pitkähuilun soitolle luontevin. Huomaa että pitkähuilun vire ei ole kaikilla sävelillä sama kuin esim. pianon tasavire. Selkeyden vuoksi käytän kuitenkin harjoituksissa ja ohjelmiston nuoteissa tavanomaista nuottiviivastoa, sekä säveliä ja etumerkkejä. Osa kappaleiden nuoteista ja ääninäytteistä on tehty eri sävellajien pitkähuiluille, sillä joiltain osin ne saattavat olla hankalia ja epämiellyttävän korkealla D-pitkähuilulla soitettuna.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/d-pitkahuilun-asteikko.webp" alt="D-pitkähuilun asteikko harjoituksissa ja kappaleissa" style="max-width: 100%; height: auto;" / loading="eager" decoding="async" width="1010" height="480">
+  <img src="/images/d-pitkahuilun-asteikko.webp" alt="D-pitkähuilun asteikko harjoituksissa ja kappaleissa" style="max-width: 100%; height: auto;" loading="eager" decoding="async" width="1010" height="480">
   <p style="font-size: 0.9rem; color: #a0aec0;">D-pitkähuilun asteikko harjoituksissa ja kappaleissa</p>
 </div>
 

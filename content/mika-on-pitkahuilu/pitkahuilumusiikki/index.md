@@ -23,15 +23,15 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 
 <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 20px 0;">
   <div>
-    <img src="/images/avotekniikka.jpg" alt="Avotekniikka" style="max-width: 100%; height: auto;" / loading="eager" decoding="async" width="490" height="446">
+    <img src="/images/avotekniikka.jpg" alt="Avotekniikka" style="max-width: 100%; height: auto;" loading="eager" decoding="async" width="490" height="446">
     <p style="text-align: center; font-size: 0.9rem;">Avotekniikka</p>
   </div>
   <div>
-    <img src="/images/sulkutekniikka.jpg" alt="Tukkotekniikka" style="max-width: 100%; height: auto;" / loading="lazy" decoding="async" width="490" height="432">
+    <img src="/images/sulkutekniikka.jpg" alt="Tukkotekniikka" style="max-width: 100%; height: auto;" loading="lazy" decoding="async" width="490" height="432">
     <p style="text-align: center; font-size: 0.9rem;">Tukkotekniikka</p>
   </div>
   <div>
-    <img src="/images/puolisulku.jpg" alt="Puoliksi suljettu putken pää" style="max-width: 100%; height: auto;" / loading="lazy" decoding="async" width="488" height="539">
+    <img src="/images/puolisulku.jpg" alt="Puoliksi suljettu putken pää" style="max-width: 100%; height: auto;" loading="lazy" decoding="async" width="488" height="539">
     <p style="text-align: center; font-size: 0.9rem;">Puoliksi suljettu putken pää</p>
   </div>
 </div>
@@ -62,7 +62,7 @@ Sulkemalla huilun pään vain osittain on mahdollista soittaa säveliä portaatt
 - **USA:** Bob Rychlik, Stuart Brotman, David Rothenberg.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/extrahole.jpg" alt="Lisäsormiaukollinen pitkähuilun soitto-ote" style="max-width: 100%; height: auto;" / loading="lazy" decoding="async" width="450" height="392">
+  <img src="/images/extrahole.jpg" alt="Lisäsormiaukollinen pitkähuilun soitto-ote" style="max-width: 100%; height: auto;" loading="lazy" decoding="async" width="450" height="392">
   <p style="font-size: 0.9rem; color: #a0aec0;">Lisäsormiaukollisen pitkähuilun soitto-ote.</p>
 </div>
 

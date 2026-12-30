@@ -50,25 +50,25 @@ aliases:
   <!-- Kuva 1 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/d-overtoneflutescalejap2141018713469552964.jpg" target="_blank" rel="noopener">
-      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="1596" height="936">
+      <img src="/images/d-overtoneflutescalejap2141018713469552964.jpg" alt="​柳の笛（オーバートーン・フルート）の音階と倍音列の仕組みを説明する図解。" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="1596" height="936">
     </a>
   </div>
   <!-- Kuva 2 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" target="_blank" rel="noopener">
-      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="490" height="446">
+      <img src="/images/image_editor_output_image-2053375371-17680003247013544815552835204661.jpg" alt="柳の笛（オーバートーン・フルート）の写真" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="490" height="446">
     </a>
   </div>
   <!-- Kuva 3 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" target="_blank" rel="noopener">
-      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="490" height="432">
+      <img src="/images/ead7c2_1c4ccbf6c27e449385f6611543ae0eb3_mv27652924492409729774.jpg" alt="フィンランドの伝統的な倍音笛、柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="490" height="432">
     </a>
   </div>
   <!-- Kuva 4 -->
   <div style="flex: 1 1 45%; max-width: 48%;">
     <a href="/images/pitkc3a4huilu4739336284139122242.jpg" target="_blank" rel="noopener">
-      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" / loading="lazy" decoding="async" width="1280" height="960">
+      <img src="/images/pitkc3a4huilu4739336284139122242.jpg" alt="指穴のない柳の笛（ピトカフイル）" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy" decoding="async" width="1280" height="960">
     </a>
   </div>
 </div>

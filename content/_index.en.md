@@ -144,7 +144,7 @@ Check out our [free fingering charts for willow flute](soitto-opas/sormitusmerki
 Most of the exercises and tunes on this site are written for a flute tuned in D, but you can anyway play them with a flute of any key, though most of the audio samples are played with a D-flute. Congratulations to you that you have reached to this page and are perhaps willing to learn to play this ancient instrument. You are warmly welcome!
 
 <figure class="wp-block-image size-large" style="text-align: center; margin: 30px 0;">
-  <img src="/images/soittoasento.jpg" alt="D-tuned overtone flute handmade by instrument builder Ying Ming Zhang. Musician in the photo: Janne Ojajärvi." style="max-width: 100%; height: auto; border-radius: 8px;" / loading="lazy" decoding="async" width="490" height="327">
+  <img src="/images/soittoasento.jpg" alt="D-tuned overtone flute handmade by instrument builder Ying Ming Zhang. Musician in the photo: Janne Ojajärvi." style="max-width: 100%; height: auto; border-radius: 8px;" loading="lazy" decoding="async" width="490" height="327">
   <figcaption style="font-size: 0.9rem; color: #666; margin-top: 8px;">D-tuned overtone flute (Made by Ying Ming Zhang)</figcaption>
 </figure>
 
@@ -157,14 +157,14 @@ Unlike the Native American flute, which uses a block and finger holes to create 
 Our overtone flutes share the same acoustic soul as the South African Umtshingo or Igemfe.
 
 <figure class="wp-block-image size-large" style="text-align: center; margin: 30px 0;">
-  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="A collection of various Scandinavian overtone flutes and willow flutes in different sizes." style="max-width: 100%; height: auto; border-radius: 8px;" / loading="lazy" decoding="async" width="490" height="417">
+  <img src="/images/erilaisia-pitkahuiluja.jpg" alt="A collection of various Scandinavian overtone flutes and willow flutes in different sizes." style="max-width: 100%; height: auto; border-radius: 8px;" loading="lazy" decoding="async" width="490" height="417">
   <figcaption style="font-size: 0.9rem; color: #666; margin-top: 8px;">A pile of overtone flutes.</figcaption>
 </figure>
 
 If you enjoy the meditative and earthy qualities of world flutes like the Bansuri or the Quena, the overtone flute’s ability to produce haunting, ethereal melodies with just a breath will feel both familiar and refreshingly different. It is the perfect instrument for those looking to explore harmonic music and intuitive playing.
 
 <figure class="wp-block-image size-large" style="text-align: center; margin: 30px 0;">
-  <img src="/images/bassopitkahuilu.jpg" alt="Professional bass overtone flute crafted by Vladiswar Nadishana." style="max-width: 100%; height: auto; border-radius: 8px;" / loading="lazy" decoding="async" width="490" height="210">
+  <img src="/images/bassopitkahuilu.jpg" alt="Professional bass overtone flute crafted by Vladiswar Nadishana." style="max-width: 100%; height: auto; border-radius: 8px;" loading="lazy" decoding="async" width="490" height="210">
   <figcaption style="font-size: 0.9rem; color: #666; margin-top: 8px;">Bass overtone flute (Builder: Vladiswar Nadishana)</figcaption>
 </figure>
 
