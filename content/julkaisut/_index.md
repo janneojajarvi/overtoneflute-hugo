@@ -7,7 +7,7 @@ draft: false
 ---
 
 <div data-listsearch-ignore style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
-Tässä epäsäännöllisen säännöllisesti päivittyvä lista pitkähuiluun liittyvistä julkaisuista sekä pitkähuilun soittoa sisältävistä äänitteistä. Jos huomaat, että jokin julkaisu puuttuu niin vinkkaa toki :) {{< favourites id="suosikit" prefix="Kurkkaa" link="tästä" suffix=" sivuston ylläpitäjän suosikit." title="Sivuston ylläpitäjän suosikit" close="Sulje" >}}
+Tässä epäsäännöllisen säännöllisesti päivittyvä lista pitkähuiluun liittyvistä julkaisuista sekä pitkähuilun soittoa sisältävistä äänitteistä. Jos huomaat, että jokin julkaisu puuttuu niin vinkkaa toki :) {{< favourites id="suosikit" prefix="Kurkkaa" link="tästä" suffix=" sivuston ylläpitäjän suosikit." title="Sivuston ylläpitäjän suosikit" close="Sulje" spotify="Kuuntele suosikit Spotifyssa" spotifynote="(89 raitaa niiltä osin kuin ne löytyvät Spotifysta)" >}}
 </div>
 
 {{< listsearch placeholder="Hae julkaisuista…" noresults="Ei osumia" singular="%d osuma" plural="%d osumaa" >}}

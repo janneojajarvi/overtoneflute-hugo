@@ -6,7 +6,7 @@ aliases:
 ---
 
 <div data-listsearch-ignore style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
-Here is a list of publications related to the overtone flute and recordings featuring overtone flute playing, updated with irregular regularity. If you notice that a publication is missing, please let me know :) {{< favourites id="favourites" prefix="Take a look at the site maintainer's favourites" link="here" suffix="." title="The site maintainer's favourites" close="Close" >}}
+Here is a list of publications related to the overtone flute and recordings featuring overtone flute playing, updated with irregular regularity. If you notice that a publication is missing, please let me know :) {{< favourites id="favourites" prefix="Take a look at the site maintainer's favourites" link="here" suffix="." title="The site maintainer's favourites" close="Close" spotify="Listen to the favourites on Spotify" spotifynote="(89 tracks, as far as they are available on Spotify)" >}}
 </div>
 
 {{< listsearch placeholder="Search publications…" noresults="No matches" singular="%d match" plural="%d matches" >}}
