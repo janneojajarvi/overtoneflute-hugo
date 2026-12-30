@@ -142,6 +142,11 @@ article a:focus, .nested-copy-line-height a:focus {
   display: none;
 }
 
+/* Hampurilaispainike näkyy vain mobiilissa (ks. alla) */
+.menu-toggle {
+  display: none;
+}
+
 /* Mobiilin ylätunnisteen tiivistys */
 @media (max-width: 640px) {
   .site-header {
@@ -213,23 +218,67 @@ article a:focus, .nested-copy-line-height a:focus {
     padding: 0.6rem 0;
   }
 
+  /* Kielivalikko ja hampurilaispainike oikeaan reunaan nimen viereen */
+  .mobile-language-menu {
+    margin-left: auto;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: 0.5rem;
+    padding: 0;
+    background-color: var(--bg-raised);
+    color: var(--accent);
+    border: 1px solid rgba(240, 192, 64, 0.45);
+    border-radius: 4px;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .menu-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* Navigaatio piilossa, kunnes hampurilaispainike avaa sen */
   .site-header nav {
+    display: none;
     width: 100%;
     margin-top: 0.35rem;
   }
 
-  .custom-nav-menu {
-    gap: 0.25rem 1rem !important;
-    justify-content: flex-start !important;
+  .site-header.nav-open nav {
+    display: block;
   }
 
-  /* Riittävän isot kosketuskohteet tiiviimmästä asettelusta huolimatta */
+  .custom-nav-menu {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+  }
+
+  .custom-nav-item {
+    display: block !important;
+    border-top: 1px solid rgba(240, 192, 64, 0.18);
+  }
+
+  /* Riittävän isot kosketuskohteet */
   .custom-nav-item > a {
-    display: inline-flex;
+    display: flex;
     align-items: center;
+    width: 100%;
     min-height: 44px;
     box-sizing: border-box;
-    padding: 0.55rem 0;
+    padding: 0.55rem 0.25rem;
   }
 
   .site-title a {
@@ -238,18 +287,24 @@ article a:focus, .nested-copy-line-height a:focus {
     min-height: 44px;
   }
 
-  /* Pudotusvalikko koko ruudun levyisenä reunoista sisään,
-     ettei keskitys vuoda ruudun reunan yli kapealla näytöllä */
+  /* Alavalikko avautuu staattisena listana avatun valikon sisällä,
+     joten se ei voi vuotaa ruudun reunan yli */
   .custom-dropdown {
-    position: fixed !important;
-    left: 1rem !important;
-    right: 1rem !important;
-    top: auto !important;
+    position: static !important;
     transform: none !important;
     min-width: 0 !important;
     max-width: none !important;
     box-sizing: border-box !important;
-    padding: 8px 16px !important;
+    margin: 0 0 0.5rem 1rem !important;
+    padding: 4px 16px !important;
+    border: none !important;
+    border-left: 2px solid rgba(240, 192, 64, 0.45) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .custom-dropdown::before {
+    display: none;
   }
 
   .custom-nav-item.has-dropdown.open .custom-dropdown,
