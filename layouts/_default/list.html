@@ -12,8 +12,10 @@
       <div class="mt4 pt3 bt b--dark-gray">
         <ul class="list p0 m0 flex flex-column gap2">
           {{ range .Pages }}
-            <li class="mb2">
+            <li class="mb3">
               <a href="{{ .RelPermalink }}" class="f4 gold-link db underline hover-white">{{ .Title }}</a>
+              {{ if not .Date.IsZero }}<span class="db f6" style="color: #a0aec0; margin-top: 2px;">{{ .Date.Format "2.1.2006" }}</span>{{ end }}
+              {{ with .Description }}<span class="db f5" style="color: #cbd5e0; margin-top: 2px;">{{ . }}</span>{{ end }}
             </li>
           {{ end }}
         </ul>

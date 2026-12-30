@@ -16,6 +16,8 @@ The overtone flute is a unique instrument that relies entirely on the natural la
 
 This virtual keyboard is a tool for composers and students to visualize the available notes on a D-tuned overtone flute without finger holes (such as the _pitkähuilu_ or _koncovka_).
 
+{{< piano_en >}}
+
 - **White Keys (Open):** These represent notes played with the end of the tube open. They correspond to the even harmonics (2,4,6...).
 
 - **Dark Keys (Closed):** These represent notes played with the end of the tube closed. This changes the acoustic properties of the pipe, producing the odd harmonics (3,5,7...).

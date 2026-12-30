@@ -38,6 +38,10 @@ Whether you are a beginner looking for your first tutorial or a professional sea
   <li style="margin-bottom: 0.5rem;"><strong>Mission:</strong> To provide high-quality, accessible resources for the global overtone flute community.</li>
 </ul>
 
+<p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
+Janne graduated as a music pedagogue (Bachelor of Culture and Arts) from Karelia University of Applied Sciences, specialising in harmonica, and completed a Master's degree in Music at the Sibelius Academy in 2019 with harmonicas as his main instrument. Alongside solo and ensemble work he has taken part in interdisciplinary projects, including the contemporary circus piece <em>Kiven aika</em> (2016) and the contemporary theatre piece <em>Karavaani 2017</em>. He teaches harmonica and overtone flute, and in summer 2022 published <em>Pitkähuilu – opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</em>, the first Finnish-language guide to playing the pitkähuilu.
+</p>
+
 <h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Current Projects:</h3>
 
 <ul style="line-height: 1.8; margin-bottom: 2rem; padding-left: 1.2rem;">
@@ -49,6 +53,11 @@ Whether you are a beginner looking for your first tutorial or a professional sea
 <a href="https://janneojajarvi.com/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://janneojajarvi.com/</a>
 </p>
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="/images/janneojajarvi2024_web7406719843632418577.jpg" alt="Janne Ojajärvi playing a wooden overtone flute in the forest" style="max-width: 100%; height: auto;" />
+  <p style="font-size: 0.9rem; color: #a0aec0;">Photo: Liisa Haapanen</p>
+</div>
+
 <div class="tc pv2" style="margin-bottom: 2.5rem;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
     <iframe src="https://www.youtube.com/embed/P0V0oLu799Y?is=qLa8dSEDKqn47flF" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen></iframe>
@@ -58,7 +67,7 @@ Whether you are a beginner looking for your first tutorial or a professional sea
 
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
-<strong>Contact:</strong>
+<strong>Contact:</strong> You can reach me by email at <a href="mailto:janne.ojajarvi@gmail.com" style="color: #f0c040;">janne.ojajarvi@gmail.com</a> or by filling in the form below.
 </p>
 
 <form action="https://formspree.io/f/moejpdvb" method="POST" style="max-width: 600px; line-height: 1.8;">

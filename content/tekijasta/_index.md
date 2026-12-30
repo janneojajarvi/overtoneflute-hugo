@@ -1,6 +1,6 @@
 ---
 title: "Tekijästä & kontakti"
-description: "Tietoa ovetoneflute.fi-sivuston luojasta Janne Ojajärvestä."
+description: "Tietoa overtoneflute.fi-sivuston luojasta Janne Ojajärvestä: muusikko, musiikkipedagogi ja pitkähuiluoppaan kirjoittaja. Yhteystiedot ja lomake."
 images:
   - "/images/huiluukko.jpg"
 draft: false
@@ -32,7 +32,7 @@ Kesällä 2022 julkaistiin Ojajärven kirja ”Pitkähuilu – opas sormireiätt
 
 ## Kontakti
 
-Voit ottaa yhteyttä lähettämällä sähköpostia osoitteeseen tai täyttämällä alla olevan lomakkeen (mikäli yhteydenottolomake on käytössä sivustollasi).
+Voit ottaa yhteyttä lähettämällä sähköpostia osoitteeseen [janne.ojajarvi@gmail.com](mailto:janne.ojajarvi@gmail.com) tai täyttämällä alla olevan lomakkeen.
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 <strong>Kontakti:</strong>

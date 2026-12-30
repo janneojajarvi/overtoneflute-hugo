@@ -1,4 +1,6 @@
 ---
-title: "Articles"
-description: "Articles about the overtone flute and willow flute: videos, live performances, tools and stories from the pitkähuilu tradition."
+title: "Artikkelit"
+description: "Artikkeleita pitkähuilusta ja yläsävelhuiluista: videoita, live-esiintymisiä, työkaluja ja tarinoita pitkähuiluperinteestä."
 ---
+
+Artikkeleita pitkähuilusta: videoita, live-esiintymisiä, työkaluja ja tarinoita. Artikkelit ovat englanninkielisiä.
