@@ -43,25 +43,25 @@ Also wooden season materials are handy, though short-lived. Willow species are g
 ### Solid-toned overtone flute
 <audio controls style="width: 100%; margin-bottom: 20px;">
   <source src="/audio/huilu_rauno.mp3" type="audio/mpeg">
-  Selaimesi ei tue äänisoitinta.
+  Your browser does not support the audio player.
 </audio>
 
 ### Airy-toned overtone flute
 <audio controls style="width: 100%; margin-bottom: 20px;">
   <source src="/audio/huilu_steinar.mp3" type="audio/mpeg">
-  Selaimesi ei tue äänisoitinta.
+  Your browser does not support the audio player.
 </audio>
 
 ### Bass overtone flute in A
 <audio controls style="width: 100%; margin-bottom: 20px;">
   <source src="/audio/huilu_bassopitkisa.mp3" type="audio/mpeg">
-  Selaimesi ei tue äänisoitinta.
+  Your browser does not support the audio player.
 </audio>
 
 ### Bass overtone flute in D
 <audio controls style="width: 100%; margin-bottom: 20px;">
   <source src="/audio/huilu_bassopitkisd.mp3" type="audio/mpeg">
-  Selaimesi ei tue äänisoitinta.
+  Your browser does not support the audio player.
 </audio>
 
 <div class="tc pv2" style="margin-bottom: 2rem;">

@@ -10,9 +10,7 @@ draft: false
 Tässä muutama ohje pitkähuilun rakentamiseen. <em>Overtoneflute.fi ei ota kantaa tai vastuuta verkosta löytyvien ohjeiden oikeellisuuteen</em> tai laatuun.
 </p>
 
-<p style="font-weight: bold; margin-top: 1.5rem; margin-bottom: 1rem;">
-Rakennusohjeita verkossa:
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Rakennusohjeita verkossa:</h3>
 
 <ul style="line-height: 1.8; margin-bottom: 1.5rem;">
   
@@ -34,9 +32,7 @@ Rakennusohjeita verkossa:
 Lisäksi Youtubesta löytyy runsaasti rakennusohjeita hakusanoilla: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">how to make overtone flute</a>
 </p>
 
-<p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
-Rakennusohjeita kirjajulkaisuissa:
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Rakennusohjeita kirjajulkaisuissa:</h3>
 
 <ul style="line-height: 1.8;">
   <li>Ojajärvi, Janne: <em>Pitkähuilu - Opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</em>. (Rauno Niemisen laatimat ohjeet).</li>
@@ -45,9 +41,7 @@ Rakennusohjeita kirjajulkaisuissa:
   <li>Friiti-lehden numerossa 3/2000. Nieminen, Rauno: <em>Soittimia rakentamaan</em>. Sivut 8-10.</li>
 </ul>
 
-<p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
-Pitkähuilu pajun kuoresta keväällä
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Pitkähuilu pajun kuoresta keväällä</h3>
 
 <p style="margin-bottom: 1.5rem;">
 Alkuperäinen pitkähuilu tehdään pajun kuoresta, ja se onnistuu vain keväällä, kun mahla nousee ja kuori irtoaa puusta ehjänä putkena. Norjassa parhaana ajankohtana pidetään toukokuun puoliväliä ja tuomen kukintaa; Suomessa aika on suunnilleen lehtien puhkeamisesta juhannuksen tienoille, pohjoisessa myöhemminkin. Ratkaisevaa ei ole kalenteri vaan se, irtoaako kuori helposti — kokeile ensin lyhyellä pätkällä.

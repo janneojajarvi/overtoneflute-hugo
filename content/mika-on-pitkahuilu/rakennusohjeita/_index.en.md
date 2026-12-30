@@ -9,9 +9,7 @@ aliases:
 Here are a few instructions for building an overtone flute. <em>Overtoneflute.fi takes no position on or responsibility for the correctness</em> or quality of instructions found online.
 </p>
 
-<p style="font-weight: bold; margin-top: 1.5rem; margin-bottom: 1rem;">
-Building instructions online:
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Building instructions online:</h3>
 
 <ul style="line-height: 1.8; margin-bottom: 1.5rem;">
   <li><a href="https://youtu.be/qzOLO5YHL9Q" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">Nicolas Bras: building tutorial on YouTube</a> (plastic flute, wooden plug)</li>
@@ -31,9 +29,7 @@ Building instructions online:
 You can find many more tutorial videos on YouTube with the keywords: <a href="https://www.youtube.com/results?search_query=how+to+make+overtone+flute" target="_blank" rel="noopener" style="color: #f0c040; text-decoration: underline;">how to make overtone flute</a>
 </p>
 
-<p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
-Building instructions in books (in Finnish):
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Building instructions in books (in Finnish):</h3>
 
 <ul style="line-height: 1.8; margin-bottom: 1.5rem;">
   <li>Ojajärvi, Janne: <em>Pitkähuilu – Opas sormireiättömien yläsävelhuilujen soittamiseen ja rakentamiseen</em> (building instructions by Rauno Nieminen).</li>
@@ -42,9 +38,7 @@ Building instructions in books (in Finnish):
   <li><em>Friiti</em> magazine 3/2000. Nieminen, Rauno: <em>Soittimia rakentamaan</em>, pp. 8–10.</li>
 </ul>
 
-<p style="font-weight: bold; margin-top: 2rem; margin-bottom: 1rem;">
-A willow-bark flute in spring
-</p>
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">A willow-bark flute in spring</h3>
 
 <p style="margin-bottom: 1.5rem;">
 The original pitkähuilu is made from willow bark, and only in spring, when the sap rises and the bark slips off the wood as a whole tube — in Norway around mid-May, when the bird cherry blooms. You need a sharp knife and a straight, knot-free shoot of goat willow (<em>Salix caprea</em>), about 60–80 cm long and 2 cm thick, the thicker end for the mouthpiece. Shape a recorder-like mouthpiece, cut a crescent-shaped sound hole through the bark 3–5 cm from the tip, with a slanting labium edge. Then loosen the bark from the thin end by gentle twisting, working along the whole shoot until only the last three finger-widths at the thick end remain attached. Carve a flat windway in the wood core between mouthpiece and sound hole, slide the bark back on, and test; enlarge the windway or window a little at a time if the sound is weak. Shortening the foot raises the pitch, so trim only when tuning. Keep the flute moist — in water or a plastic bag with fresh shavings it lasts a few weeks; once dry, it stops playing, and a new one is made next spring.

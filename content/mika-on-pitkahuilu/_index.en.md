@@ -15,9 +15,13 @@ aliases:
 The traditional Finnish overtone flute, known as "Pitkähuilu", is a side-blown instrument that is closed at one end and open at the other, featuring no finger holes. It goes by numerous local names in Finland, reflecting its rich folk heritage, such as lötkö, pajuhuilu, pajupilli, and luonnonsävelhuilu.
 </p>
 
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">Names around the world</h3>
+
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Similar fingerhole-free overtone flutes appear across diverse cultural traditions globally. Examples include the seljefløyte in Norway, sålgflöjt in Sweden, pikkvile in Estonia, as well as various natural and willow bark flutes found across European and international folk traditions. Their specific cultural roles can range from pastoral signaling to ceremonial uses.
 </p>
+
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">History</h3>
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Historically, these instruments could be crafted without advanced metal tools—traditionally carved from spring tree branches by detaching bark using basic methods. This suggests that instruments of this type have ancient origins spanning millennia.
@@ -26,6 +30,8 @@ Historically, these instruments could be crafted without advanced metal tools—
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 While organic wooden specimens from deep antiquity do not survive today, historical accounts confirm that pitkähuilu playing was active among shepherds and rural communities in Finland during the 19th and 20th centuries for personal enjoyment and entertainment.
 </p>
+
+<h3 style="color: #ffffff; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem;">From the 1970s to today</h3>
 
 <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
 Professional Finnish musicians began incorporating the overtone flute into modern contexts during the 1970s, notably appearing on recordings like Piirpauke's second album. Pioneers such as Rauno Nieminen also organized widespread instructional and crafting initiatives to preserve and promote the tradition.

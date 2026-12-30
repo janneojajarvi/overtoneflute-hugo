@@ -22,79 +22,60 @@ Want to make a flute yourself? See the <a href="/en/mika-on-pitkahuilu/rakennuso
 
 <ul style="line-height: 1.8; margin-bottom: 3rem; padding-left: 1.2rem;">
   <li style="margin-bottom: 0.75rem;">
-    <strong>Rauno Nieminen</strong> (Finnish side-blown overtone flute)<br>
-    <a href="http://raunonieminen.com/" target="_blank" style="color: #f0c040; text-decoration: underline;">http://raunonieminen.com/</a>
+    <a href="http://raunonieminen.com/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Rauno Nieminen</strong></a> (Finnish side-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Juhana Nyrhinen</strong> (Finnish side-blown overtone flute)<br>
-    <a href="http://uulu.fi/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://uulu.fi/101/pitkahuilu</a>
+    <a href="http://uulu.fi/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Juhana Nyrhinen</strong></a> (Finnish side-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Kirsi Vinkki</strong> (Finnish side-blown overtone flute)<br>
-    <a href="https://kirsivinkki.wordpress.com/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://kirsivinkki.wordpress.com/</a>
+    <a href="https://kirsivinkki.wordpress.com/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Kirsi Vinkki</strong></a> (Finnish side-blown overtone flute)
   </li>
 <li style="margin-bottom: 0.75rem;">
-    <strong>Nicolas Bras</strong> (overtone flute)<br>
-    <a href="https://instrumentsbybras.com/products/overtone-flute-20mm-by-bras?variant=53115579531528" target="_blank" style="color: #f0c040; text-decoration: underline;">https://instrumentsbybras.com/</a></li>
+    <a href="https://instrumentsbybras.com/products/overtone-flute-20mm-by-bras?variant=53115579531528" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Nicolas Bras</strong></a> (overtone flute)</li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Soundwell</strong> (overtonsflöjt)<br>
-    <a href="https://soundwell.com/produkt-kategori/overtonsflojter/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://soundwell.com/produkt-kategori/overtonsflojter/</a>
+    <a href="https://soundwell.com/produkt-kategori/overtonsflojter/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Soundwell</strong></a> (overtonsflöjt)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Max Brumberg</strong> (side-blown and end-blown overtone flutes)<br>
-    <a href="http://maxbrumbergflutes.eu/" target="_blank" style="color: #f0c040; text-decoration: underline;">http://maxbrumbergflutes.eu/</a>
+    <a href="http://maxbrumbergflutes.eu/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Max Brumberg</strong></a> (side-blown and end-blown overtone flutes)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Winne Clement</strong> (overtone flute)<br>
-    <a href="http://www.fujaraflutes.com/overtone-flutes/" target="_blank" style="color: #f0c040; text-decoration: underline;">http://www.fujaraflutes.com/overtone-flutes/</a>
+    <a href="http://www.fujaraflutes.com/overtone-flutes/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Winne Clement</strong></a> (overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Shop Nadishana</strong> (overtone flute)<br>
-    <a href="http://shop.nadishana.com" target="_blank" style="color: #f0c040; text-decoration: underline;">http://shop.nadishana.com</a>
+    <a href="http://shop.nadishana.com" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Shop Nadishana</strong></a> (overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Steinar Ofsdal</strong> (vårfløyta/seljefløyta / Norwegian side-blown overtone flute)<br>
-    <a href="https://www.ofsdal.no/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.ofsdal.no/</a>
+    <a href="https://www.ofsdal.no/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Steinar Ofsdal</strong></a> (vårfløyta/seljefløyta / Norwegian side-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Fujara.sk</strong> (overtone flute/koncovka / Slovakian end-blown overtone flute)<br>
-    <a href="http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm" target="_blank" style="color: #f0c040; text-decoration: underline;">http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm</a>
+    <a href="http://fujara.sk/instruments/folkart_slovakia/shepherd_pipes/overtone_flute.htm" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Fujara.sk</strong></a> (overtone flute/koncovka / Slovakian end-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Afolk.hu</strong> (Tilinko)<br>
-    <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html</a>
+    <a href="https://www.afolk.hu/bolt/index.php/en/Tilinko/View-all-products.html" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Afolk.hu</strong></a> (Tilinko)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Thomann</strong> (overtone flute)<br>
-    <a href="https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rsit_auris_389330_9" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rsit_auris_389330_9</a>
+    <a href="https://www.thomann.de/fi/auris_overtone_flute_d.htm?ref=search_rsit_auris_389330_9" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Thomann</strong></a> (overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>folk.ee</strong> (pikkvile / Estonian overtone flute)<br>
-    <a href="https://folk.ee/en/products/products/pikkvile-1" target="_blank" style="color: #f0c040; text-decoration: underline;">https://folk.ee/en/products/products/pikkvile-1</a>
+    <a href="https://folk.ee/en/products/products/pikkvile-1" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>folk.ee</strong></a> (pikkvile / Estonian overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Singing Fujara / Marek Gonda</strong> (koncovka / Slovakian end-blown overtone flute)<br>
-    <a href="https://singing-fujara.com/en/flutes/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://singing-fujara.com/en/flutes/</a>
+    <a href="https://singing-fujara.com/en/flutes/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Singing Fujara / Marek Gonda</strong></a> (koncovka / Slovakian end-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Tuliatuli</strong> (koncovka / Slovakian end-blown overtone flute)<br>
-    <a href="https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood</a>
+    <a href="https://www.tuliatuli.com/koncovka-in-d-60-cm-handcrafted-from-elder-wood" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Tuliatuli</strong></a> (koncovka / Slovakian end-blown overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Ethno World</strong> (telinka / Ukrainian overtone flute)<br>
-    <a href="https://ethno-world.art/handmade/kazarka-telinka/" target="_blank" style="color: #f0c040; text-decoration: underline;">https://ethno-world.art/handmade/kazarka-telinka/</a>
+    <a href="https://ethno-world.art/handmade/kazarka-telinka/" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Ethno World</strong></a> (telinka / Ukrainian overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>TA-MUSICA</strong> (kalyuka / Russian overtone flute)<br>
-    <a href="https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2</a>
+    <a href="https://www.ta-musica.ru/category/masterproizvoditel/artel?page=2" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>TA-MUSICA</strong></a> (kalyuka / Russian overtone flute)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Dan Moi</strong> (harmonic flutes)<br>
-    <a href="https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles" target="_blank" style="color: #f0c040; text-decoration: underline;">https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles</a>
+    <a href="https://www.danmoi.com/wind-instruments/harmonic-flutes-overtone-whistles" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Dan Moi</strong></a> (harmonic flutes)
   </li>
   <li style="margin-bottom: 0.75rem;">
-    <strong>Lichtbringer</strong> (koncovka / Slovakian end-blown overtone flute)<br>
-    <a href="https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz" target="_blank" style="color: #f0c040; text-decoration: underline;">https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz</a>
+    <a href="https://lichtbringer.de/en/products/obertonflote-koncovka-aus-holunderholz" target="_blank" style="color: #f0c040; text-decoration: underline;"><strong>Lichtbringer</strong></a> (koncovka / Slovakian end-blown overtone flute)
   </li>
 </ul>
 

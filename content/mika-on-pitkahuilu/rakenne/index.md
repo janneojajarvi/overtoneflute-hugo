@@ -63,7 +63,13 @@ Suurin osa Suomessa nykyään rakennettavista pitkähuiluista on sivupuhalteisia
   <p style="font-size: 0.9rem; color: #a0aec0;">Pitkähuilun kaaviokuva (Riitta-Liisa Joutsenlahden mukaan)</p>
 </div>
 
-**Lähteet:**    
-Joutsenlahti, R.-L. 2000 Joutsenlahti, R.-L. 2000.  
+<div style="text-align: center; margin: 20px 0;">
+  <img src="/images/structure2.jpg" alt="Pitkähuilun kaaviokuva muovisella tulpan jatkeella" style="max-width: 100%; height: auto;" loading="lazy" />
+  <p style="font-size: 0.9rem; color: #a0aec0;">Pitkähuilun kaaviokuva muovisella tulpan jatkeella</p>
+</div>
+
+### Lähteet
+    
+Joutsenlahti, R.-L. 2000.  
 
 © Janne Ojajärvi
