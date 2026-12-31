@@ -11,6 +11,9 @@
   {{- with .Params.images }}{{ $ogImage = index . 0 | absURL }}{{ end }}
   {{- with .Params.featured_image }}{{ $ogImage = . | absURL }}{{ end }}
   <meta name="description" content="{{ $desc }}">
+  {{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+  <meta name="robots" content="noindex, follow">
+  {{- end }}
   <meta property="og:title" content="{{ $ogTitle }}">
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
