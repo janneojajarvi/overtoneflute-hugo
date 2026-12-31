@@ -1,7 +1,0 @@
----
-title: "Willow Flute Christmas Calendar - Door 12. / Luukku 12."
-description: "Willow Flute Christmas Calendar, door 12: a daily pitkähuilu video for December. Pitkähuilun joulukalenterin luukku 12 – yläsävelhuiluvideo."
-date: "2026-12-11"
----
-
-https://youtu.be/tjmLx2aoiWw?si=Ih6u-4WEeDbg2oaj
