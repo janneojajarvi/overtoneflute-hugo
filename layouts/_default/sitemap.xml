@@ -1,6 +1,7 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- $hreflang := dict "fi" "fi" "en" "en" "jp" "ja" "de" "de" "fr" "fr" "zh" "zh" }}
   {{ range .Data.Pages }}
     {{ if and .Permalink (not (in (slice "taxonomy" "term") .Kind)) }}
     <url>
@@ -10,12 +11,12 @@
       <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .Translations }}
       <xhtml:link
                   rel="alternate"
-                  hreflang="{{ .Language.Lang }}"
+                  hreflang="{{ index $hreflang .Language.Lang | default .Language.Lang }}"
                   href="{{ .Permalink }}"
                   />{{ end }}
       <xhtml:link
                   rel="alternate"
-                  hreflang="{{ .Language.Lang }}"
+                  hreflang="{{ index $hreflang .Language.Lang | default .Language.Lang }}"
                   href="{{ .Permalink }}"
                   />{{ end }}
     </url>
